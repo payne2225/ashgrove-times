@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sports &amp; Sportsman for Sunday, November 29, 2026 — teams, seasons and the morning&#x27;s gauges.">
+<title>SPORTS &amp; SPORTSMAN — Sunday, November 29, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+  :root {
+    --parchment: #f4f0e6;
+    --parchment-alt: #e9e4d8;
+    --wv-tint: #ede7d6;
+    --ink: #1c1a16;
+    --ink-soft: #3a362a;
+    --ink-mute: #4a4536;
+    --ink-faint: #6b6555;
+    --rule: #c9c2ac;
+    --display: "Playfair Display", "Iowan Old Style", "Palatino Linotype",
+               Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    --alt: "Old Standard TT", "Playfair Display", Georgia, "Times New Roman", serif;
+    /* Small headlines. Playfair is a Didone: its hairlines are drawn for
+       the masthead and the lead, and at 16px they fall below a pixel and
+       the tops of letters vanish (Nate, 2026-09-03, reading a brief head).
+       Source Serif at 600 has the same warmth with strokes that survive a
+       screen; Playfair stays for everything set large or in black weight. */
+    --headline: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+      Georgia, "Times New Roman", serif;
+    --body: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+            Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--parchment-alt);
+    margin: 0;
+    padding: 24px 12px 60px;
+    font-family: var(--body);
+    color: var(--ink);
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+    padding: 28px 34px 40px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.18);
+  }
+
+  /* ---------- top bar and the weather ear ---------- */
+
+  .top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  /* The pointer to Claude the Weatherman's 7:15 forecast. Sits in the top
+     band rather than beside the masthead: at 58px the wordmark leaves about
+     120px of margin, which no ear fits into without shrinking the plate. */
+  .ear {
+    max-width: 320px;
+    margin: 0 0 6px auto;
+    text-wrap: balance;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    padding: 5px 9px 6px;
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: right;
+  }
+
+  .ear-label {
+    display: block;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* The family banner: the WHOLE thing is The Ashgrove Times (Nate,
+     2026-08-21), so every section page carries it above its own name. */
+  .family-line {
+    text-align: center;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 2px 0 0;
+  }
+
+  /* Section-to-section buttons, house-styled like the section labels. */
+  /* The rule that closes the wire columns off from the anchor sections
+     below them (Nate, 2026-08-26). A column bottom is a ragged edge, and
+     without this the notebook read as one more thing the last column ran
+     into. In the BASE stylesheet, not a breakpoint: the sections stack on a
+     phone and the break between the wire and the anchors still needs
+     saying — a browser-default <hr> in a letterpress page does not. */
+  .rule-anchor {
+    border: 0;
+    border-top: 1px solid var(--ink);
+    margin: 6px 0 16px;
+  }
+
+  /* A tier heading inside the Canada section. Smaller than a section label
+     and not reversed out — it is a sub-head, and three black chips stacked
+     under one black chip would read as four sections. Matches the
+     notebook's .wv-block-label, which is the same idea one box over. */
+  .tier-label {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin: 0 0 10px;
+  }
+  .sec-canada .tier { margin-bottom: 6px; }
+
+  .paper-nav { text-align: center; margin: 0 0 18px; }
+  .paper-nav a {
+    display: inline-block;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    margin: 0 4px 6px;
+  }
+  .paper-nav a:hover { background: var(--ink); color: var(--parchment); }
+  /* The same row repeated at the foot of the page, where a reader who has
+     finished actually is. Ruled off above so it reads as the end of the
+     paper rather than as one more thing to read. */
+  .paper-nav-foot {
+    margin: 22px 0 2px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* The tide table: a real table, because Nate asked for one. */
+  .tide-table, .wx-stats { border-collapse: collapse; margin: 10px auto 4px; font-size: 13.5px; }
+  .tide-table caption {
+    font-family: var(--display); font-weight: 700; font-size: 13px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mute);
+    padding-bottom: 6px;
+  }
+  .tide-table th, .tide-table td, .wx-stats th, .wx-stats td {
+    border: 1px solid var(--rule); padding: 4px 12px; text-align: center;
+  }
+  .tide-table th, .wx-stats th {
+    font-family: var(--display); font-size: 11.5px; letter-spacing: 0.08em;
+    text-transform: uppercase; background: var(--wv-tint);
+  }
+  .tide-table td:first-child { font-weight: 600; }
+  /* The weather page's numbers table: the first thing under every location
+     chip since 2026-09-03 (Nate: "show the data first and foremost"), so
+     the read underneath can be a read and not a ledger. Full measure, a
+     little tighter than the tide table, and it must never overflow a
+     column on a phone. */
+  .wx-stats { width: 100%; margin: 2px 0 10px; font-size: 13px; }
+  .wx-stats th, .wx-stats td { padding: 3px 6px; white-space: nowrap; }
+  .wx-stats td:first-child { font-weight: 600; }
+  .sec .wx-stats { break-inside: avoid; }
+
+  /* ---------- masthead ---------- */
+
+  .masthead {
+    text-align: center;
+    font-family: var(--alt);
+    font-weight: 700;
+    font-size: 58px;
+    letter-spacing: 1px;
+    margin: 6px 0 2px;
+    line-height: 1;
+  }
+
+  .tagline {
+    text-align: center;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+
+  .rule-thick { border: none; border-top: 4px double var(--ink); margin: 6px 0 0; }
+  .rule-thin { border: none; border-top: 1px solid var(--ink); margin: 4px 0 16px; }
+
+  /* ---------- lead story ---------- */
+
+  .headline {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 27px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+
+  .subhead {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+
+  .byline {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 0 0 12px;
+  }
+
+  .columns {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .columns p { margin: 0 0 12px; }
+  .columns p:last-child { margin-bottom: 0; }
+
+  .drop {
+    float: left;
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 0.8;
+    padding: 4px 6px 0 0;
+  }
+
+  /* ---------- stat strip ---------- */
+
+  .stat-strip {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 8px 0;
+    margin: 18px 0;
+    font-size: 13px;
+  }
+
+  .stat-strip div { text-align: center; flex: 1; }
+
+  .stat-strip b {
+    display: block;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-label {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .stat-change {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    margin-top: 1px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-soft);
+  }
+
+  /* Direction is a drawn triangle, not a glyph or a hue - it survives any
+     font fallback and reads without color vision. */
+  .tri {
+    width: 0;
+    height: 0;
+    border-left: 0.3em solid transparent;
+    border-right: 0.3em solid transparent;
+  }
+
+  .tri.up { border-bottom: 0.42em solid var(--ink); }
+  .tri.down { border-top: 0.42em solid var(--ink); }
+
+  .tri.flat {
+    width: 0.6em;
+    height: 2px;
+    border: 0;
+    background: var(--ink);
+  }
+
+  .stats-note {
+    margin: -8px 0 20px;
+    text-align: center;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  /* ---------- sections ---------- */
+
+  .section-label {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--parchment);
+    display: inline-block;
+    padding: 3px 10px;
+    margin: 26px 0 12px;
+  }
+
+  .brief {
+    margin-bottom: 14px;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .brief-head {
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.25;
+    margin: 0 0 3px;
+  }
+
+  .brief p { margin: 0; }
+
+  .two-col-briefs {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+  }
+
+  .two-col-briefs .brief { break-inside: avoid; page-break-inside: avoid; }
+  .two-col-briefs .brief:last-child { margin-bottom: 0; }
+
+  .src {
+    display: block;
+    margin-top: 3px;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .src a { color: inherit; text-decoration-thickness: 1px; }
+  .src a:hover { color: var(--ink); }
+
+  /* ---------- West Virginia: the local anchor, not another wire section ---- */
+
+  .wv-box {
+    border: 2px solid var(--ink);
+    padding: 14px 18px;
+    margin-top: 10px;
+    background: var(--wv-tint);
+  }
+
+  .wv-title {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 20px;
+    margin: 0 0 4px;
+  }
+
+  .wv-box > .brief:last-child { margin-bottom: 0; }
+
+  .wv-block {
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .wv-block-label {
+    margin: 0 0 7px;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .roundup { list-style: none; margin: 0; padding: 0; }
+
+  .roundup li {
+    margin: 0 0 8px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .roundup li:last-child { margin-bottom: 0; }
+
+  .roundup .src { display: inline; margin: 0 0 0 5px; }
+
+  .place,
+  .water {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .folk { font-style: italic; color: var(--ink-mute); }
+
+  /* The out-of-town column: same shape as the regional roundup, one step
+     quieter, so it never competes with the in-state lines above it. */
+  .wv-away { border-left: 2px solid var(--rule); padding-left: 12px; }
+  .wv-away .roundup li { margin-bottom: 6px; font-size: 13px; color: var(--ink-soft); }
+  .wv-away .place { font-size: 11.5px; }
+
+  .wv-fishing { border-top: 1px solid var(--ink); }
+  .wv-fishing .roundup li { font-size: 13.5px; }
+
+  /* ---------- kicker and colophon ---------- */
+
+  .kicker {
+    margin-top: 26px;
+    padding: 12px 0;
+    border-top: 1px solid var(--ink);
+    border-bottom: 4px double var(--ink);
+    text-align: center;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--ink-faint);
+    margin-top: 30px;
+    font-style: italic;
+  }
+
+  .footer-note a { color: inherit; }
+  .footer-note .sep { padding: 0 0.5em; }
+
+  /* ---------- archive ---------- */
+
+  .issues { list-style: none; margin: 18px 0 0; padding: 0; }
+
+  .issue {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    align-items: baseline;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .issue .no {
+    flex: 0 0 15rem;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .issue .hed {
+    flex: 1 1 16rem;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.28;
+  }
+
+  .issue .hed a { color: inherit; text-decoration: none; }
+  .issue .hed a:hover { text-decoration: underline; }
+
+  .empty { margin-top: 20px; text-align: center; font-style: italic; }
+
+  /* ---------- the drawing ---------- */
+
+  .art { margin: 0 0 16px; }
+  .art svg { max-height: 46vh; object-fit: contain; }
+
+  /* currentColor is what makes the drawing ink rather than a picture: the
+     SVG inherits the page's colour, so it prints and inverts with the type
+     instead of sitting on top of it as a foreign object. */
+  .art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: var(--ink);
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+  }
+
+  .art figcaption {
+    margin-top: 5px;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+  }
+
+  /* The credit is small caps and says "sketched" out loud - a reader must
+     never mistake the drawing for a photograph. */
+  .art-credit {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    white-space: nowrap;
+  }
+
+  /* ---------- phone: most of the group opens this in Discord on mobile ---- */
+
+  @media (max-width: 840px) {
+    body { padding: 12px 8px 40px; }
+    .page { padding: 18px 16px 28px; }
+    /* THE ASHGROVE TIMES sets about 12.4x its font-size in Old Standard TT,
+       so 58px needs an 811px viewport. Below that the wordmark is measured
+       to the page rather than wrapped; /13 leaves slack for the fallback
+       serifs, which set wider. */
+    .masthead {
+      font-size: min(58px, calc((100vw - 48px) / 13));
+      letter-spacing: 0.5px;
+    }
+    .top-bar { justify-content: center; text-align: center; }
+    .ear { max-width: none; margin: 0 0 8px; text-align: center; }
+    .headline { font-size: 23px; }
+    .wv-box { padding: 12px 13px; }
+  }
+
+  @media (max-width: 640px) {
+    .columns,
+    .two-col-briefs { column-count: 1; column-rule: none; }
+    .stat-strip { flex-wrap: wrap; gap: 8px 0; }
+    .stat-strip div { flex: 0 0 50%; }
+    .issue .no { flex: 1 1 100%; }
+  }
+
+  /* ---------- desktop: this is where it becomes a real broadsheet --------
+
+     Everything above is the phone and tablet paper, which stays compact on
+     purpose. From here up the page stops being a narrow strip on a big
+     monitor and starts behaving like a front page: a wordmark that fills
+     the width, a lead that runs across several columns, and the wire
+     sections FLOWING through newspaper columns instead of stacking.
+
+     `.sections` uses CSS multi-column rather than grid because that is
+     genuinely how a page is set — copy fills column one, continues into
+     column two — and it keeps DOM order, so the phone layout and the
+     screen-reader order need no separate handling. */
+
+  @media (min-width: 1024px) {
+    body { padding: 34px 24px 70px; }
+    /* Art is furniture, not a banner. Left-aligned at roughly a third of
+       the measure so the lead still reads as the lead. */
+    .art { max-width: 480px; }
+    .art svg { max-height: none; }
+    .page { max-width: 1180px; padding: 34px 44px 46px; }
+    .masthead { font-size: 76px; letter-spacing: 2px; }
+    .tagline { font-size: 15px; margin-bottom: 10px; }
+    .headline { font-size: 40px; line-height: 1.08; }
+    .subhead { font-size: 17px; }
+    .columns { column-count: 2; font-size: 15.5px; }
+    .drop { font-size: 58px; }
+
+    /* WITH a drawing: art at roughly a third of the measure, story beside
+       it. Scoped to .with-art deliberately — when this rule was on the bare
+       .lead-block and the day's drawing went to another section, the story
+       became the first grid child, inherited the 27% art column, and left
+       three quarters of the page white beside eight lines of type. */
+    .lead-block.with-art {
+      display: grid;
+      grid-template-columns: minmax(240px, 27%) 1fr;
+      gap: 0 30px;
+      align-items: start;
+    }
+    .lead-block.with-art .art { max-width: none; margin: 0; }
+    /* Cap the drawing so its bottom lands near the text's, instead of
+       running past it and opening a hole under the columns. */
+    .lead-block.with-art .art svg { max-height: 210px; width: 100%; }
+
+    /* WITHOUT one: nothing shares this line of the page, so the lead runs
+       the full measure. Column COUNT rather than width, because a lead is
+       short and a fixed column-width would leave a half-empty third column
+       on a thin news day. */
+    .lead-block.no-art .columns { column-count: 2; }
+  }
+
+  @media (min-width: 1320px) {
+    .page { max-width: 1420px; padding: 40px 54px 56px; }
+    .masthead { font-size: 96px; letter-spacing: 3px; }
+    .headline { font-size: 50px; }
+
+    /* Three columns across ~1,310px of measure is about 420px a column —
+       roughly 58 characters, which is a newspaper line. Two would set 85+
+       and read like a blog. Measured against a real lead: 766 characters on
+       2026-08-24, which fills three columns about five lines deep. */
+    .lead-block.no-art .columns { column-count: 3; }
+
+    /* The wire sections FLOW through these columns; they are not placed in
+       them. (2026-08-26 — this was a grid until Pat said "lots and lots of
+       unused space.")
+
+       A grid gave each section its own cell and made every row as tall as
+       its tallest member. On an ordinary morning — U.S. 524px, World 637px,
+       Sci/Tech 901px — that stood 28% of the section area empty, and a last
+       row that did not divide evenly was worse. Copy that runs down one
+       column and continues into the next cannot leave a hole, whatever
+       shape the news turns out to be that day. Measured on the 2026-08-26
+       edition: the section block went 1917px to 999px and the page 3093px
+       to 2653px, with nothing added and nothing cut.
+
+       The original objection to multi-column here was real and is now
+       answered rather than ignored: a `column-span: all` child splits a
+       flow and strands columns, which is exactly what happened the first
+       time. So the notebook is not a child of the flow at all — it is a
+       sibling block below it, and nothing inside the flow spans.
+
+       Sports & Sportsman has set this way since it launched. */
+    .sections { display: block; }
+    .wire-flow {
+      column-count: var(--wire-cols, 3);
+      column-gap: 30px;
+      column-rule: 1px solid #c9c2ac;
+    }
+    .wire-flow > .sec {
+      break-inside: auto;      /* a section MAY continue into the next column */
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 18px;
+    }
+    /* ...but a brief, the drawing, and a label stranded from the brief
+       under it may not be split. Those are the atoms. */
+    .wire-flow .brief { break-inside: avoid; }
+    .wire-flow .art { break-inside: avoid; }
+    .wire-flow .section-label { break-after: avoid; margin-top: 0; }
+    .wire-flow .sec + .sec .section-label { margin-top: 12px; }
+    .sec { margin-bottom: 20px; }
+    .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .sec .section-label { margin-top: 0; }
+
+
+    /* Anchored sections — the notebook and British Columbia — take the full
+       measure below the flow. Their briefs run in their own columns, since
+       one column across 1,310px would set 85-character lines. */
+    .sec-anchor { margin: 0 0 18px; }
+    .sec-anchor .two-col-briefs {
+      column-count: 3;
+      column-gap: 30px;
+      column-rule: 1px solid var(--rule);
+    }
+    .sec-anchor .brief { break-inside: avoid; }
+
+    /* Canada does its own columns, so the anchor rule above must not also
+       fragment it — a grid inside a CSS multi-column container gets sliced
+       across the columns, which put a tier label above an empty column and
+       stranded its brief two columns away. */
+    .sec-canada .two-col-briefs { column-count: 1; column-rule: none; }
+
+    /* The Canada section's three tiers sit side by side across the measure,
+       local first. A tier with nothing in it does not render, so a thin
+       morning closes to two columns rather than standing one empty — the
+       whole page was rebuilt to stop doing exactly that. */
+    .sec-canada .tiers {
+      display: grid;
+      grid-template-columns: repeat(var(--tier-cols, 3), 1fr);
+      column-gap: 30px;
+      align-items: start;
+    }
+    .sec-canada .tier + .tier { border-left: 1px solid var(--rule); padding-left: 30px; }
+
+    /* The notebook is the anchor and it is wide content — four sub-blocks
+       that would strangle in a 300px column. It takes the whole measure as
+       a boxed feature, which is both where the space is and the treatment
+       Ian asked for. It sits BELOW the flow because the renderer emits it
+       as a sibling after .wire-flow, not because of a CSS `order` — that
+       was a grid trick and the grid is gone. Screen readers and the phone
+       layout get the same sequence the markup has. */
+    .sec-wv { margin: 10px 0 8px; }
+    .sec-wv .wv-box { padding: 22px 28px; column-count: 2; column-gap: 36px; }
+    .sec-wv .wv-title { column-span: all; font-size: 24px; }
+    .sec-wv .wv-box > .brief,
+    .sec-wv .wv-block { break-inside: avoid; }
+  }
+
+  @media (min-width: 1700px) {
+    .page { max-width: 1600px; }
+    .masthead { font-size: 108px; }
+    /* Three, not four, even here. The lead runs about 700 characters — a
+       fourth column would set it three lines deep and read as a caption
+       rather than as the day's story. */
+  }
+
+  /* ---------- Sports & Sportsman page layout ----------
+     A true newsprint fill. Fixed left/right blocks stranded whitespace the
+     moment one side outgrew the other, so instead the whole paper flows
+     through balanced CSS columns: Our Teams runs down column one and spills
+     into column two, Around the Leagues starts right where it ends, and the
+     browser balances the column bottoms. Briefs and roundup lines are
+     atomic; sections and state blocks are allowed to break between them. */
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections {
+      display: block;   /* undo the Times grid — columns need flow layout */
+      column-count: 2;
+      column-gap: 34px;
+      column-rule: 1px solid var(--rule);
+    }
+  }
+
+  @media (min-width: 1320px) {
+    .page.sportsman .sections { column-count: 3; }
+  }
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections > .sec {
+      break-inside: auto;
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 20px;
+    }
+    .page.sportsman .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .page.sportsman .brief,
+    .page.sportsman .roundup li { break-inside: avoid; }
+    .page.sportsman .section-label { break-after: avoid; margin-top: 0; }
+    .page.sportsman .sec + .sec .section-label { margin-top: 10px; }
+    .page.sportsman .wv-block { break-inside: auto; }
+    .page.sportsman .wv-block-label { break-after: avoid; }
+  }
+
+  /* ---------- the weather page (Jim Claudtore's briefing, typeset) ---- */
+
+  .wx-briefing { max-width: 760px; margin: 0 auto; font-size: 15px; line-height: 1.55; }
+  .wx-briefing p { margin: 0 0 12px; }
+  .wx-day {
+    font-family: var(--display); font-weight: 900; font-size: 26px;
+    line-height: 1.15; margin: 4px 0 6px;
+  }
+  .wx-dek { font-style: italic; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; }
+  .wx-loc {
+    font-family: var(--display); font-weight: 700; font-size: 17px;
+    border-top: 1px solid var(--rule); padding-top: 12px; margin: 18px 0 6px;
+  }
+  .wx-list { margin: 0 0 12px; padding-left: 20px; }
+  .wx-list li { margin-bottom: 6px; }
+  /* The weather page stopped borrowing the sportsman column fill on
+     2026-08-25 — it sets as a newspaper page now, with the same section
+     grid the front page uses, so there is no multi-column flow left to
+     undo. What it does need is its own handling of Jim's confidence note,
+     which is a single paragraph inside a full-width box: the notebook's
+     two columns would split one short paragraph down the middle. */
+  .wx-confidence .wv-box { column-count: 1; }
+  .wx-confidence .wv-box p { margin: 0 0 10px; max-width: 92ch; }
+  .wx-confidence .wv-box p:last-child { margin-bottom: 0; }
+  .wx-roundup { margin: 0; }
+  /* Jim writes in half a dozen short reports rather than long copy, so the
+     label chip has to survive a stacked heading — three towns sharing one
+     forecast — without pushing the section out of its column. */
+  .page.weather .section-label { white-space: normal; line-height: 1.35; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { border: 0; box-shadow: none; max-width: none; }
+    .wire-flow { column-count: var(--wire-cols, 3); column-gap: 24px; }
+    .sec-wv { grid-column: 1 / -1; order: 9; }
+    /* Buttons and the anchor rule are screen furniture: a printed page
+       has no other sections to go to, and the rule was drawn to separate
+       columns that print does not stack the same way. */
+    .paper-nav, .rule-anchor { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page sportsman">
+
+  <div class="top-bar">
+    <span>Vol. I — No. 104</span>
+    <span>Sunday, November 29, 2026</span>
+    <span>Price: Free</span>
+  </div>
+  
+  <div class="family-line">The Ashgrove Times</div>
+  <div class="masthead">SPORTS &amp; SPORTSMAN</div>
+  <div class="tagline">&ldquo;For the Fellers&rdquo;</div>
+  <hr class="rule-thick">
+  <hr class="rule-thin">
+
+  <nav class="paper-nav" aria-label="Sections"><a href="../home.html">Home</a><a href="../today.html">The News Desk</a><a href="../weather/">The Weather Claude</a></nav>
+
+  <div class="headline"></div>
+  
+  <div class="byline"></div>
+
+  <div class="lead-block no-art">
+    
+    <div class="columns"></div>
+  </div>
+
+  
+
+  <div class="sections">
+  <section class="sec sec-wire">
+  <div class="section-label">Our Teams</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">FC Cincinnati beat Nashville 1-0 to sweep the top seed out of the MLS Cup playoffs</div>
+      <p>Samuel Gidi, a substitute on the field for one minute, volleyed in Evander&#x27;s cross in the 88th minute Saturday at TQL Stadium, and the ninth-seeded side took Round One two games to none over the Eastern Conference&#x27;s No. 1 seed, per ESPN&#x27;s match data. Nashville had 57.9% of possession and 13 shots, four on target, to Cincinnati&#x27;s nine and two; Cincinnati made five saves to Nashville&#x27;s one. The club&#x27;s conference semifinal opponent and date were not posted on the ESPN scoreboard read at 5:46 a.m. ET.</p><span class="src"><a href="https://www.espn.com/soccer/match/_/gameId/401933722" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Marshall beats UL Monroe 27-17 to finish the regular season 7-5</div>
+      <p>TJ Lester ran for 104 yards and the go-ahead 1-yard touchdown with 2:43 left in the third quarter Saturday at Malone Stadium, Zion Turner hit Owen Sweeney for a 44-yard score and Jorge Diaz Nicolas added a 42-yard field goal with 3:32 left, per the AP recap on ESPN. Marshall rushed for 252 yards and finishes 7-5 and 4-4 in the Sun Belt; Charles McCartherens sealed it with an interception with just over three minutes to play. UL Monroe is 2-10.</p><span class="src"><a href="https://www.espn.com/college-football/recap/_/gameId/401871102" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Marshall advances to the NCAA soccer quarterfinals on penalties over Wake Forest</div>
+      <p>The fifth-seeded, No. 10 Herd played No. 20 Wake Forest to a scoreless draw Saturday night at Hoops Family Field and went through 8-7 in the shootout, Herd Zone reported; it is the first time the program has played back-to-back scoreless draws, after the same route past Michigan State on Nov. 22. Marshall is 12-3-6. The quarterfinal opponent and date were not yet listed on Herd Zone at 5:49 a.m. ET.</p><span class="src"><a href="https://herdzone.com/news/2026/11/29/mens-soccer-no-10-herd-mens-soccer-heads-to-ncaa-quarterfinals-on-pks-over-no-20-wake-forest" target="_blank" rel="noopener nofollow">Herd Zone</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Marshall beats East Texas A&amp;M 88-59 at Cam Henderson Center</div>
+      <p>Emmanuel Manyuon scored 18 points with five assists and Noah Otshudi 14 Saturday as the Herd led 51-30 at the half, per the AP recap on ESPN; Chris Adlam and Mohamed Diakite scored 12 each for the Lions. Both teams are 4-4. Marshall hosts UNC Wilmington on Wednesday at 7 p.m. ET.</p><span class="src"><a href="https://www.espn.com/mens-college-basketball/recap/_/gameId/401920859" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Bengals activate Andrei Iosivas and waive Russ Yeast before the Saints</div>
+      <p>The club activated the receiver from injured reserve Saturday, two and a half months after a thumb injury put him there on Sept. 26, and waived the third-year safety, who had played six games this season, Bengals.com said. Iosivas had been listed questionable on Friday&#x27;s report. Kickoff against New Orleans is 1 p.m. ET at Paycor Stadium.</p><span class="src"><a href="https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update" target="_blank" rel="noopener nofollow">Bengals.com</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Browns activate Raheim Sanders from injured reserve for the Raiders</div>
+      <p>The running back, out since Oct. 13 with a hip injury, carries no designation for tonight&#x27;s 8:20 p.m. ET kickoff, the club said Saturday; Cleveland waived running back Jaleel McLaughlin to make room and elevated tight ends Zaire Mitchell-Paden and Carsen Ryan from the practice squad. Sanders has 43 rushing yards and 11 catches for 74 in five games.</p><span class="src"><a href="https://www.clevelandbrowns.com/news/browns-activate-rb-raheim-sanders" target="_blank" rel="noopener nofollow">Browns</a></span>
+    </div><div class="wv-block sm-teams">
+      <p class="wv-block-label">Where they stand</p>
+      <ul class="roundup"><li><span class="place">Chelsea</span> &mdash; Chelsea are 8th in the Premier League on 16 points from 12 matches (5 wins, 1 draw, 6 losses), 12 behind leaders Arsenal (28 from 11), per the ESPN table read at 5:46 a.m. ET Sunday; Brentford and Leeds moved to 20 points with Saturday wins. Chelsea host Crystal Palace on Wednesday at 2:30 p.m. ET and Liverpool on Saturday at 7:30 a.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Liverpool</span> &mdash; Liverpool are 4th in the Premier League on 21 points from 11 matches (6 wins, 3 draws, 2 losses), seven behind leaders Arsenal (28), per the ESPN table read at 5:46 a.m. ET Sunday, ahead of today&#x27;s 7 a.m. ET derby at Everton (9th, 16 points).<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Tottenham</span> &mdash; Tottenham are 10th in the Premier League on 15 points from 11 matches (4 wins, 3 draws, 4 losses), 13 behind leaders Arsenal (28), per the ESPN table read at 5:46 a.m. ET Sunday, ahead of today&#x27;s 9:05 a.m. ET trip to Sunderland (18th, nine points).<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Cincinnati Bengals</span> &mdash; The Bengals are 7-3 (L1) and first in the AFC North, a half-game ahead of Pittsburgh (7-4), with Cleveland (6-4) one game back, and hold the AFC&#x27;s No. 4 seed, per the ESPN table read at 5:46 a.m. ET Sunday. They host the Saints (3-7) today at 1 p.m. ET and visit the Browns next Sunday at 1 p.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Cleveland Browns</span> &mdash; The Browns are 6-4 (W1) and third in the AFC North, one game behind Cincinnati (7-3) and a half-game behind Pittsburgh (7-4), and hold the AFC&#x27;s No. 7 seed, per the ESPN table read at 5:46 a.m. ET Sunday; they are 4-0 at home. They host the Raiders (4-7) tonight at 8:20 p.m. ET and the Bengals next Sunday at 1 p.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">San Antonio Spurs</span> &mdash; The Spurs are 16-4 (W1) and first in the Western Conference, a half-game ahead of the Lakers (15-4) and one ahead of Houston and Memphis (both 15-5) after Houston&#x27;s Saturday win, per the ESPN table read at 5:46 a.m. ET Sunday; San Antonio did not play Saturday and hosts Boston (12-7) today at 4 p.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/basketball/nba/standings" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; West Virginia&#x27;s football season is over at 5-7 overall and 2-7 in the Big 12 (L4), listed 14th of 16 on the ESPN Big 12 table read at 5:46 a.m. ET Sunday, not bowl eligible; Utah (12-0) and Texas Tech (11-1) meet in the Big 12 title game Saturday. The men&#x27;s basketball team is 5-2 and hosts Mercyhurst on Tuesday at 7 p.m. ET; the women host Coppin State on Monday at 7 p.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/football/college-football/standings?season=2026" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Marshall</span> &mdash; Marshall finished the football regular season 7-5 overall and 4-4 in the Sun Belt (W2), listed fourth of seven in the Sun Belt East behind James Madison (9-3), Georgia Southern (8-4) and App State (7-5), per the ESPN table read at 5:46 a.m. ET Sunday, and is bowl eligible awaiting a bid. The men&#x27;s basketball team is 4-4; the men&#x27;s soccer team is 12-3-6 and in the NCAA quarterfinals.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/football/college-football/standings?season=2026" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Ohio University</span> &mdash; Ohio finished the football regular season 8-4 overall and 6-2 in the MAC, listed fourth on the ESPN MAC table read at 5:46 a.m. ET Sunday behind Toledo (10-2), Buffalo (9-3) and Miami (Ohio) (8-4), and awaits a bowl bid; Toledo and Buffalo play the MAC title game Dec. 5 at Ford Field. The men&#x27;s basketball team did not play Saturday and hosts Toledo on Wednesday at 7 p.m. ET.<span class="src"><a href="https://site.api.espn.com/apis/v2/sports/football/college-football/standings?season=2026" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Columbus Crew</span> &mdash; Columbus, the Eastern Conference&#x27;s No. 7 seed on 47 points from 34 matches, is through to the conference semifinals after sweeping No. 2 seed Inter Miami, and will meet New England (No. 3) or Philadelphia (No. 6), a series tied one game apiece after Philadelphia&#x27;s 1-0 result Saturday at Subaru Park, per the ESPN scoreboard read at 5:46 a.m. ET Sunday; the Game 3 date was not listed.<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261128" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">FC Cincinnati</span> &mdash; FC Cincinnati, the Eastern Conference&#x27;s No. 9 seed on 46 points from 34 matches, swept top seed Nashville two games to none in Round One with Saturday&#x27;s 1-0 win at TQL Stadium, per the ESPN scoreboard read at 5:46 a.m. ET Sunday, and advance to the conference semifinals; Charlotte, which took its series with Chicago two games to none on Saturday, is the other Round One winner on the top half of the Eastern bracket.<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261128" target="_blank" rel="noopener nofollow">ESPN</a></span></li></ul>
+    </div><div class="wv-block sm-teams">
+      <p class="wv-block-label">The week ahead</p>
+      <ul class="roundup"><li><span class="place">Liverpool</span> &mdash; Liverpool at Everton, Premier League, the Merseyside derby (USA Network); Liverpool are 4th on 21 points, Everton 9th on 16, Sunday, Nov. 29, 7 a.m. ET (noon GMT), Hill Dickinson Stadium, Liverpool<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Tottenham</span> &mdash; Tottenham at Sunderland, Premier League (Peacock); Tottenham are 10th on 15 points, Sunderland 18th on nine, Sunday, Nov. 29, 9:05 a.m. ET (2:05 p.m. GMT), Stadium of Light, Sunderland<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/367/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Cincinnati Bengals</span> &mdash; Saints at Bengals, NFL Week 12 (CBS); Cincinnati is 7-3, New Orleans 3-7, Sunday, Nov. 29, 1 p.m. ET, Paycor Stadium, Cincinnati<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/4/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">San Antonio Spurs</span> &mdash; Celtics at Spurs (NBA TV); San Antonio is 16-4, Boston 12-7, Sunday, Nov. 29, 4 p.m. ET, Frost Bank Center, San Antonio<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Cleveland Browns</span> &mdash; Raiders at Browns, NFL Week 12 (NBC); Cleveland is 6-4, Las Vegas 4-7, Sunday, Nov. 29, 8:20 p.m. ET, Huntington Bank Field, Cleveland<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; Coppin State at West Virginia, women&#x27;s basketball (ESPN+), Monday, Nov. 30, 7 p.m. ET, Hope Coliseum, Morgantown<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">San Antonio Spurs</span> &mdash; Spurs at Bucks; Milwaukee is 3-18, Monday, Nov. 30, 8 p.m. ET, Fiserv Forum, Milwaukee<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; Mercyhurst at West Virginia, men&#x27;s basketball (ESPN+); West Virginia is 5-2, Tuesday, Dec. 1, 7 p.m. ET, Hope Coliseum, Morgantown<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Chelsea</span> &mdash; Crystal Palace at Chelsea, Premier League; Palace are 20th on seven points, Wednesday, Dec. 2, 2:30 p.m. ET (7:30 p.m. GMT), Stamford Bridge, London<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Liverpool</span> &mdash; Sunderland at Liverpool, Premier League, Wednesday, Dec. 2, 2:30 p.m. ET (7:30 p.m. GMT), Anfield, Liverpool<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Marshall</span> &mdash; UNC Wilmington at Marshall, men&#x27;s basketball (ESPN+); Marshall is 4-4, Wednesday, Dec. 2, 7 p.m. ET, Cam Henderson Center, Huntington<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Ohio University</span> &mdash; Toledo at Ohio, men&#x27;s basketball (ESPN+), Wednesday, Dec. 2, 7 p.m. ET, Convocation Center, Athens, Ohio<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">San Antonio Spurs</span> &mdash; Raptors at Spurs, Wednesday, Dec. 2, 8 p.m. ET, Frost Bank Center, San Antonio<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Tottenham</span> &mdash; Fulham at Tottenham, Premier League, Thursday, Dec. 3, 3 p.m. ET (8 p.m. GMT), Tottenham Hotspur Stadium, London<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/367/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; Mount St. Mary&#x27;s at West Virginia, women&#x27;s basketball (ESPN+), Thursday, Dec. 3, 7 p.m. ET, Hope Coliseum, Morgantown<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; Harvard at West Virginia, women&#x27;s basketball (ESPN+), Friday, Dec. 4, 7 p.m. ET, Hope Coliseum, Morgantown<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">San Antonio Spurs</span> &mdash; Spurs at Mavericks, NBA Cup quarterfinal (Prime Video), Friday, Dec. 4, 9:30 p.m. ET, American Airlines Center, Dallas<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Chelsea</span> &mdash; Liverpool at Chelsea, Premier League, a house derby; Chelsea are 8th on 16 points, Liverpool 4th on 21, Saturday, Dec. 5, 7:30 a.m. ET (12:30 p.m. GMT), Stamford Bridge, London<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Ohio University</span> &mdash; Ohio at Central Michigan, men&#x27;s basketball (ESPN+), Saturday, Dec. 5, 3 p.m. ET, McGuirk Arena, Mount Pleasant, Mich.<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">West Virginia</span> &mdash; Virginia Tech at West Virginia, men&#x27;s basketball (FS1), Saturday, Dec. 5, 4:30 p.m. ET, Hope Coliseum, Morgantown<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Marshall</span> &mdash; Bethune-Cookman at Marshall, men&#x27;s basketball (ESPN+), Saturday, Dec. 5, 7 p.m. ET, Cam Henderson Center, Huntington<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Tottenham</span> &mdash; Arsenal at Tottenham, Premier League, the north London derby; Arsenal lead the table on 28 points, Sunday, Dec. 6, 11:30 a.m. ET (4:30 p.m. GMT), Tottenham Hotspur Stadium, London<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/367/schedule?fixture=true" target="_blank" rel="noopener nofollow">ESPN</a></span></li><li><span class="place">Cincinnati Bengals</span> &mdash; Bengals at Browns, NFL Week 13 (CBS), a meeting of two followed clubs; Cincinnati leads the AFC North at 7-3, Cleveland is 6-4, Sunday, Dec. 6, 1 p.m. ET, Huntington Bank Field, Cleveland<span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/4/schedule" target="_blank" rel="noopener nofollow">ESPN</a></span></li></ul>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">Around the Leagues</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Winter sumo tour opens in Amakusa without ozeki Aonishiki, who left for hospital treatment</div>
+      <p>The Japan Sumo Association&#x27;s winter jungyo (regional tour) opened Sunday in Japan in Amakusa, Kumamoto, a week after the Kyushu basho (tournament), with Kumamoto natives Yoshinofuji, a komusubi (fourth-highest rank), maegashira (rank-and-file wrestler) Fujiseiun and juryo (second-division) veteran Shodai cheered by the home crowd, Nikkan Sports reported; both yokozuna (grand champions), Onosato and Hoshoryu, watched practice from ringside. Aonishiki, 22, an ozeki (second-highest rank) who finished Kyushu with seven wins and eight losses on a left ankle injured in May, was not on the published absentee list but took no part; tour director Takadagawa said the wrestler asked to go home for hospital treatment. The tour reaches Kumamoto city Dec. 2 and ends Dec. 19 and 20 in Uruma, Okinawa. The Hatsu basho (New Year tournament) opens Jan. 10 at Ryogoku Kokugikan in Tokyo, 42 days out, with the banzuke (rankings) due Dec. 21.</p><span class="src"><a href="https://www.nikkansports.com/battle/sumo/news/202611290000985.html" target="_blank" rel="noopener nofollow">Nikkan Sports</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Auburn beats No. 6 Alabama 30-23 in the Iron Bowl, dimming the Tide&#x27;s playoff hopes</div>
+      <p>Byrum Brown ran for 127 yards and two touchdowns and threw for a third Saturday night in Tuscaloosa, and Auburn (8-4) turned three Alabama turnovers into 17 points for its first win at Bryant-Denny Stadium since 2010, per the AP recap on ESPN; the Tigers were 14 1/2-point underdogs. Alabama (9-3), already out of the SEC title game, had its 91-game home streak against unranked opponents end, and coach Kalen DeBoer said the loss was on him.</p><span class="src"><a href="https://www.espn.com/college-football/recap/_/gameId/401856757" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Ohio State beats Michigan 45-0, its largest margin in 122 editions of The Game</div>
+      <p>Jeremiah Smith scored three touchdowns, including a 30-yard catch with 1:45 left that gave him 20 for the season and the Big Ten single-season record, and Bo Jackson ran for 170 yards and three scores Saturday in Columbus, per the AP recap on ESPN. The No. 25 Buckeyes (8-4) held Michigan (6-6) to 150 yards in the first shutout of the rivalry since 1962; Ryan Day is 3-4 against Michigan.</p><span class="src"><a href="https://www.espn.com/college-football/recap/_/gameId/401858540" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Washington beats No. 14 Oregon 33-27 in two overtimes to send Indiana to the Big Ten title game</div>
+      <p>Demond Williams Jr. threw three touchdown passes, the last to Decker DeGraaf in the second overtime, and Drew Azzopardi blocked an Oregon field goal in the first overtime Saturday night in Eugene, per the AP recap on ESPN; Oregon (8-4) needed the win to reach the conference final and now meets Indiana&#x27;s 41 to 14 result over Purdue, which puts the Hoosiers against No. 9 UCLA next week. On the same scoreboard, Notre Dame finished 52 to 17 at Syracuse and Georgia 63 to 0 over Georgia Tech.</p><span class="src"><a href="https://www.espn.com/college-football/recap/_/gameId/401858541" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Rockets rout the short-handed 76ers by 38 to climb within a game of the Spurs</div>
+      <p>Alperen Sengun scored 21 points and Amen Thompson 20 Saturday in Houston, where the Rockets finished 131 to 93 and shot a season-high 59% with 36 assists against a Philadelphia side resting LeBron James, Joel Embiid and Jaylen Brown, per the AP recap on ESPN; Houston, at 15 wins and five losses, has three straight wins. Elsewhere, Milwaukee, at three wins and 18 losses, finished 119 to 111 over Oklahoma City behind Kel&#x27;el Ware&#x27;s career-high 30 points, the Thunder&#x27;s fourth straight loss, leaving them at 10 wins and 10 losses.</p><span class="src"><a href="https://www.espn.com/nba/recap/_/gameId/401910050" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Louisville beats Creighton 96-69 for the Players Era title and $1 million</div>
+      <p>Jackson Shelstad scored 22 points and the No. 25 Cardinals hit 10 of 18 3-pointers in a 54-27 first half Saturday night in Las Vegas, per the AP recap on ESPN; Seth Trimble was tournament MVP. Louisville (7-1) went 4-0 in the event, taking three straight top-15 opponents for the first time in program history, and hosts Texas on Tuesday. Creighton (7-2) collects $500,000.</p><span class="src"><a href="https://www.espn.com/mens-college-basketball/recap/_/gameId/401920536" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Brentford beat Manchester United 4-0 in Pochettino&#x27;s first home match</div>
+      <p>Callum Wilson scored twice before the break Saturday at Old Trafford and Kristoffer Ajer and Kevin Schade added late goals, per the AP report on ESPN; United, routed by the same score at Liverpool a week earlier, are 19th on eight points from 12 matches, one place above Crystal Palace. Brentford climbed to fifth on 20 points, Leeds to sixth on the same total after a 3 to 0 afternoon against Coventry, and Ipswich and Aston Villa drew 2 to 2; Arsenal host Manchester City today at 11:30 a.m. ET.</p><span class="src"><a href="https://www.espn.com/soccer/report/_/gameId/401879226" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Philadelphia levels its series with New England, and Dallas and Charlotte advance</div>
+      <p>The Union took Game 2 one goal to none at Subaru Park on Saturday to tie the No. 3 seed Revolution at one game apiece, leaving the Crew&#x27;s conference semifinal opponent undecided, per the ESPN scoreboard. Charlotte completed a two-game sweep of Chicago, two goals to one; in the West, Dallas went through on penalties after a two-all draw at Portland, while Houston (three to two over San Jose) and LAFC (four to one over St. Louis) each forced a Game 3.</p><span class="src"><a href="https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261128" target="_blank" rel="noopener nofollow">ESPN</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">In Season</div>
+  <div class="two-col-briefs"><div class="wv-block sm-seasons">
+      <p class="wv-block-label">West Virginia</p>
+      <ul class="roundup"><li><span class="place">Coming in · Deer (Muzzleloader), Dec. 14 to 20</span> &mdash; 15 days out. The muzzleloader deer season opens Monday, Dec. 14, and closes Sunday, Dec. 20, statewide, electronic registration required; the buck firearms season now running closes Sunday, Dec. 6, eight days before it opens. Deer bag limits are on pamphlet pages 13 to 18, vary by county and permit class and are not in the table, so none is printed. The antlerless deer window of Dec. 10 to 13 that sits between the two seasons carries the table&#x27;s Selected Counties flag, as does the gun bear window that opens the Monday after firearms closes; the county lists are not in the file, so neither is printed as if it were statewide. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Prime · Deer (Buck firearms), Nov. 23 to Dec. 6</span> &mdash; Day 7 of 14, the halfway mark, with 7 days to the close and the season&#x27;s first Sunday. Buck firearms opened Monday, Nov. 23, and runs through Sunday, Dec. 6, statewide, electronic registration required. Deer bag limits are on pamphlet pages 13 to 18, vary by county and permit class and are not in the table, so none is printed. The antlerless deer and gun bear windows that share the same two weeks are both flagged Selected Counties, the county lists are not in the file, and neither is listed here with a date. The pamphlet calls itself a summary and says the West Virginia Code and the Code of State Rules control where they differ. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Prime · Deer, bear and wild boar (Archery and crossbow), Sept. 26 to Dec. 31</span> &mdash; Day 65, 32 days left, with the firearms season running inside it through Dec. 6. The archery and crossbow seasons for deer and for bear run Sept. 26 through Dec. 31 statewide, electronic registration required; the wild boar archery and crossbow line carries the same dates with a season limit of one and registration required. Deer and bear limits are on pamphlet pages 13 to 18 and 33 to 39, vary by county and permit class and are not in the table, so none is printed. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Prime · Bobwhite quail, cottontail rabbit, snowshoe or varying hare, ring-necked pheasant, and the Nov. 7 fur lines (Hunting and trapping openers of Saturday, Nov. 7), Nov. 7 opening</span> &mdash; Day 23 for every line the table opened Nov. 7. Bobwhite quail runs through Jan. 2, 34 days off, daily bag three, possession nine, closed on Tomblin WMA; cottontail rabbit and snowshoe or varying hare run through Feb. 28, daily bags five and two, possession 20 and eight; the statewide pheasant season, cock birds only, daily bag two, possession two, runs through Jan. 2. Red and gray fox hunting and trapping, raccoon trapping, mink and muskrat trapping, bobcat hunting and trapping at a season limit of three with electronic registration required, otter trapping at a season limit of one with registration required, and the skunk, opossum, coyote and weasel trapping line all run through Feb. 28; fisher trapping runs through the last day of January, season limit one, registration required; beaver trapping runs through March 31, registration required. Coyote hunting is year-round in the table. Geese, ducks, doves, woodcock and snipe are not in the table, which points to WVDNR&#x27;s separate migratory bird regulations and says HIP registration is required, so no migratory date is printed. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Prime · Ruffed grouse and raccoon (Hunting), Oct. 17 to Feb. 28</span> &mdash; Day 44. Ruffed grouse runs Oct. 17 through Feb. 28, daily bag four, possession 16, no season limit. Raccoon hunting runs the same dates at a daily bag of four, which the table&#x27;s note defines as the 24-hour period from 6 a.m. to 6 a.m. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Prime · Squirrel (Gray, Black, Albino and Fox), Sept. 12 to Feb. 28</span> &mdash; Day 79 of a season that runs Sept. 12 through Feb. 28, daily bag six, possession 24, no season limit, and 91 days remain. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Going out · Ring-necked pheasant, Hillcrest WMA (Hillcrest WMA, cock birds only), Nov. 14 to Dec. 5</span> &mdash; Day 16, 6 days from the close. The table&#x27;s separate Hillcrest WMA pheasant line opened Nov. 14 and closes Saturday, Dec. 5, cock birds only, daily bag one and possession one, so this coming Saturday is its last day. The statewide pheasant season runs on to Jan. 2 and is carried in the Nov. 7 line under Prime. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Going out · Deer (Buck firearms, closing), Nov. 23 to Dec. 6</span> &mdash; 7 days from the close, a week out this Sunday. Buck firearms closes Sunday, Dec. 6, statewide, electronic registration required, the same Sunday the table&#x27;s Selected Counties antlerless deer and gun bear windows end; the season is carried in full under Prime and the muzzleloader season that follows it on Dec. 14 under Coming in. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li><li><span class="place">Going out · Crow (Split season), Oct. 1 to Nov. 21</span> &mdash; Closed eight days. The crow season&#x27;s first split ran Oct. 1 through Saturday, Nov. 21; the second split opens Friday, Jan. 1, 33 days out, and runs through March 6. The table&#x27;s note says nuisance crows may be killed at any time when committing depredations. The pamphlet is valid through June 30, 2027, checked against this morning&#x27;s date.<span class="src"><a href="https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf" target="_blank" rel="noopener nofollow">WVDNR</a></span></li></ul>
+    </div><div class="wv-block sm-seasons">
+      <p class="wv-block-label">North Carolina</p>
+      <ul class="roundup"><li><span class="place">Prime · Spotted seatrout (speckled trout)</span> &mdash; Prime by the reference file&#x27;s November calendar, and the Fisherman&#x27;s Post Topsail and Sneads Ferry report of Nov. 1, 28 days old this morning with no December report posted, has the sound&#x27;s bite moving to trout as the water cools; the water at Beaufort read 56.3F at 5:36 a.m., down half a degree on Saturday&#x27;s 56.8F. The NCDMF table reads spotted seatrout at a 14- to 20-inch total length slot with one fish greater than 26 inches allowed, three per day, no federal regulations. The current trout proclamation on NCDMF&#x27;s index is FF-31-2026, issued June 25, 2026, and effective July 1, 2026, and no newer trout proclamation appears; the newest entry on the index is still FF-52-2026 of Nov. 23 on commercial spiny dogfish, and nothing has been issued since. Commission rule 15A NCAC 3I .0124 requires recreational trout harvest to be reported to the division. NCDMF&#x27;s recreational size and bag limits table, read this morning, Sunday; the page states the document is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.<span class="src"><a href="https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits" target="_blank" rel="noopener nofollow">NCDMF</a></span></li><li><span class="place">Prime · Red drum (channel bass, puppy drum)</span> &mdash; Prime by the reference file&#x27;s November calendar; the Nov. 1 Fisherman&#x27;s Post report, 28 days old, has the piers taking red drum of 32 inches and more on the north end of the island and smaller reds in the sound and surf. The NCDMF table reads red drum at an 18-inch minimum and 27-inch maximum total length, one per day, under note (C), which reads that it is unlawful to possess red drum greater than 27 inches total length and that it is unlawful to gig, spear or gaff red drum; recreational red drum harvest must be reported to the division under commission rule 15A NCAC 3I .0124, which proclamation FF-27-2026 also recites. No recreational red drum proclamation appears on the index for 2026; the commercial line is FF-33-2022 (revised). NCDMF&#x27;s recreational size and bag limits table, read this morning, Sunday; the page states the document is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.<span class="src"><a href="https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits" target="_blank" rel="noopener nofollow">NCDMF</a></span></li><li><span class="place">Prime · Sheepshead, bluefish, Spanish mackerel, king mackerel and black drum</span> &mdash; The NCDMF table reads sheepshead at 14-inch total length, five per day, with FF-16-2026 of March 13, 2026, effective March 16, as the sheepshead proclamation on the index; bluefish at no minimum and five per day under note (M), which reads five per person per day in private recreational fisheries and up to seven per person per day on a for-hire vessel, with FF-1-2026, issued Dec. 10, 2025, and effective Jan. 1, 2026, as the recreational bluefish proclamation; Spanish mackerel at 12-inch fork length, 15 per day, and king mackerel at 24-inch fork length, three per day, both under note (H), which defers to the most recent mackerel proclamation, the index carrying FF-35-2026 of Aug. 21 for Spanish mackerel and FF-51-2022 for king mackerel. Black drum reads a 14- to 25-inch total length slot and 10 per day, with note (C) allowing one black drum over 25 inches per person per day, under FF-73-2013. The Nov. 1 Fisherman&#x27;s Post report, 28 days old, has Surf City Pier on pompano, black drum and croaker on the bottom and Jolly Roger Pier with bluefish thick in the early mornings, a month-old pattern and not this morning&#x27;s conditions. NCDMF&#x27;s recreational size and bag limits table and proclamations index, read this morning, Sunday; the page states the document is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.<span class="src"><a href="https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits" target="_blank" rel="noopener nofollow">NCDMF</a></span></li><li><span class="place">Prime · Black sea bass (south of Cape Hatteras)</span> &mdash; Open on Topsail&#x27;s side of the cape: the NCDMF table reads black sea bass south of Cape Hatteras at 13 inches total length and seven per day, measured under note (P) as the straight-line distance from the snout to the tip of the tail excluding any caudal filament, and the index&#x27;s current recreational snapper grouper proclamation is FF-45-2026, issued Oct. 20, 2026, effective Oct. 28, 2026, with no newer snapper grouper proclamation posted. North of Cape Hatteras the table reads black sea bass at 13 inches, 15 per day, season open May 1 to Dec. 31, 32 days off, under FF-24-2026. The Nov. 1 Fisherman&#x27;s Post report, 28 days old, has Plan 9 Charters on black sea bass with snapper and triggerfish in 60 to 80 feet and more on cut bait and jigs, and South End Adventures expecting sea bass to move into the 5-to-15-mile range as the water cools. NCDMF&#x27;s recreational size and bag limits table, effective Nov. 1, 2026, and the proclamations index, both read this morning, Sunday.<span class="src"><a href="https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits" target="_blank" rel="noopener nofollow">NCDMF</a></span></li><li><span class="place">Going out · Southern flounder and striped bass (closed)</span> &mdash; Not closing, closed: proclamation FF-27-2026, issued June 3, 2026, by the division&#x27;s director and superseding FF-17-2026, reads that it shall be unlawful to possess flounder for recreational purposes except from 12:01 a.m. on Sept. 1, 2026, until 11:59 p.m. on Sept. 14, 2026, in internal coastal and joint fishing waters and Atlantic Ocean waters, with a 15-inch minimum and one fish per person per day inside that window, and the NCDMF table lists flounder of all species as unlawful to possess and links that proclamation. The other flounder proclamations on the current index are all commercial, the newest FF-51-2026 of Nov. 20, effective Nov. 24, and none touches the recreational closure. The table&#x27;s striped bass line reads unlawful to possess with note (A) reading that in the Central Southern Management Area, where Topsail sits, it is unlawful to possess striped bass including hybrid bass, that the Albemarle Sound season is closed and that the Atlantic Ocean carries one per person per day in a 28- to 31-inch total length slot year-round; tarpon are unlawful to possess. The index&#x27;s newest entry is FF-52-2026 of Nov. 23, effective Nov. 25, on commercial spiny dogfish, and nothing has been issued since. NCDMF&#x27;s recreational size and bag limits table, effective Nov. 1, 2026, the proclamations index and FF-27-2026, all read this morning, Sunday.<span class="src"><a href="https://www.deq.nc.gov/marine-fisheries/fisheries-management-proclamations/2026/flounder-recreational-internal-coastal-and-joint-fishing-waters-and-atlantic-ocean-waters/open" target="_blank" rel="noopener nofollow">NCDMF</a></span></li></ul>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">On the Water</div>
+  <div class="two-col-briefs"><div class="wv-block sm-water">
+      <p class="wv-block-label">West Virginia</p>
+      <ul class="roundup"><li><span class="place">Williams River</span> &mdash; 287 cfs, 2.37 feet at 5:15 a.m., both trends reading falling in the fetcher&#x27;s comparison against 633 cfs and 3.18 feet. 287 cfs - pushy. Wadeable at the edges, not across. The gauge at Dyer reads 287 cfs and 2.37 feet at 5:15 a.m., falling, and the fetcher&#x27;s comparison puts it against 633 cfs and 3.18 feet; the USGS instantaneous record says those comparison figures are Friday morning&#x27;s water, not Saturday&#x27;s. The series shows the river crested at 726 cfs between 12:30 and 12:45 a.m. Friday after Thanksgiving night&#x27;s surge, sat at 628 cfs and 3.17 feet at 6 a.m. Friday, read 397 cfs and 2.67 feet at 5:15 a.m. Saturday, the numbers in Saturday&#x27;s paper, and has come down another 110 cfs and three-tenths of a foot since: 335 at 2 p.m. Saturday, 310 at 6 p.m., 293 at midnight, 287 at 4 a.m. and 287 at 5:15. That is a recession flattening out, about 20 cfs an hour on Friday, 10 an hour through Saturday and three an hour overnight, 439 cfs below the crest over 53 hours and still falling. The fetcher&#x27;s verdict is the paper&#x27;s and the gauge, not the trend, sets it: 287 cfs - pushy. Wadeable at the edges, not across. Saturday&#x27;s paper put the small-fly water back under about 300 cfs and the gauge is 13 cfs under that line this morning, but at the rate it is dropping the river will spend Sunday where it sits, still carrying colour, so the pocket water, plunge pools and undercut banks the config records are still a tight-line nymph problem fished from the near bank: a dark stonefly nymph on point with a caddis larva on the dropper, stoneflies and caddis being the forage, weighted to the bottom and fished short in the soft inside seams and the tails of the plunge pools; a sculpin streamer on a sink tip swung under the undercut banks in the first hour of light, sculpin being the third forage the config lists. The leader lengthens and the flies shrink only when the colour drops out, and that is a thing to see on the water, not a number to read off the gauge. Edges only, no crossing.<span class="src">USGS 03186500 (Williams River at Dyer), instantaneous series read this morning; config.SPORTSMAN_WATERS</span></li><li><span class="place">Ohio River at Point Pleasant</span> &mdash; 25.48 feet at 5 a.m., steady against 25.25 in the fetcher&#x27;s comparison. 25.5 ft — normal pool. Ordinary bank access. This is the upstream bracket, the pool side, 14 miles above the dam. Normal pool and ordinary bank access, and the fetcher&#x27;s trend has turned from three mornings of rising to steady; its comparison figure of 25.25 is Friday&#x27;s water rather than Saturday&#x27;s, which the USGS series puts at 25.79 at 5 a.m. Saturday, the number in Saturday&#x27;s paper, so by the paper&#x27;s own record the pool is 0.31 of a foot lower than it was 24 hours ago, having topped out at 25.83 at 5 p.m. Saturday and eased to 25.43 by 11 p.m. before settling at 25.48 this morning. A pool that has stopped coming up and is holding within a few tenths fishes structure again rather than only the slack behind it: the faces and ends of the wing dams and the riprap, with the current along them easier than it was Saturday but the water still carrying the colour Thursday night&#x27;s rain put into it. Shad are the forage the config records, so a shad-pattern swimbait on a half-ounce head along the seam off the end of each wing dam, white in the clearer stretches and chartreuse where the colour holds; a jig with a crawfish trailer, the other forage on the list, dragged down the riprap on the slow side; and the barge cuts for the fish that moved out of the current while the pool was rising and have not yet come back out. The R.C. Byrd tailwater itself is not gauged.<span class="src">USGS 03201500 (Ohio River at Point Pleasant), instantaneous series read this morning; config.SPORTSMAN_WATERS</span></li><li><span class="place">Ohio River at Huntington</span> &mdash; 28.72 feet at 5 a.m., rising against 26.94 in the fetcher&#x27;s comparison. 28.7 ft and rising — up and pushing. Expect colour and current; fish the slack behind anything solid. This is the downstream bracket, below the dam, not the tailwater reading, which the Corps publish and this pipeline cannot fetch. The fetcher&#x27;s verdict is up and pushing for the second morning, and its comparison figure of 26.94 is Friday&#x27;s water: the USGS series reads 28.13 at 5 a.m. Saturday, the number in Saturday&#x27;s paper, 28.35 at 5 p.m., 28.67 at 11 p.m. and 28.72 this morning, so the gauge is up 0.59 of a foot on the day and the rise has slowed to five hundredths over the last six hours, the Kanawha&#x27;s water arriving below the dam a day behind its arrival in the pool above. Up and coloured, the Ohio fishes the slack behind structure, not the structure itself: the eddy on the downstream side of the lock wall, the dead water at the ends of the wing dams and inside the barge cuts, and the slack side of the riprap where the bank current eases. Skipjack and shad, the forage the config records, get pushed into those eddies by the current, so a one-ounce white or chartreuse spoon or a heavy shad-pattern jig worked along the edge of the churn where it meets the slack, or a live or cut skipjack on the bottom in the eddy itself, covers the hybrids and the catfish, and a high, dirty river at the end of November is first a catfish bite on cut bait in the slack. Sauger hold on the bottom at the tail of the seams and take a blade bait or a jig and minnow fished vertically in the slack behind the lock wall; the crawfish-colour jig on the riprap is the slack-side pattern while the water holds this high.<span class="src">USGS 03206000 (Ohio River at Huntington), instantaneous series read this morning; config.SPORTSMAN_WATERS</span></li></ul>
+    </div><div class="wv-block sm-water">
+      <p class="wv-block-label">North Carolina</p>
+      <ul class="roundup"><li><span class="place">Topsail Sound</span> &mdash; Sound at Hampstead: high 11:30 PM (Sat) at 3.2 ft, low 5:47 AM at -0.1 ft, high 12:06 PM at 4.1 ft, low 6:48 PM at 0.2 ft. Surf at Ocean City Beach pier: low 4:19 AM at -0.1 ft, high 10:58 AM at 5.3 ft, low 5:27 PM at 0.1 ft, high 11:31 PM at 4.0 ft. Water 56.3F at Beaufort, 60 miles up the coast, observed 5:36 a.m. Moon waning gibbous, 76% illuminated, 19.5 days old. Fish the moving water either side of high at 11:30 PM (Sat) and 12:06 PM in the sound. The first event in the sound&#x27;s table is tagged Saturday: the 11:30 PM (Sat) high at 3.2 feet is last night&#x27;s tide, carried over because the lunar day runs 50 minutes longer than the calendar one and only three events fall inside Sunday at Hampstead; the next sound high after 12:06 PM comes after midnight and belongs to Monday&#x27;s table. The moon is a waning gibbous at 76% and 19.5 days old, two or three days short of the last quarter, so the tides are running down toward neap and the swings keep narrowing: the sound rises 4.2 feet from the 5:47 AM low at -0.1 to the 12:06 PM high at 4.1, against 4.7 feet on Saturday&#x27;s morning flood, and the afternoon ebb drops 3.9 feet to the 6:48 PM low at 0.2. The surf station at Ocean City Beach pier runs ahead of the sound, 88 minutes on the morning low, 68 on the midday high and 81 on the evening low, the shallow sound draining slower than it fills, so the ebb at the crew&#x27;s spot runs six hours and 42 minutes, from 12:06 to 6:48. The water at Beaufort read 56.3F at 5:36 a.m., down half a degree on Saturday&#x27;s 56.8F after Saturday&#x27;s 3.8-degree drop, so the sound is holding in the mid-50s rather than falling further. The Fisherman&#x27;s Post Topsail and Sneads Ferry report, a monthly, is dated Nov. 1 and is 28 days old, with no December report posted as of this morning, so it is the month&#x27;s pattern and not this morning&#x27;s conditions: East Coast Sports reports the piers taking red drum of 32 inches and more on the north end, smaller reds and the occasional trout in the sound and surf, with the bite shifting to almost exclusive trout as the weather cools; Native Son has trout in the main creeks on the 5-to-8-foot seams and cut bait the best producer for the reds inside; Speckled Specialist reports plenty of smaller trout with some to 28 inches, live shrimp under a cork in 4 to 8 feet, 3/16-ounce jig heads with a soft plastic for artificials, and black drum to 18 inches on the same floated shrimp over structure; Carolina Flats has topwater early to locate trout, deeper holes later and soft plastics for reds on the oyster and grass banks; Jolly Roger Pier reports scattered speckled trout, Virginia mullet and spot on the bottom at night and bluefish thick in the early mornings; Surf City Pier has pompano, black drum and croaker on the bottom. Tied to Sunday&#x27;s table and water at 56.3F: the morning low at 5:47 AM is dead water at first light, and the flood that follows it into the 12:06 PM high is the day&#x27;s first window, trout on the last two hours of the flood, roughly 10 a.m. to noon, along the grass edges and the ICWW channel edge with a quarter-ounce jig head and a small soft plastic crawled on the bottom of the 5-to-8-foot creek seams, slower and deeper than the month&#x27;s 3/16-ounce pattern in water this cold, or a live shrimp or a mud minnow under a popping cork over the oyster bars as they flood, mud minnows and shrimp being the forage the config records; the slack at the top of the tide around noon is the hour to move, not fish. Red drum&#x27;s window, the last of the fall, runs roughly 4:30 p.m. to the 6:48 PM low and into dusk, cut mullet or menhaden on a half-ounce head a couple of feet off the creek-channel edges where the draining grass dumps shrimp, finger mullet and mud minnows, or a soft plastic over the oyster bars as the water leaves them, with the long neap-side ebb keeping the bait in the channels until dark. Trout again on the first of the evening flood after the 6:48 PM low, which runs after dark toward a high that is Monday&#x27;s, so the dock lights on that flood are the night trout water, a small soft plastic or a live shrimp drifted through the edge of the light where it meets the channel. Spot and sea mullet take bloodworm or shrimp on a two-hook bottom rig in the ICWW channel on the moving water of that evening flood. Sheepshead want the pilings on either moving tide. Flounder are release only under FF-27-2026.<span class="src">NOAA CO-OPS 8657813 (sound), 8657419 (surf), 8656483 (Beaufort); NWS Wilmington (NCZ106, none active); NWS Newport/Morehead City (NCZ199, none active); Fisherman&#x27;s Post, Topsail/Sneads Ferry November 2026 report (Nov. 1); reference/topsail-fishing.md; NCDMF</span></li></ul>
+    </div><table class="tide-table"><caption>Topsail tides — the full day</caption><tr><th>Water</th><th>High</th><th>Low</th><th>High</th><th>Low</th></tr><tr><td>Sound (where you fish)</td><td>11:30 PM (Sat)<br>3.2 ft</td><td>5:47 AM<br>-0.1 ft</td><td>12:06 PM<br>4.1 ft</td><td>6:48 PM<br>0.2 ft</td></tr><tr><td>Ocean (surf)</td><td>4:19 AM<br>-0.1 ft</td><td>10:58 AM<br>5.3 ft</td><td>5:27 PM<br>0.1 ft</td><td>11:31 PM<br>4.0 ft</td></tr></table></div>
+</section>
+  </div>
+
+  <div class="kicker">Marshall won in Monroe and advanced on penalties in Huntington, FC Cincinnati swept top-seeded Nashville and Auburn ended Alabama&#x27;s unbeaten home run against unranked teams; the Hatsu basho opens Jan. 10 in Tokyo, 42 days out.</div>
+
+  <div class="footer-note">Compiled from box scores, standings pages, agency publications and gauge records</div>
+
+  <nav class="paper-nav paper-nav-foot" aria-label="Sections, repeated"><a href="../home.html">Home</a><a href="../today.html">The News Desk</a><a href="../weather/">The Weather Claude</a></nav>
+
+</div>
+</body>
+</html>
