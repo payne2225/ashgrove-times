@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img"
+     aria-label="Sketch: a man on a night stage with both arms raised, drawn as a contour with no facial detail, beneath a huge party flag billowing across the top two-thirds of the frame in three horizontal bands with a looping two-letter mark, two microphones on a stand at the right and a lit strip along the front of the stage.">
+  <defs>
+    <style>
+      .ink   { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid   { opacity: 0.55; }
+    </style>
+  </defs>
+
+  <!-- Stage backdrop: a flat panel, a few faint rules, a column at the far left. -->
+  <g class="ink faint" stroke-width="1.2">
+    <path d="M40 520 H1160 M40 720 H1160"/>
+    <path d="M70 40 V800 M110 40 V800"/>
+    <path d="M70 300 H110 M70 560 H110"/>
+  </g>
+
+  <!-- THE FLAG: three bands, hanging heavy from the upper left and lifting to the right
+       in a long billow; the lower edge curls back under itself near the centre. -->
+  <g class="ink" stroke-width="2.6">
+    <!-- outer edge -->
+    <path d="M150 60 C 260 40, 420 30, 640 42 S 1060 70, 1180 40"/>
+    <path d="M150 60 C 140 160, 150 260, 180 330 C 200 380, 250 400, 330 395 C 420 390, 480 360, 560 370 C 680 385, 760 420, 900 410 C 1020 402, 1100 380, 1180 360"/>
+    <!-- fold line where the flag turns under near the hand -->
+    <path class="mid" d="M180 330 C 230 320, 300 300, 360 315 C 430 332, 470 355, 560 370"/>
+  </g>
+  <!-- the two seams between the bands, following the billow -->
+  <g class="ink" stroke-width="1.8">
+    <path class="mid" d="M152 150 C 300 120, 480 110, 660 135 S 1000 190, 1180 150"/>
+    <path class="mid" d="M160 250 C 320 220, 500 215, 700 250 S 1020 310, 1180 270"/>
+  </g>
+  <!-- ripples across the cloth -->
+  <g class="ink faint" stroke-width="1.4">
+    <path d="M300 70 C 340 100, 330 140, 360 180 S 380 250, 350 300"/>
+    <path d="M900 60 C 930 110, 920 170, 960 220 S 990 330, 950 380"/>
+    <path d="M1060 70 C 1080 130, 1070 190, 1100 250 S 1120 340, 1090 380"/>
+    <path d="M520 200 C 560 215, 600 212, 640 225"/>
+    <path d="M760 300 C 800 318, 840 312, 880 330"/>
+  </g>
+  <!-- the looping two-letter mark on the middle band, read as shape, not lettering -->
+  <g class="ink" stroke-width="3.2">
+    <path d="M560 120 C 540 150, 545 185, 575 205 C 585 212, 600 208, 605 198"/>
+    <path d="M615 100 C 640 90, 670 100, 672 130 C 674 160, 650 178, 625 170 L 625 215"/>
+    <path d="M700 110 C 726 100, 756 110, 758 140 C 760 170, 736 188, 710 180 L 710 225"/>
+  </g>
+
+  <!-- THE FIGURE: a contour, arms raised high and wide, head a plain oval, no facial detail. -->
+  <g class="ink" stroke-width="2.8">
+    <!-- head -->
+    <ellipse cx="400" cy="415" rx="36" ry="44"/>
+    <path class="mid" d="M368 395 C 380 372, 420 372, 434 392"/>
+    <!-- neck and open collar -->
+    <path d="M386 457 L 384 480 M416 457 L 420 480"/>
+    <path d="M372 486 L 400 512 L 430 486"/>
+    <!-- jacket: shoulders, lapels, body -->
+    <path d="M330 500 C 350 480, 372 478, 384 480"/>
+    <path d="M470 500 C 450 480, 428 478, 420 480"/>
+    <path d="M330 500 C 300 540, 292 600, 296 660 L 302 700"/>
+    <path d="M470 500 C 500 540, 508 600, 504 660 L 498 700"/>
+    <path d="M384 480 L 372 560 L 390 700 M420 480 L 436 560 L 414 700"/>
+    <path class="mid" d="M372 560 L 400 512 L 436 560"/>
+    <!-- shirt front -->
+    <path class="faint" d="M400 530 V 700"/>
+    <!-- left arm raised -->
+    <path d="M330 500 C 300 470, 250 430, 225 405 C 200 380, 178 358, 165 342"/>
+    <path d="M345 520 C 318 494, 272 456, 248 432 C 224 410, 204 388, 190 370"/>
+    <!-- left hand gripping the flag edge -->
+    <path d="M165 342 C 150 330, 146 320, 150 310 C 158 302, 172 310, 180 322"/>
+    <path d="M190 370 C 198 362, 192 352, 180 342"/>
+    <!-- right arm raised -->
+    <path d="M470 500 C 500 470, 550 430, 575 405 C 600 380, 622 358, 635 342"/>
+    <path d="M455 520 C 482 494, 528 456, 552 432 C 576 410, 596 388, 610 370"/>
+    <!-- right hand -->
+    <path d="M635 342 C 650 330, 654 320, 650 310 C 642 302, 628 310, 620 322"/>
+    <path d="M610 370 C 602 362, 608 352, 620 342"/>
+    <!-- cuffs -->
+    <path class="mid" d="M186 365 L 204 385 M614 365 L 596 385"/>
+  </g>
+
+  <!-- MICROPHONES: two heads on a shared stand at the right, a box beneath. -->
+  <g class="ink" stroke-width="2.4">
+    <ellipse cx="770" cy="470" rx="14" ry="22"/>
+    <ellipse cx="830" cy="470" rx="14" ry="22"/>
+    <path d="M770 492 V 530 M830 492 V 530"/>
+    <path d="M770 530 C 790 545, 810 545, 830 530"/>
+    <path d="M800 540 V 700"/>
+    <path d="M780 700 H 820"/>
+  </g>
+  <g class="ink mid" stroke-width="1.6">
+    <path d="M764 455 H 776 M764 465 H 776 M764 475 H 776 M824 455 H 836 M824 465 H 836 M824 475 H 836"/>
+  </g>
+  <!-- the dark box at the stage edge -->
+  <g class="ink" stroke-width="2">
+    <rect x="690" y="600" width="190" height="100"/>
+    <path class="faint" d="M700 660 H 870"/>
+  </g>
+
+  <!-- THE LIT STRIP along the front of the stage. -->
+  <g class="ink" stroke-width="2.4">
+    <path d="M40 720 H 1160 M40 760 H 1160"/>
+  </g>
+  <g class="ink mid" stroke-width="1.8">
+    <path d="M60 740 H 180 M220 740 H 300 M340 740 H 520 M560 740 H 640 M680 740 H 820 M860 740 H 980 M1020 740 H 1140"/>
+  </g>
+  <g class="ink faint" stroke-width="1.2">
+    <path d="M40 790 H 1160 M40 830 H 1160"/>
+    <path d="M200 760 V 830 M600 760 V 830 M1000 760 V 830"/>
+  </g>
+</svg>
