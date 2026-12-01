@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img"
+     aria-label="Sketch: a long dark armored train carriage with square windows and an open door at a night platform, a line of overcoated figures drawn as contours with no facial detail standing beside it, a guard in a peaked cap at the far end, a small flag on a pole and the grille of a black limousine at the right edge.">
+  <defs>
+    <style>
+      .ink   { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid   { opacity: 0.55; }
+    </style>
+  </defs>
+
+  <!-- The carriage: roofline, waist rail, underframe, receding to the right -->
+  <g class="ink" stroke-width="2.6">
+    <path d="M0 18 C 300 10, 700 22, 1200 40"/>
+    <path d="M0 70 C 400 66, 800 78, 1200 92"/>
+    <path d="M0 410 C 400 392, 800 352, 1200 300"/>
+  </g>
+  <g class="ink mid" stroke-width="1.6">
+    <path d="M0 250 C 400 244, 800 236, 1200 226"/>
+    <path d="M0 262 C 400 256, 800 248, 1200 238"/>
+  </g>
+
+  <!-- Windows: square, round-cornered, shrinking down the carriage -->
+  <g class="ink" stroke-width="2.2">
+    <rect x="135" y="85" width="60" height="120" rx="8"/>
+    <rect x="285" y="80" width="62" height="88" rx="8"/>
+    <rect x="575" y="98" width="62" height="80" rx="7"/>
+    <rect x="685" y="104" width="44" height="70" rx="6"/>
+  </g>
+  <g class="ink faint" stroke-width="1.2">
+    <path d="M145 100 L185 190 M296 92 L336 156 M585 110 L625 168 M693 114 L721 166"/>
+  </g>
+
+  <!-- The open door, dark, with a hand rail -->
+  <g class="ink" stroke-width="2.4">
+    <path d="M495 20 V 270 M545 24 V 262"/>
+    <path d="M495 20 H545"/>
+    <path class="mid" d="M555 100 V 240"/>
+  </g>
+  <g class="ink faint" stroke-width="1">
+    <path d="M505 40 V250 M515 40 V250 M525 40 V250 M535 40 V250"/>
+  </g>
+
+  <!-- Platform edge and paving lines -->
+  <g class="ink mid" stroke-width="1.6">
+    <path d="M0 470 C 400 440, 800 380, 1200 330"/>
+    <path class="faint" d="M300 630 L 560 400 M640 630 L 760 380 M980 630 L 980 360"/>
+  </g>
+  <path class="ink mid" stroke-width="2" d="M290 330 L 420 324 L 420 340 L 290 346 Z"/>
+
+  <!-- Overcoated figures, contours only, no faces -->
+  <g class="ink" stroke-width="2.4">
+    <!-- far left, cropped -->
+    <ellipse cx="10" cy="60" rx="30" ry="34"/>
+    <path d="M-10 110 C 30 120, 50 200, 60 300 L 70 630"/>
+    <ellipse cx="70" cy="70" rx="26" ry="32"/>
+    <path d="M40 120 C 90 120, 110 200, 118 300 L 120 600"/>
+    <ellipse cx="118" cy="55" rx="24" ry="30"/>
+    <path d="M90 100 C 140 100, 150 180, 155 300 L 150 520"/>
+    <!-- woman in a dark coat -->
+    <ellipse cx="245" cy="88" rx="24" ry="30"/>
+    <path d="M228 112 C 205 150, 210 250, 212 340 L 300 340 C 300 250, 300 150, 265 112"/>
+    <path d="M222 340 L 226 410 M285 340 L 280 410"/>
+    <!-- second woman, centre -->
+    <ellipse cx="368" cy="68" rx="22" ry="28"/>
+    <path d="M350 92 C 320 130, 312 250, 312 380 L 418 380 C 418 250, 408 130, 388 92"/>
+    <path d="M360 210 C 372 216, 386 216, 396 210"/>
+    <!-- man in a long leather coat -->
+    <ellipse cx="468" cy="62" rx="26" ry="30"/>
+    <path d="M440 92 C 410 120, 412 220, 418 345 L 528 345 C 532 220, 530 120, 495 92"/>
+    <path class="mid" d="M470 100 L 470 340"/>
+    <path d="M460 345 L 458 405 M505 345 L 506 405"/>
+    <!-- guard in a peaked cap, far end -->
+    <ellipse cx="757" cy="58" rx="16" ry="20"/>
+    <path d="M736 42 L 778 42 L 770 30 L 744 30 Z"/>
+    <path d="M736 78 C 724 110, 724 160, 728 200 L 786 200 C 790 160, 790 110, 778 78"/>
+  </g>
+
+  <!-- Flag on a short pole -->
+  <g class="ink" stroke-width="2">
+    <path d="M662 140 V 250"/>
+    <path d="M662 142 C 654 170, 670 200, 662 230"/>
+  </g>
+
+  <!-- The limousine, cropped at right: bonnet, headlamp, grille -->
+  <g class="ink" stroke-width="2.6">
+    <path d="M1200 150 C 1050 170, 860 210, 760 230 C 690 250, 650 300, 640 360 L 645 410"/>
+    <path d="M660 250 C 700 252, 720 300, 690 318 C 670 312, 655 290, 660 250 Z"/>
+    <path d="M740 290 L 800 284 L 800 380 L 740 386 Z"/>
+  </g>
+  <g class="ink mid" stroke-width="1.4">
+    <path d="M752 290 V384 M764 289 V383 M776 288 V382 M788 286 V380"/>
+    <path d="M645 410 C 760 400, 950 390, 1200 380"/>
+  </g>
+</svg>
