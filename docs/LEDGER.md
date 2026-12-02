@@ -8115,3 +8115,40 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 **Jim, pre-post.** Jim's desk reported `DRAFT OK 2026-12-01: 3350 characters, ready for the 7:15 post` at about **5:43** (about four minutes). Highest risk none (SPC Day 1 Marginal only in southern California and Arizona); 7 alerts, all one NWS Charleston Special Weather Statement (fog, freezing bridges, till 9 AM) counted at seven seats; `refresh_check.py --basis` 0 significant, nobody tagged. One `fetch_weather.py` run, no 429s. Two chunks (1,730 / 1,619). `DRAFTED 2026-12-01: pushed` at **5:47:47**; weather page pushed **5:47:52** (57c51b7). Digest dry run 1,077 embed chars with the hero.
 
 **Post record, 2026-12-01.** Interim `send_later` (trig_011y74qVZena7FRi2kt9PqC2) fired 11:52:05 UTC into a fresh container (uptime 0, checkouts, hero PNG, briefing.txt and the scratchpad survived); `morning_gate.py wake` then printed `WAKE 6:55 AM ET = 2026-12-01T11:55:00Z (in 165 s)`, set as trig_01NsR87vWgRoMYPrhZVotqFT, which fired 11:55:41 UTC (41 s late). `CLAIMED 2026-12-01: by supervisor` 6:55:48; digest `OK: Edition No. 116 - 2026-12-01 digest posted to live channel (1077 embed chars, hero ashgrove-2026-12-01.png, link yes)` at **7:00:01**, message 1577293187524071536, `degraded: []`; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s) as Jim Claudtore to live channel` at **7:15:02**; `MARKED 2026-12-01: posted at 7:15 AM ET by supervisor` 7:15:05; weather page re-rendered with nothing to commit. Home, the dated Times, sportsman and weather pages all 200 at about 7:15. Both posts landed on their slots.
+
+## 2026-12-02 — No. 117 (Times) and No. 107 (Sports & Sportsman)
+
+**Pre-post record, 2026-12-02.** Forty-ninth morning on the rebuilt routine and the thirty-second winter one. `morning_gate.py` printed `GO 2026-12-02: the 5:39 AM ET fire builds today's papers`; first command 5:39 EST; pip installed clean, then the system Pillow shadowed the pip one (`cannot import name '_imaging'`) and cairosvg was missing; fixed at 5:40 with `python -m pip install --force-reinstall --no-deps pillow` and `python -m pip install cairosvg` (sixth morning running). Jim's desk spawned 5:39. `fetch_stats.py` four entries, no errors; `fetch_fishing.py` no errors; `fetch_standings.py` 0 clubs (MLB offseason). Eight research desks spawned about 5:41 and reported 5:43 to 5:47. Both papers validated on the first pass (advisories only). Both pushed **5:48:42** (2dc777c). `WAKE 6:53 AM ET = 2026-12-02T11:53:46Z (in 3900 s) INTERIM` and the `send_later` set 5:48:48 (trig_015PAs1YRh1CSoqj3qG3ZTwQ), before anything of Jim's.
+
+### Editorial notes
+- lead: **warren-buffett-dies-96** — Berkshire announced Tuesday he died at 96 (CBS 6:08 p.m., PBS NewsHour/AP 6:24 p.m., NBC tributes; France24 confirms). Where and how he died not stated in any page opened, so not printed; net worth disputed ($158B CBS vs $160bn AJ), not printed. **Next:** arrangements, Berkshire share move, Abel/Howard Buffett statements.
+- art: rung 2, `art/2026-12-02-scitech.svg`, the Gaia spacecraft from ESA's illustration on Space.com's og:image (both Buffett images were face portraits). ~30 paths, skirt lines clipped behind the housing. Hero PNG 82,802 bytes.
+- stat strip: S&P 500 7,404.20 +0.81%, Dow 50,935.33 +0.22%, Nasdaq 24,800.05 +1.31%, Bitcoin $59,600 -2.51%.
+- weather ear: "Wednesday's forecast lands at 7:15, from Jim Claudtore."
+- cut at the editor's desk: Kim-Xi "important consensuses" (World fifth brief; Kim home Thursday), PG snowfall warning (Jim had it), Vienna pizza-place line (light). Lead alternate was Jensen Huang's closed-door House testimony.
+
+### Covered slugs, 2026-12-02
+- us: schumer-keeps-leadership-38-12 (closes the Van Hollen thread), scotus-ar15-ban-arguments (arguments today; follow tenor), house-passes-energy-permitting (249-176, Capito co-wrote; follow signing), socal-storm-one-presumed-dead (Ventura nearly 10 in.).
+- world: mauritania-migrant-boat-224-dead (Euronews; aboard count disputed, not printed), eisenkot-coalition-deals-48-seats (CBS says mandate Dec. 6; PBS/AP says by Friday or extension to Dec. 20 — watch), russia-850-drones-bryansk-kharkiv (France24), paraguay-ocampos-arrest-ueno (PBS; questioning Wednesday).
+- wv: marfork-two-raleigh-mines-96-jobs (WARN, Jan. 30), medicaid-work-rules-grace-period, parole-board-habeas-petitions (H-D carrying WV Watch), wveug-firstenergy-surcharge-petition. Regional: huntington_cabell salt-rock-grave-digger-trial-march-9; putnam_kanawha charleston-sewer-relining-fumes. No line: mid_ohio_valley (pizza cut), nicholas_webster, summers_new_river. Away: park-mccullough-tree-lighting (Sat. Dec. 5). Hotspots: cabin cowen-canoe-kiosk (Nov. 18, Echo Dec. 1); topsail ntb-most-accesses-reopened (13 beach + 1 sound still closed).
+- bc: pg-draft-2027-budget-2-08 (council decides January), bc-return-to-office-jan-4, bc-severance-17m-152-staff, federal-breach-125000-export-files, ontario-ad-spending-114-9m.
+- scitech: gaia-dr4-release-today (8:45 a.m. ET; follow results), earth-week-above-2c, microwave-cement-20-seconds, potatoes-lunar-simulant. ai: uk-aisi-letter-burnham, lattice-attack-real-but-impractical (CIRG thread), gray-swan-reward-hacking.
+- S&S: WVU 87-46 Mercyhurst; Watson out for season (Sanders starts); Burrow ankle; Chelsea without Joao Pedro; Evander MLS Best XI; Reds sign Montas + three; Pirates trade Brannigan, sign Sears. Sat out Hannan, USMNT. Sumo: Arashifuji off winter tour (cellulitis), Ichiyamamoto ankle; Hatsu Jan. 10, 39 days.
+
+### Forward-dated
+- Dec. 3: Hasan execution date (stayed; appeal ruling pending). Kim home Thursday.
+- Dec. 4: Canada November LFS. Anthropic Commons/METR reply due.
+- Dec. 5: Crew MLS semifinal 7:30 p.m. ET (venue TBD); Park-McCullough tree lighting; Hillcrest pheasant closes.
+- Dec. 6: FC Cincinnati at Charlotte noon ET; WV caucus nominees; Israel mandate (date disputed); WV buck firearms closes.
+- Dec. 9: Bank of Canada decision; WVU men at Pitt 6 p.m. ET. Dec. 10: Cowen mill auction closes. Dec. 14: Huntington District 3 applications close; muzzleloader opens.
+- Jan. 10: Hatsu basho opens.
+
+### Follow-ups and access
+- Surf City farmers-market zoning vote outcome still unfound; Topsail Beach accesses 16/19/20; Act 250 SVC decision; PG soccer nationals bid vote still unreported.
+- Williams: fetcher baseline bug fifth morning, and today it printed the WRONG DIRECTION (557 cfs "rising"; USGS record falling from 884 a day earlier, Monday crest 1,140). Desk corrected the trend in prose from the USGS record; needs a code fix from Nate.
+- Fisherman's Post feed now 403 to curl's default UA (browser UA works). NPR RSS 403. Ars refuses WebFetch (curl with browser UA works). webconews.com curl 403 (WebFetch OK). VTDigger feed 403.
+- NC: SF-4-2026 (Dec. 1, commercial oysters, Pamlico Sound) is new; no recreational change.
+
+**Jim, pre-post.** Jim's desk reported `DRAFT OK 2026-12-02: 3265 characters, ready for the 7:15 post` at about **5:43**. Highest risk none; 1 alert (ECCC yellow Snowfall Warning, Prince George; Kirsten tagged); fetch_errors empty. Two chunks (1,871 / 1,393). `DRAFTED 2026-12-02: pushed` about 5:48:50; weather page pushed **5:48:55** (7c35cec). Digest dry run 1,081 embed chars with the hero.
+
+**Post record, 2026-12-02.** Interim `send_later` fired 11:53:30 UTC into a fresh container (uptime 0; checkouts, hero PNG, briefing.txt and scratchpad survived). `morning_gate.py wake` then printed `NOW: it is 6:53 AM ET`, so the wake steps ran in that turn with no second `send_later`. `CLAIMED 2026-12-02: by supervisor` 6:53:46; digest `OK: Edition No. 117 - 2026-12-02 digest posted to live channel (1081 embed chars, hero ashgrove-2026-12-02.png, link yes)` at **7:00:01**, message 1577655574735224962, `degraded: []`; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s) as Jim Claudtore to live channel` at **7:15:02**; `MARKED 2026-12-02: posted at 7:15 AM ET by supervisor` 7:15:05; weather page re-rendered with nothing to commit. Both posts landed on their slots.
