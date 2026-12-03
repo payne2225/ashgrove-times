@@ -1419,3 +1419,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-02 — Render deps: system Pillow shadowed the pip one and cairosvg was missing; fixed at 5:40 before any render (sixth morning running).
 - 2026-12-02 — Williams River: `fetch_fishing.py`'s 24-hour baseline bug, fifth morning, and the first time it printed the wrong DIRECTION (557 cfs "rising" while the USGS 15-minute record shows it falling from 884). The Sports & Sportsman desk corrected the trend in prose from the USGS record; the fetcher needs a code fix from Nate.
 - 2026-12-02 — Thin notebook: no regional line for nicholas_webster or summers_new_river after a full feed sweep (MetroNews, WCHS, Lootpress, WOAY, WVNS, Register-Herald).
+- 2026-12-03 — Render deps: system Pillow shadowed the pip one and cairosvg was missing; fixed at 5:40 before any render (seventh morning running).
+- 2026-12-03 — Gauge fetcher 24-hour baseline bug, sixth morning, now at all three USGS gauges (Williams, Huntington); Sports desk corrected the trend in prose from the USGS record. Needs a code fix.
+- 2026-12-03 — Thin notebook: no regional line for nicholas_webster or summers_new_river (Summers sheriff scam alert at the 48h edge, cut).
+- 2026-12-03 — Sumo sourcing: r/Sumo 403/login wall and Japan Times 402; sumo line cites Nikkan Sports.

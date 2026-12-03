@@ -8152,3 +8152,34 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 **Jim, pre-post.** Jim's desk reported `DRAFT OK 2026-12-02: 3265 characters, ready for the 7:15 post` at about **5:43**. Highest risk none; 1 alert (ECCC yellow Snowfall Warning, Prince George; Kirsten tagged); fetch_errors empty. Two chunks (1,871 / 1,393). `DRAFTED 2026-12-02: pushed` about 5:48:50; weather page pushed **5:48:55** (7c35cec). Digest dry run 1,081 embed chars with the hero.
 
 **Post record, 2026-12-02.** Interim `send_later` fired 11:53:30 UTC into a fresh container (uptime 0; checkouts, hero PNG, briefing.txt and scratchpad survived). `morning_gate.py wake` then printed `NOW: it is 6:53 AM ET`, so the wake steps ran in that turn with no second `send_later`. `CLAIMED 2026-12-02: by supervisor` 6:53:46; digest `OK: Edition No. 117 - 2026-12-02 digest posted to live channel (1081 embed chars, hero ashgrove-2026-12-02.png, link yes)` at **7:00:01**, message 1577655574735224962, `degraded: []`; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s) as Jim Claudtore to live channel` at **7:15:02**; `MARKED 2026-12-02: posted at 7:15 AM ET by supervisor` 7:15:05; weather page re-rendered with nothing to commit. Both posts landed on their slots.
+
+## 2026-12-03 — No. 118 (Times) and No. 108 (Sports & Sportsman)
+
+**Record, 2026-12-03.** `morning_gate.py` printed `GO 2026-12-03: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean, then the system Pillow / missing cairosvg fix again at 5:40 (seventh morning). Jim's desk spawned 5:39 and reported `DRAFT OK 2026-12-03: 3641 characters, ready for the 7:15 post` about 5:43 (highest risk none; 1 alert, ECCC Snowfall Warning Prince George, Kirsten tagged; fetch_errors empty). Sports desk and six Times research desks spawned 5:39-5:41. `fetch_stats.py` four entries; `fetch_fishing.py` no errors; `fetch_standings.py` 0 clubs. Both papers validated (advisories only) and pushed **5:48:39** (e0ae03e). `WAKE 6:53 AM ET = 2026-12-03T11:53:39Z INTERIM`; `send_later` set 5:48:42 (trig_01EktvpbErLRiB8MwV9vUHdS). `DRAFTED 2026-12-03: pushed` and weather page **5:48:48** (891087f). Wake fired 11:53:59 UTC; `morning_gate.py wake` said `NOW`; `CLAIMED 2026-12-03: by supervisor` 6:54:10; digest `OK ... digest posted to live channel (1017 embed chars, hero, link yes)` at **7:00:00**, message 1578017962584178810, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 3 message(s)` at **7:15:06**; `MARKED 2026-12-03: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **scotus-ar15-argument** — moved from Wednesday's preview. NBC "conservatives skeptical", CBS "split", PBS "divided"; ban count NBC 10 states + D.C. vs PBS 11 + D.C. (NBC's attributed). Ruling expected by end of June.
+- art: rung 1, `art/2026-12-03-lead.svg`, Supreme Court facade with visitor line, sketched from PBS NewsHour's og:image (NBC's was a rifle product shot). Hero PNG 82,556 bytes.
+- stat strip: S&P 500 7,401.26 -0.04%, Dow 51,257.32 +0.63%, Nasdaq 24,689.01 -0.45%, Bitcoin $53,052 -10.98% (NSA post-quantum advisory story; CNBC tied the drop to crypto-security fears).
+- weather ear: "Jim Claudtore files Thursday's forecast at 7:15."
+- cut: NJ Barnegat/Lacey shooting (CBS only), school-meal sugar proposal, Ohio House recount (33h), MLB lockout (Sports' beat), Duffy $50B ATC; Hasina return by Dec. 31; Iran tanker mine claim; Weld bills, WVU enrollment, Morrisey grants (used via the Parkersburg regional line), $160K mailers; Carney climate framework (single unnamed source), CBC teen gambling; Amazon-New Glenn, China space weapon, Iowa lead, embryo models; Motional, Sanders speech.
+
+### Covered slugs, 2026-12-03
+- us: epstein-enforcement-bill-to-trump (watch signing), nsa-post-quantum-advisory (Bitcoin -11%), hasan-execution-reset-dec-5 (SCOTUS stay request pending), ice-training-ig-report.
+- world: bennett-six-defect-to-eisenkot (deadline Dec. 6), kyiv-obolon-mall-strike-4-dead (Russia claims 918 drones), un-famine-flashing-red, haiti-carrefour-offensive, korea-chief-justice-impeachment-motion (filing/Dec. 9 vote unconfirmed — check).
+- wv: mccuskey-black-lung-scotus-brief, leer-south-idled-again, marshall-enrollment-cliff-plan, pushkin-justice-coal-probe. Regional: huntington_cabell tta-frontier-outage; putnam_kanawha deaf-center-to-kanawha-city; mid_ohio_valley parkersburg-sewer-26m. No line: nicholas_webster, summers_new_river. Away: maums-heating-dismissal. Hotspots: cabin webster-classroom-phones (Nov. 20); topsail cama-fast-track-storm-permits.
+- bc: pg-depenau-acting-manager, kopar-arena-federal-fund, bc-dripa-appeal-delay, bc-chief-forester-retires, c39-final-vote (outcome today).
+- scitech: europa-clipper-flyby-today (3:14 p.m. ET), swot-el-nino-kelvin-waves, stanford-nbp-nanowires, arbosat-wood-samples. ai: perplexity-cairn-attack, character-ai-data-sale, gemini-4-live.
+- S&S No. 108: Chelsea 2-1 Palace; Liverpool 2-1 Sunderland; Burrow limited; Sanders starter; Crew at New England Sat. 7:30 p.m. ET; Marshall lost 86-75 UNCW; Ohio lost 85-82 Toledo; Spurs beat Toronto. Sat out Hannan, USMNT, Reds, Pirates. Sumo: Yoshinofuji Kumamoto tour stop (Nikkan Sports); Hatsu Jan. 10, 38 days.
+
+### Forward-dated
+- Dec. 3: C-39 final vote; Carney climate video; Europa Clipper flyby 3:14 p.m. ET; Huang before Senate Banking; Tottenham v Fulham 3 p.m. ET.
+- Dec. 4: Canada November LFS; Spurs at Dallas NBA Cup QF 9:30 p.m. ET.
+- Dec. 5: Hasan execution 2 p.m. ET (unless SCOTUS stays); Chelsea v Liverpool 7:30 a.m. ET (house derby); Crew at New England 7:30 p.m. ET; Point Pleasant parade moved to Saturday; Hillcrest pheasant closes.
+- Dec. 6: Eisenkot deadline; FC Cincinnati at Charlotte noon ET; Bengals at Browns 1 p.m. ET; WV buck firearms closes.
+- Dec. 9: Korea impeachment vote (discussed); Bank of Canada. Dec. 14: muzzleloader opens. Dec. 15: Seth Warner receipt auction closes. Jan. 10: Hatsu.
+
+### Follow-ups and access
+- Williams/Ohio gauge fetcher 24h-baseline bug, sixth morning, now at all three USGS gauges (Williams fetcher "24h ago" 878 vs USGS 557; Huntington "steady" while falling from 29.25 to 28.51). Corrected in prose; needs Nate's code fix.
+- r/Sumo returned a login page / 403; Japan Times sumo paywalled (402). PG Citizen 403/challenge; WV Watch and WOWK article pages bot-walled (read via their RSS). Euronews article link for the Kyiv strike 404'd from the index slug.
+- Surf City farmers-market zoning outcome still unfound. NTB newsflash items linked to the index page (no per-item URL captured).
