@@ -8183,3 +8183,35 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Williams/Ohio gauge fetcher 24h-baseline bug, sixth morning, now at all three USGS gauges (Williams fetcher "24h ago" 878 vs USGS 557; Huntington "steady" while falling from 29.25 to 28.51). Corrected in prose; needs Nate's code fix.
 - r/Sumo returned a login page / 403; Japan Times sumo paywalled (402). PG Citizen 403/challenge; WV Watch and WOWK article pages bot-walled (read via their RSS). Euronews article link for the Kyiv strike 404'd from the index slug.
 - Surf City farmers-market zoning outcome still unfound. NTB newsflash items linked to the index page (no per-item URL captured).
+
+## 2026-12-04 — No. 119 (Times) and No. 109 (Sports & Sportsman)
+
+**Record, 2026-12-04.** `morning_gate.py` printed `GO 2026-12-04: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; the system Pillow (`_imaging` import) broke the hero render again until `pip install --ignore-installed pillow`, after which the hero rendered (83,657 bytes). Jim's desk spawned 5:38 and reported `DRAFT OK 2026-12-04: 3413 characters, ready for the 7:15 post` at 5:54 (highest risk general thunder 0/5; 0 alerts; Open-Meteo 429 left Hinton's numbers line at AQI only). Sports desk spawned 5:39. `fetch_stats.py` four entries; `fetch_fishing.py` no errors; `fetch_standings.py` 0 clubs (offseason). Both papers validated (advisories only) and pushed **5:45**. `WAKE 6:50 AM ET ... INTERIM`; `send_later` set 5:45; `DRAFTED 2026-12-04: pushed` and weather page **5:54**. Interim wake fired 11:50:21 UTC, final wake set for 11:55; it fired 11:55:30 UTC. `CLAIMED 2026-12-04: by supervisor` 6:55; digest `OK ... digest posted to live channel (1125 embed chars, hero, link yes)` at **7:00:00**, message 1578380350109913249, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s)` at **7:15:01**; `MARKED 2026-12-04: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **huang-senate-banking-testimony** — PBS, CBS, NBC, France24, Euronews all led on it. Huang admitted Nvidia-chip computers are smuggled; Banking voted to subpoena Lutnick if he skips Dec. 17; board subpoenas signaled; Warren chairs from January. $1.5T market value lost (CBS).
+- art: rung 3, `art/2026-12-04-wv.svg`, Williams River at 310 cfs, high and pushing under bare winter trees. Rung 1 refused: the only lead photo (Reuters via PBS) is a close-up of Huang's face.
+- stat strip: S&P 500 7,405.98 +0.06%, Dow 51,156.87 -0.20%, Nasdaq 24,773.02 +0.34%, Bitcoin $51,392 -3.33%.
+- weather ear: "Friday's forecast comes from Jim Claudtore at 7:15."
+- Topsail hotspot did not run: nothing new within 14 days beyond the CAMA permit (ran Dec. 3) and access closures (ran Dec. 1–2); Topsail Beach's $250K NCDCM grant was Nov. 13, outside the window. Surf City civicalerts reset the connection.
+- cut: Princeton student ICE release, Channel One reporter arrest, Trump pardons, NC bear-poaching family, Vatican abuse report, Duterte impeachment trial, Russia-UK/France 'fake call' summons, Gaza storms; Taylor County Flemington closure, Charleston infant death charge, Jefferson triple murder; HIV funding cuts, reservist cuts (CBC 403 via fetch); tardigrades, Lori Glaze retirement.
+
+### Covered slugs, 2026-12-04
+- us: mn1-recount-johnson-260-majority, jobless-claims-181k, chutkan-arch-injunction, wa-i683-trans-sports-paused.
+- world: sarov-vniief-fire-5-dead, papua-unrest-62-dead, gonzalez-urrutia-returns, houthi-riyadh-taawanyah-tower.
+- wv: worrell-resigns, peia-2pct-premiums, wvsp-camera-2m-settlements, morrisey-27-5m-demolition. Regional: putnam_kanawha east-bank-elementary-proposal; summers_new_river nrg-2m-visits. No line: huntington_cabell, mid_ohio_valley, nicholas_webster. Away: bennington-ems-district-delay. Hotspots: cabin mountain-marketplace-325-families (Nov. 21); no topsail.
+- bc: pg-1-1m-safer-communities, powder-king-dec-10, ijc-elk-kootenai-27-pollutants, tsb-fort-steele-derailment, c39-passes-169-153 (Senate next).
+- scitech: la-honradez-royal-tombs, nasa-hytec-6-23pct, russia-stops-un-satellite-registration, gpr133-ap503-bone-mice. ai: ai-mass-surveillance-study, amazon-ai-toy-preapproval, doordash-ai-breach.
+- S&S No. 109: Liverpool Wirtz goal error (Pro Ref); Spurs 1-1 Fulham; Marshall women 80-73 at Tennessee Tech; WVU women 85-37 Mount St. Mary's; Chiefs 17-10 Rams; Hatsu banzuke Dec. 21 confirmed by JSA. Sat out Hannan, USMNT, Reds, Pirates.
+
+### Forward-dated
+- Dec. 4: Canada November LFS; WVU women v Harvard 7 p.m. ET; Spurs at Dallas NBA Cup QF 9:30 p.m. ET.
+- Dec. 5: Hasan execution (SCOTUS appeal pending); Chelsea v Liverpool 7:30 a.m. ET (house derby); Marshall men's soccer NCAA QF at Kansas City 6 p.m. ET; Crew at New England 7:30 p.m. ET; Hillcrest pheasant closes; JSA Hatsu tickets on sale.
+- Dec. 6: Eisenkot deadline; Arsenal at Tottenham 11:30 a.m. ET; FC Cincinnati at Charlotte noon ET; Bengals at Browns 1 p.m. ET; WV buck firearms closes.
+- Dec. 9: Bank of Canada; Korea impeachment vote (discussed). Dec. 10: Powder King opening. Dec. 12: Louisiana House runoffs. Dec. 14: muzzleloader opens. Dec. 17: Lutnick before Senate Banking. Dec. 21: Hatsu banzuke (JSA confirmed). Jan. 10: Hatsu; New River Gorge superintendent Lindsey Kurnath starts.
+
+### Follow-ups and access
+- Hero render: system Pillow broken again; `pip install --ignore-installed pillow` fixes it. Worth a setup-script line from Nate.
+- Gauge fetcher 24h-baseline bug, seventh morning (Williams "24h ago" 552 vs USGS 405). Needs Nate's code fix.
+- Open-Meteo 429s on Jim's desk across six fetches; Hinton numbers line thinned.
+- CBC articles 403 to WebFetch but answer to plain urllib; WV Watch article pages 403; Ars renders only via urllib.
