@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" role="img" aria-label="Sketch: the Williams River near Cowen running high at 310 cubic feet per second in early December, brown water pushing bank to bank under bare winter hardwoods, with standing waves over drowned rocks and only a few boulders showing at the edges.">
+  <defs>
+    <style>
+      .ink  { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .mask { fill: var(--parchment, #f4f0e6); stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid   { opacity: 0.58; }
+    </style>
+  </defs>
+  <g>
+    <!-- far ridge, rounded and low under winter overcast -->
+    <path class="mask" d="M0 190 C100 150 190 140 290 150 C380 158 430 130 520 126 C610 122 680 150 760 142 C820 136 860 150 900 164 V240 H0 Z" stroke-width="2.2"/>
+    <g class="ink faint" stroke-width="0.9">
+      <path d="M80 120 C200 112 320 118 420 108 M500 100 C620 96 760 104 880 98"/>
+    </g>
+    <!-- nearer ridge overlapping -->
+    <path class="mask" d="M0 240 C120 210 220 204 310 216 C400 228 470 206 560 204 C650 202 720 222 800 216 C850 212 880 222 900 230 V290 H0 Z" stroke-width="2.2"/>
+    <!-- bare winter trees: trunks and forked branches, no canopy -->
+    <g class="ink mid" stroke-width="1.4">
+      <path d="M30 300 V238 M30 262 L14 244 M30 254 L46 236 M30 246 L22 230"/>
+      <path d="M78 302 V230 M78 258 L60 238 M78 248 L96 228 M78 240 L70 222"/>
+      <path d="M128 300 V242 M128 266 L112 250 M128 258 L144 240"/>
+      <path d="M178 298 V236 M178 262 L162 244 M178 252 L194 232 M178 244 L172 228"/>
+      <path d="M226 300 V250 M226 270 L212 256 M226 262 L240 248"/>
+      <path d="M270 300 V256 M270 276 L258 264 M270 268 L282 256"/>
+      <path d="M640 296 V252 M640 272 L628 260 M640 264 L652 250"/>
+      <path d="M690 298 V244 M690 268 L674 252 M690 258 L706 240"/>
+      <path d="M742 300 V236 M742 262 L726 244 M742 252 L758 232 M742 244 L736 228"/>
+      <path d="M796 302 V230 M796 258 L780 238 M796 248 L814 228 M796 240 L790 222"/>
+      <path d="M848 300 V238 M848 262 L832 244 M848 254 L864 236"/>
+      <path d="M886 300 V246 M886 268 L874 254 M886 260 L898 248"/>
+    </g>
+    <!-- banks converge upstream; high water reaches nearly to the tree line -->
+    <path class="ink" d="M0 470 C110 430 230 370 330 306" stroke-width="2.6"/>
+    <path class="ink" d="M900 466 C800 428 680 370 590 304" stroke-width="2.6"/>
+    <path class="ink mid" d="M330 306 C400 300 520 300 590 304" stroke-width="1.6"/>
+    <!-- full channel: long continuous current lines, no exposed cobble bars -->
+    <g class="ink mid" stroke-width="1.3">
+      <path d="M360 316 C410 312 500 312 560 316"/>
+      <path d="M330 330 C400 324 520 324 590 330"/>
+      <path d="M290 348 C380 340 540 340 630 348"/>
+      <path d="M240 372 C350 362 560 362 680 372"/>
+      <path d="M180 400 C320 388 590 388 740 400"/>
+      <path d="M110 432 C290 418 620 418 800 432"/>
+      <path d="M50 462 C250 446 660 446 860 462"/>
+    </g>
+    <!-- standing waves over drowned rocks: chevrons pointing downstream -->
+    <g class="ink" stroke-width="1.8">
+      <path d="M420 352 l14 -8 l14 8 M440 356 l14 -8 l14 8"/>
+      <path d="M520 382 l18 -10 l18 10 M546 388 l18 -10 l18 10"/>
+      <path d="M330 404 l18 -10 l18 10 M356 410 l18 -10 l18 10"/>
+      <path d="M600 430 l22 -12 l22 12 M630 438 l22 -12 l22 12"/>
+      <path d="M400 452 l22 -12 l22 12"/>
+    </g>
+    <!-- a few boulders holding out at the edges, water piling against them -->
+    <path class="mask" d="M150 448 C160 432 190 430 204 444 C200 456 166 458 150 448 Z" stroke-width="1.8"/>
+    <path class="ink" d="M206 446 C216 440 228 442 236 448" stroke-width="1.2"/>
+    <path class="mask" d="M720 448 C734 434 766 434 778 448 C770 460 732 460 720 448 Z" stroke-width="1.8"/>
+    <path class="ink" d="M714 448 C704 442 694 444 686 450" stroke-width="1.2"/>
+    <path class="mask" d="M268 380 C276 370 296 370 302 380 C296 388 274 388 268 380 Z" stroke-width="1.6"/>
+    <!-- foreground: drift line of leaves and a branch caught at the waterline -->
+    <g class="ink faint" stroke-width="1">
+      <path d="M0 490 C140 480 300 486 420 492 M480 494 C620 488 780 482 900 488"/>
+    </g>
+    <path class="ink mid" d="M60 478 L150 468 M100 474 L112 462 M128 471 L142 476" stroke-width="1.6"/>
+  </g>
+</svg>
