@@ -8215,3 +8215,34 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Gauge fetcher 24h-baseline bug, seventh morning (Williams "24h ago" 552 vs USGS 405). Needs Nate's code fix.
 - Open-Meteo 429s on Jim's desk across six fetches; Hinton numbers line thinned.
 - CBC articles 403 to WebFetch but answer to plain urllib; WV Watch article pages 403; Ars renders only via urllib.
+
+## 2026-12-05 — No. 120 (Times) and No. 110 (Sports & Sportsman)
+
+**Record, 2026-12-05.** `morning_gate.py` printed `GO 2026-12-05: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered without the Pillow fix (76,948 bytes). Jim's desk spawned 5:38 and reported `DRAFT OK 2026-12-05: 3471 characters, ready for the 7:15 post` at about 5:59 (highest risk general thunder 0/5 at Topsail only; 1 alert, a non-significant Blacksburg fog statement; Open-Meteo 429 on all four runs left only Parkersburg, Huntington and Hinton with forecasts). Sports desk spawned 5:39, validated clean first run. `fetch_stats.py` two entries (Yahoo 429 on S&P 500 and Dow); `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Both papers validated (advisories only) and pushed **5:47**. `WAKE 6:52 AM ET ... INTERIM`; `send_later` set 5:47; Pages green within about 30 s. `DRAFTED 2026-12-05: pushed` and weather page **5:59**. Interim wake fired 11:52:18 UTC, final wake set for 11:55; it fired 11:55:36 UTC. `CLAIMED 2026-12-05: by supervisor` 6:55:43; digest `OK ... digest posted to live channel (1128 embed chars, hero, link yes)` at **7:00:01**, message 1578742738860507259, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-05: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **bolton-sentenced-six-months** — Al Jazeera, PBS NewsHour, CBS, Euronews all carried it. Judge Chuang, Greenbelt; prosecutors sought five years, defense probation; $2.25M fine under the plea.
+- art: rung 2, `art/2026-12-05-scitech.svg`, a NASA VIPER test rover in a sand pit, sketched from the Space.com og:image for the stolen-wheel plea. Rung 1 refused: the lead photo (Reuters via Al Jazeera) is Bolton's face, and from June.
+- stat strip: Nasdaq 24,186.78 -2.37%, Bitcoin $43,961 -14.46% (S&P 500 and Dow 429'd).
+- weather ear: "Saturday's forecast follows at 7:15, from Jim Claudtore."
+- Cabin hotspot did not run: the Echo's Dec. 1 batch already ran (canoe kiosk, Mountain Marketplace), and the rest were paywalled past the lede (Webster Springs Christmas, Girl Scouts food drive).
+- cut: TSMC Arizona groundbreaking, Billie Holiday pardon, Kennedy Center closure, D.C. golf course, Tunisia migrant boat, Uzbekistan party leader, Kyiv/Kaniv strike, Gaza flooding; Doddridge bus crash, Wyoming County transformer oil spill (vandalism, none reached the creek), school funding talks, Taylor County Flemington closure vote; B.C. 14,000 jobs, Doherty $900K claim, Canfor pool closure; tardigrades, Blue Ghost 4 CDR.
+
+### Covered slugs, 2026-12-05
+- us: waltz-press-secretary, scotus-denies-hasan-stay, flu-30-states-high, ice-shooting-san-antonio.
+- world: f16-down-hormuz-drone-boat, fujian-jikeng-tunnel-fire-26, reko-diq-hostages-blf, gambia-marble-vote.
+- wv: hunt-motion-to-dismiss, optimum-fiber-vandalism-4-counties, hobet-data-center-danville-meeting. Regional: huntington_cabell barboursville-patrols; putnam_kanawha brawley-walkway-display-arrest; mid_ohio_valley wood-county-avery-lot-600k. No line: nicholas_webster, summers_new_river. Away: svsu-2028-draft-budget-1-02pct. Hotspots: topsail white-shark-dead-necropsy; no cabin.
+- bc: pg-unemployment-6-2pct, pg-five-government-mou-renewal, wainwright-basin-orcas, carney-misses-2030-target.
+- scitech: blue-sucker-130-years, glucosamine-dementia-records, migraine-biofeedback-app-trial, viper-wheel-guilty-plea. ai: nvidia-misses-sec-deadline, pjm-auction-ferc-complaint, ai-film-academy-ineligible.
+- S&S No. 110: Alonso "paper talk"; Nyoni new Liverpool deal; Maddison back for derby; Burrow/Higgins questionable; Reds sign Arcia (minors, Dec. 3); Spurs 129-122 at Dallas NBA Cup QF (Wembanyama 40); WVU women 81-60 Harvard; Utah 34-33 Texas Tech Big 12; Hawks over 76ers NBA Cup QF. Sat out Hannan, USMNT, Pirates.
+
+### Forward-dated
+- Dec. 5: Hasan execution at Fort Hood; Gambia vote (results Sunday night); Liverpool at Chelsea 7:30 a.m. ET (house derby); WVU men v Virginia Tech; Marshall men's soccer NCAA QF at Kansas City 6 p.m. ET; Crew at New England 7:30 p.m. ET; Hillcrest pheasant closes.
+- Dec. 6: Arsenal at Tottenham 11:30 a.m. ET; FC Cincinnati at Charlotte noon ET; Bengals at Browns 1 p.m. ET; WV buck firearms closes; CFP bracket; WV interim committee meetings begin.
+- Dec. 8: FERC asked to rule on PJM auction delay; Spurs NBA Cup semifinal. Dec. 9: PJM capacity auction opens; Bank of Canada; Porto at Liverpool 3 p.m. ET. Dec. 10: NTB Planning Board; Canfor pool HVAC closure. Dec. 14: muzzleloader opens. Dec. 17: Lutnick before Senate Banking. Dec. 21: Hatsu banzuke. Jan. 1: Waltz starts as press secretary. Jan. 10: Hatsu. Feb. 2: Hunt trial. Feb. 25: VIPER wheel sentencing.
+
+### Follow-ups and access
+- Gauge fetcher 24h-baseline bug, eighth morning ("24h ago" figures are Thursday's, 48 h old). Corrected in prose by the Sports desk; needs Nate's code fix.
+- Open-Meteo 429 on every one of Jim's runs: eleven seats with air quality only. Yahoo 429 on S&P 500 and Dow.
+- `editions/sportsman/index.json` stopped at No. 11 (Aug. 25); sportsman numbering now follows the daily files.
+- NPR 503; arstechnica.com refused WebFetch; CBC 403; r/Sumo blocked by network policy.

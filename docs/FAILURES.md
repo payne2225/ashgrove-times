@@ -1423,3 +1423,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-03 — Gauge fetcher 24-hour baseline bug, sixth morning, now at all three USGS gauges (Williams, Huntington); Sports desk corrected the trend in prose from the USGS record. Needs a code fix.
 - 2026-12-03 — Thin notebook: no regional line for nicholas_webster or summers_new_river (Summers sheriff scam alert at the 48h edge, cut).
 - 2026-12-03 — Sumo sourcing: r/Sumo 403/login wall and Japan Times 402; sumo line cites Nikkan Sports.
+- 2026-12-05 — Stat strip thin: Yahoo 429 on S&P 500 and Dow; strip ran Nasdaq and Bitcoin only.
+- 2026-12-05 — Gauge fetcher 24-hour baseline bug, eighth morning; Sports desk corrected trends in prose. Needs a code fix.
+- 2026-12-05 — Thin notebook: no regional line for nicholas_webster or summers_new_river; cabin hotspot empty (Echo's Dec. 1 batch already run, the rest paywalled past the lede).
+- 2026-12-05 — Jim's desk: Open-Meteo 429 on all four runs; only Parkersburg, Huntington and Hinton carried forecasts.
