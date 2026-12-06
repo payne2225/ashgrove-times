@@ -8246,3 +8246,32 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Open-Meteo 429 on every one of Jim's runs: eleven seats with air quality only. Yahoo 429 on S&P 500 and Dow.
 - `editions/sportsman/index.json` stopped at No. 11 (Aug. 25); sportsman numbering now follows the daily files.
 - NPR 503; arstechnica.com refused WebFetch; CBC 403; r/Sumo blocked by network policy.
+
+## 2026-12-06 — No. 121 (Times) and No. 111 (Sports & Sportsman)
+
+**Record, 2026-12-06.** `morning_gate.py` printed `GO 2026-12-06: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered without the Pillow fix (80,678 bytes). Both papers pushed 5:47 (`3b4cef6`). Wake INTERIM to 6:52, then 6:55. Jim's desk spawned 5:38, sat idle on its own background wait until nudged at 5:57, and reported `DRAFT OK 2026-12-06: 3431 characters` at 5:59; `DRAFTED` and the weather page 5:59. Claim `CLAIMED` 6:55; digest posted 7:00:01 (message 1579105126650740929); `REFRESH UNCHANGED` 7:08; Jim posted 7:15:02 (two messages); `MARKED` 7:15.
+
+### Editorial notes
+- lead: **hasan-executed-firing-squad** — PBS NewsHour (AP), Al Jazeera, Euronews, France24, CNBC, Military Times. Pronounced dead 1:17 p.m. local; 13 volunteer shooters (four live rounds) plus an officer; 55 victim and family witnesses; first military execution since 1961, first military firing squad since 1945.
+- art: rung 2, `art/2026-12-06-scitech.svg`, Falcon 9 NROL-132 off Vandenberg, sketched from the Space.com lead photo. Rung 1 refused: the lead is an execution.
+- stat strip: S&P 500 7,297.07 -1.47%, Dow 50,760.79 -0.77%, Nasdaq 24,186.78 -2.37%, Bitcoin $44,782 +0.73% (Friday closes).
+- weather ear: "Sunday's forecast lands at 7:15, from Jim Claudtore."
+- cut: Gambia results (due Sunday night), Hormuz five tankers afire, Eisenkot deadline (today), Doha Forum Iran speech, Mangione sentencing filing, Ecuador floods, Azores floods, France halving Russian visas; Tug Valley/Bluefield/Martinsburg state titles (sport), WVSP camera settlements to $11M (moved but ran Dec. 4), Wyoming County oil spill.
+
+### Covered slugs, 2026-12-06
+- us: refugee-redetention-policy-vacated, november-jobs-minus-6000, liang-jiecai-brooklyn-bridge-march, john-wayne-national-forest.
+- world: nafez-sabih-killed-gaza, zaporizhzhia-724-strikes, frn-uvira-advance, machado-convoy-guanare.
+- wv: marty-jones-official-dies, medicaid-work-grace-period-opt-in, snap-bbce-46666. Regional: huntington_cabell 12th-street-bridge-girders-dec-7-8; mid_ohio_valley avery-street-water-line-dec-8-9. No line: putnam_kanawha, nicholas_webster, summers_new_river. Away: northside-drive-salon-drb. Hotspots: cabin webster-boe-jag-19500; topsail pender-topsail-middle-payment-declined.
+- bc: pg-clean-team-5121-needles, tumbler-ridge-chatgpt-logs-dec-8, cleanbc-repeal-experts, internal-trade-mra-2027.
+- scitech: nrol-132-falcon9, europa-clipper-earth-flyby, homo-erectus-guangxi-teeth, freshwater-sediment-arg. ai: openai-anthropic-encryption-2027, huang-138-do-not-recall, mi6-metreweli-ai-risk.
+- S&S No. 111: Chelsea 3-0 Liverpool (house derby); Crew out 2-1 at New England; Marshall men's soccer 2-2 at Kansas City, 3-1 on penalties to the College Cup; Marshall 86-74 Bethune-Cookman; Ohio 91-77 at Central Michigan; WVU 64-59 Virginia Tech; Hatsu sold out. Sat out Hannan, USMNT, Reds, Pirates.
+
+### Forward-dated
+- Dec. 6: Arsenal at Tottenham 11:30 a.m. ET; FC Cincinnati at Charlotte noon ET; Bengals at Browns 1 p.m. ET; CFP selection; Gambia results; Eisenkot coalition deadline.
+- Dec. 7-8: Huntington 12th Street/Washington Blvd stops for bridge girders. Dec. 8: Tumbler Ridge ChatGPT logs released; Spurs at Memphis NBA Cup semifinal 9:30 p.m. ET; Avery Street (Parkersburg) closed Dec. 8-9. Dec. 9: PJM auction; Bank of Canada; Porto at Liverpool. Dec. 10: SNAP BBCE comment period closes; NTB Planning Board. Dec. 11: state deadline for CMS hold-harmless notice. Dec. 14: muzzleloader opens. Dec. 21: Hatsu banzuke. Jan. 5: Pender school board (redistricting). Jan. 10: Hatsu opens.
+
+### Follow-ups and access
+- Jim's desk stalled idle ~10 min waiting on its own background wait; a nudge got it moving.
+- Open-Meteo 429 on every Jim run again; most seats air quality only.
+- wvwatch.com is not resolvable from this network; WOWK and WVNS 403; r/Sumo blocked.
+- Gauge fetcher 24h-baseline bug, ninth morning.

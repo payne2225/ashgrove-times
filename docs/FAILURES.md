@@ -1427,3 +1427,6 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-05 — Gauge fetcher 24-hour baseline bug, eighth morning; Sports desk corrected trends in prose. Needs a code fix.
 - 2026-12-05 — Thin notebook: no regional line for nicholas_webster or summers_new_river; cabin hotspot empty (Echo's Dec. 1 batch already run, the rest paywalled past the lede).
 - 2026-12-05 — Jim's desk: Open-Meteo 429 on all four runs; only Parkersburg, Huntington and Hinton carried forecasts.
+- 2026-12-06 — Thin notebook: no regional line for putnam_kanawha, nicholas_webster or summers_new_river.
+- 2026-12-06 — Jim's desk: Open-Meteo 429 on all three runs; only Lesage, Summersville and Punta Cana carried full numbers. Desk also sat idle until nudged at 5:57.
+- 2026-12-06 — Gauge fetcher 24-hour baseline bug, ninth morning; Sports desk left the 24h comparison out.
