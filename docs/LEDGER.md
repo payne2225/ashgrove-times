@@ -8275,3 +8275,32 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Open-Meteo 429 on every Jim run again; most seats air quality only.
 - wvwatch.com is not resolvable from this network; WOWK and WVNS 403; r/Sumo blocked.
 - Gauge fetcher 24h-baseline bug, ninth morning.
+
+## 2026-12-07 — No. 122 (Times) and No. 112 (Sports & Sportsman)
+
+**Record, 2026-12-07.** `morning_gate.py` printed `GO 2026-12-07: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered without the Pillow fix (80,896 bytes). Jim's desk spawned 5:38; Sports desk spawned 5:39 and validated clean (one going-out line rewritten). `fetch_stats.py` four entries; `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Both papers validated (advisories only) and pushed **5:46** (`986ea8d`). `WAKE 6:51 AM ET ... INTERIM`; `send_later` set 5:46. Jim's desk reported `DRAFT OK 2026-12-07: 3640 characters` at 5:50 (highest risk Marginal 1/5 at Topsail only; 1 alert, NWS Albany Wind Advisory at North Bennington, 0 significant; Open-Meteo 429 on all four runs). `DRAFTED 2026-12-07: pushed` and weather page **5:50**. Interim wake fired 11:51:27 UTC, final wake set for 11:55; it fired 11:55:28 UTC. `CLAIMED 2026-12-07: by supervisor` 6:55:34; digest `OK ... digest posted to live channel (1066 embed chars, hero, link yes)` at **7:00:01**, message 1579467514356834355, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-07: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **eisenkot-forms-government** — PBS NewsHour (AP), Al Jazeera, CBS, Euronews, Global. Coalition seat count disputed (PBS 47 at midday, Al Jazeera 46), so no figure printed; Knesset vote due within seven days (Al Jazeera: by Sunday Dec. 13).
+- art: rung 2, `art/2026-12-07-scitech.svg`, the two Hohle Fels ivory bird figurines, sketched from the ScienceDaily (Tubingen) photograph. Rung 1 refused: the lead photos are faces.
+- stat strip: S&P 500 7,297.07 -1.47%, Dow 50,760.79 -0.77%, Nasdaq 24,186.78 -2.37% (Friday closes), Bitcoin $47,663 +6.54%.
+- weather ear: "Monday's forecast arrives at 7:15 from Jim Claudtore."
+- No regional line in any region: nothing cleared the bar (12th Street girders and Avery Street ran Dec. 6).
+- World ran three; Nigeria and Gambia both West Africa, kept both because Gambia's result was the ledger's promised follow-up.
+- cut: GOP 2028 analysis, Houthi Riyadh tower (ran Dec. 4), CIA Ratcliffe, Nepal floods, Nipah alert, Pakistan mine car bomb, Turkish Cypriot vote (no result read), UN EUR34B appeal; WVU housing study, education enrollment piece, Pearl Harbor Day Morgantown, Northern Panhandle tornado warning (no damage); melatonin study (2025 AHA data, stale); byelections (preview ran earlier); orbital data centers.
+
+### Covered slugs, 2026-12-07
+- us: schumer-not-running-2028, siloam-springs-ef3, f16-incorrect-targeting, caribbean-boat-strike-74.
+- world: plateau-barkin-ladi-98-dead, mh370-search-resumes-ocean-infinity, barrow-third-term-39pct.
+- wv: apco-securitization-bills-down, legislature-leadership-nominations, toney-fork-oil-sheen, capito-sanctions-waiver. Regional: none. Away: prospect-mountain-32k-grants. Hotspots: cabin webster-classroom-phones-nov-20; topsail ntb-cama-emergency-permit.
+- bc: unbc-gray-nserc-195k, pear-lake-review-doerkson, modi-ottawa-dec-11-12.
+- scitech: hohle-fels-ivory-birds, neuroblastoma-mrna-mice-70pct, exoplanet-haze-phazer. ai: alice-huang-fara-probe, altman-singularity-podcast.
+- S&S No. 112: Tottenham 1-1 Arsenal; Browns 27-10 Bengals (house derby); FC Cincinnati out 3-1 at Charlotte; Marshall women 58-68 Harvard; CFP seeding; sumo countdown. Sat out Hannan, USMNT, Crew, Reds, Pirates. No. 111 printed Kentucky Christian at Marshall men as 4 p.m. ET; correct is 7 p.m. ET Dec. 12 (No. 112 prints 7 p.m.).
+
+### Forward-dated
+- Dec. 7: six federal byelections (Canada); Roman first images 3:30 p.m. EST at AGU. Dec. 8: Spurs at Memphis NBA Cup semifinal 9:30 p.m. ET; Tumbler Ridge ChatGPT logs. Dec. 9: PJM auction; Bank of Canada; Porto at Liverpool 3 p.m. ET; WVU at Pitt 6 p.m. ET. Dec. 10: SNAP comment close; NTB Planning Board; Powder King opens. Dec. 11: Marshall v Cornell College Cup semifinal 6 p.m. ET; Modi in Ottawa Dec. 11-12. Dec. 13: Knesset deadline on Eisenkot; Chiefs at Bengals, Falcons at Browns. Dec. 14: College Cup final; muzzleloader opens. Dec. 17: Lutnick before Senate Banking. Dec. 21: Hatsu banzuke; Novo pill in Denmark. Jan.: WV Legislature formally elects leaders. Jan. 10: Hatsu opens. June 1, 2027: NTB CAMA emergency permit work deadline.
+
+### Follow-ups and access
+- Open-Meteo 429 on every Jim run again; most seats air quality only.
+- Gauge fetcher 24h-baseline bug, tenth morning ("24h ago" 280 vs 242 printed Sunday).
+- arstechnica.com refused WebFetch; CBC BC 403 (Global BC answers via urllib); NPR 503; myprincegeorgenow.com /local-news/ 404 (front page works).
