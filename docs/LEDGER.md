@@ -8304,3 +8304,31 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Open-Meteo 429 on every Jim run again; most seats air quality only.
 - Gauge fetcher 24h-baseline bug, tenth morning ("24h ago" 280 vs 242 printed Sunday).
 - arstechnica.com refused WebFetch; CBC BC 403 (Global BC answers via urllib); NPR 503; myprincegeorgenow.com /local-news/ 404 (front page works).
+
+## 2026-12-08 — No. 123 (Times) and No. 113 (Sports & Sportsman)
+
+**Record, 2026-12-08.** `morning_gate.py` printed `GO 2026-12-08: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered (80,964 bytes). Jim's desk spawned 5:38; Sports desk spawned 5:40 and validated clean (one headline rewritten: a team record read as a score). `fetch_stats.py` four entries; `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Both papers validated (advisories only) and pushed **5:49** (`824acc9`); Pages green within about 10 s. `WAKE 6:54 AM ET ... INTERIM`; `send_later` set 5:49. Jim's desk reported `DRAFT OK 2026-12-08: 3373 characters` at about 5:53 (no SPC risk anywhere; 1 alert, an ECCC special weather statement at Prince George; Open-Meteo 429 and resets on all three runs). `DRAFTED 2026-12-08: pushed` and weather page **5:53**. Interim wake fired 11:54:27 UTC and the gate said `NOW`; `CLAIMED 2026-12-08: by supervisor` 6:54:38; digest `OK ... digest posted to live channel (1085 embed chars, hero, link yes)` at **7:00:01**, message 1579829903157887138, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 3 message(s)` at **7:15:03**; `MARKED 2026-12-08: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **trump-shutdown-ukraine-troops-threat** — Euronews and Al Jazeera (France24 live page carried it too). Funding deadline Friday Dec. 11; shutdown Saturday without a deal; Senate discussing an Iran-war funding cutoff amendment (Duckworth sponsor, Thune "looking at" it).
+- art: rung 2, `art/2026-12-08-scitech.svg`, the seven-panel Roman first-light mosaic, sketched from the Space.com lead image. Rung 1 refused: the lead is a social media post, nothing to draw.
+- stat strip: S&P 500 7,222.54 -1.02%, Dow 50,420.61 -0.67%, Nasdaq 23,826.04 -1.49% (Monday closes), Bitcoin $47,532 -0.32%.
+- weather ear: "Tuesday's forecast follows at 7:15 from the weather desk."
+- U.S. ran three: the Tesla-SpaceX merger collapse was cut because its only read source (PBS News Wrap) shared a URL with the SCOTUS brief.
+- cut: Park Fire arsonist sentence (Friday, too old), Brazil Big Tech tax (World already had three Al Jazeera-heavy briefs), UK under-16 social ban (May 26, 2027; Europe slot went to Saxony-Anhalt), UK cruise missiles to Ukraine, Navajo code talker Begay, Golden Globes; WV Hazelton plea, Shinnston fire, foster care clothing allowance; Australian China-spy arrest; Uranus/Neptune origins.
+
+### Covered slugs, 2026-12-08
+- us: scotus-wa-shelter-parent-standing, tiktok-300m-dc-projects, navy-14-suicides-carrier-groups.
+- world: saxony-anhalt-afd-first-round-41, wamena-3664-airlifted, nimroz-pakistan-strike-3-afghan-soldiers, michoacan-avocado-inspections-halted.
+- wv: tanf-14-4m-short, school-formula-410m, gas-tax-37-2-cents-jan-1, lottery-bradley-permanent. Regional: huntington_cabell westmoreland-burlington-road-fatal-fire; putnam_kanawha putnam-field-lights-jan-17. No line: mid_ohio_valley, nicholas_webster, summers_new_river. Away: bennington-college-23-faculty-rally. Hotspots: cabin webster-parent-navigator; topsail ntb-13-accesses-closed.
+- bc: pg-council-5pct-pay-cut-motion, skytrain-swatting-shutdown, byelections-liberals-flip-two.
+- scitech: roman-first-light, abrolhos-marine-forest-14500, tianwen2-kamooalewa-samples, diamond-siv-strain-sensor. ai: teter-transcript-mellanox-clauses, guterres-ai-bioweapon.
+- S&S No. 113: Liverpool 38% stake to 1892 Holdings (Bezos-backed); FA Cup third-round draw (Chelsea v Man United, Forest v Liverpool, Mansfield v Tottenham); Spurs at Memphis NBA Cup semifinal preview; sumo winter tour and countdown. No followed team played Monday. Sat out Hannan, USMNT, Crew, FC Cincinnati, Reds, Pirates.
+
+### Forward-dated
+- Dec. 8: Saxony-Anhalt second/third rounds (AfD's Siegmund one vote short in round one); Spurs at Memphis 9:30 p.m. ET. Dec. 9: PJM auction; Bank of Canada; Porto at Liverpool 3 p.m. ET; WVU at Pitt 6 p.m. ET. Dec. 10: SNAP comment close; NTB Planning Board; Powder King opens. Dec. 11: federal funding deadline (shutdown Saturday Dec. 12 without a deal); Marshall v Cornell College Cup 6 p.m. ET; Modi in Ottawa Dec. 11-12. Dec. 12: Leeds at Liverpool 10 a.m. ET, Chelsea at Man City 12:30 p.m. ET. Dec. 13: Knesset deadline on Eisenkot; Chiefs at Bengals, Falcons at Browns. Dec. 14: PG council takes up 5% pay-cut motion; College Cup final; muzzleloader opens; Tottenham at Hull. Dec. 17: Lutnick before Senate Banking. Dec. 21: Hatsu banzuke. Jan. 1: WV gas tax to 37.2 cents. Jan. 3: 120th Congress. Jan. 10: Hatsu opens. Jan. 17: Putnam field-lights completion. Apr. 2027: Tianwen-2 leaves Kamo'oalewa. May 26, 2027: UK under-16 social ban.
+
+### Follow-ups and access
+- Open-Meteo 429 and connection resets on every Jim run again; Apple Grove, Summersville, Hinton, Athens OH without forecasts.
+- Gauge fetcher 24h-baseline bug, eleventh morning (Williams 852 cfs labelled "rising" against Sunday's 242; prose corrected by the Sports desk).
+- NPR 503; princegeorgecitizen.com 403; Fisherman's Post report is Nov. 1 (37 days old).
