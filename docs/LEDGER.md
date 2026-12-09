@@ -8332,3 +8332,31 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Open-Meteo 429 and connection resets on every Jim run again; Apple Grove, Summersville, Hinton, Athens OH without forecasts.
 - Gauge fetcher 24h-baseline bug, eleventh morning (Williams 852 cfs labelled "rising" against Sunday's 242; prose corrected by the Sports desk).
 - NPR 503; princegeorgecitizen.com 403; Fisherman's Post report is Nov. 1 (37 days old).
+
+## 2026-12-09 — No. 124 (Times) and No. 114 (Sports & Sportsman)
+
+**Record, 2026-12-09.** `morning_gate.py` printed `GO 2026-12-09: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered (87,702 bytes). Jim's desk spawned 5:38; Sports desk 5:39; two research desks (WV notebook; Canada/Sci-Tech/AI) 5:40, every item opened and dated by the desk and spot-checked. `fetch_stats.py` four entries; `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Times validated (advisories only) and pushed **5:44** (`75e3c0f`); Sports & Sportsman validated clean and pushed **5:54** (`09dd526`). `WAKE 6:55 AM ET`; `send_later` set 5:54. Jim's desk reported `DRAFT OK 2026-12-09: 3403 characters` at about 6:03 (no SPC risk anywhere; 1 alert, ECCC special weather statement at Prince George); `DRAFTED` and the weather page 6:04. Wake arrived 6:55:22; `CLAIMED` 6:55; digest posted **7:00:01** (message 1580192290578636943); `REFRESH UNCHANGED` 7:08; Jim posted **7:15:02** (two messages); `MARKED` 7:15.
+
+### Editorial notes
+- lead: **senate-rejects-saudi-nuclear-disapproval** — PBS NewsHour (AP) and Al Jazeera. Failed 50-49 Tuesday; Collins, Kennedy, Paul with Democrats; deal takes effect Dec. 14 on exchange of notes; no Additional Protocol; two-year joint enrichment study; Abraham Accords condition still asserted by the administration.
+- art: rung 2, `art/2026-12-09-scitech.svg`, China's Shenlong space plane with bay open and solar array out, sketched from the Vantor image Space.com published. Rung 1 refused: lead photo is of people.
+- stat strip: S&P 500 7,257.08 +0.48%, Dow 50,738.80 +0.63%, Nasdaq 24,026.11 +0.84% (Tuesday closes), Bitcoin $48,793 +2.63%.
+- weather ear: "Wednesday's forecast is filed at 7:15 by Jim Claudtore."
+- Knesset: Al Jazeera puts the Change bloc at 47; France24 gives no total — no seat figure printed. Saxony-Anhalt: Euronews "44 of 89" vs France24's 41-of-83 first round yesterday — no vote count printed.
+- cut: Houthi missile on Riyadh's Kingdom Tower (13 hurt; lead is already Saudi), EU trade "kill switch" (Europe slot went to the AfD result), NYC subway Guard patrols (Liang Jie Cai ran Dec. 6), AOC Senate bid, Lebanon road blockades, Afghanistan strikes on Pakistan; Mason County data center air permit (Dec. 4), Ravenswood smokestack, state hospitals RFP; Biathlon championships PG (My PG Now unreadable); Goddard cuts report (Dec. 4).
+
+### Covered slugs, 2026-12-09
+- us: house-stopgap-march-19, scotus-arizona-proof-of-citizenship, megaspeed-shao-indictment, pelosi-farewell.
+- world: afd-siegmund-elected-saxony-anhalt, knesset-confidence-vote-thursday, north-korea-srbm-dec-9, nipah-telangana-400-quarantined.
+- wv: huntington-cabell-opioid-38m, logan-miner-4th-death, kyneddi-stone-life-with-mercy, senate-gop-2027-agenda. Regional: mid_ohio_valley camden-clark-east-tower; putnam_kanawha dunbar-bullpups-embezzlement-dec-17. No line: huntington_cabell (opioid deal ran statewide), nicholas_webster, summers_new_river. Away: bennington-ems-district-dec-2. Hotspots: cabin cowen-bo-pond-spring; topsail dusky-shark-dec-4.
+- bc: northern-construction-backlogs, port-hardy-er-51-minutes, premiers-feb-3-health.
+- scitech: shenlong-vantor-images, pfas-palladium-membrane, mit-neutrino-laser-ruled-out, benzonitrile-l1544. ai: tumbler-ridge-amended-suit, woolworths-cyberattacks, brad-smith-ai-limits.
+- S&S No. 114: Alisson contract talks; Maddison; Marshall to 68 Ventures Bowl v Central Michigan; Ohio to Arizona Bowl v North Dakota State; Spurs 109-91 Memphis to NBA Cup final; USMNT 26 for Jamaica. Sat out Hannan, FC Cincinnati, Reds, Pirates. The Spurs brief carries no `result` (validator score pattern reads two digits only, as with 123-85 earlier).
+
+### Forward-dated
+- Dec. 9: Fed decision 2 p.m. ET (quarter-point hike to 4-4.25% expected, CBS); Bank of Canada; Porto at Liverpool 3 p.m. ET; WVU at Pitt 6 p.m. ET; Harper and Johnson tests. Dec. 10: Knesset confidence vote 2 p.m. local; Huntington council on opioid settlement 4:30 p.m.; SNAP comment close; NTB Planning Board. Dec. 11: federal funding deadline (midnight; House stopgap runs to March 19); Spurs v Celtics NBA Cup final 8 p.m. ET; Marshall v Cornell College Cup. Dec. 13: USMNT v Jamaica 3:30 p.m. ET. Dec. 14: Saudi nuclear deal takes effect; muzzleloader opens. Dec. 17: Dunbar Bullpups court date; Lutnick before Senate. Dec. 21: Hatsu banzuke. Dec. 26: Marshall bowl 5:30 p.m. ET. Jan. 2: Ohio Arizona Bowl 4:30 p.m. ET. Jan. 10: Hatsu opens. Jan. 13: WV regular session. Feb. 3: premiers ask Carney to meet.
+
+### Follow-ups and access
+- Open-Meteo 429 and resets on every Jim fetch again; best of seven runs lacked only Punta Cana (dormant).
+- Gauge fetcher 24h-baseline bug, twelfth morning (Williams "24h ago" 1670 vs 852 printed Tuesday).
+- My PG Now article pages behind a JavaScript wall; wvpublic.org 403; r/Sumo 403; Japan Times sumo 402; Fisherman's Post feed Cloudflare-blocked. Space.com refuses WebFetch but answers curl; Phys.org the reverse.
