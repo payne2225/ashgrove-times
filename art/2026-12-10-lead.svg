@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img"
+     aria-label="Sketch: the marble facade of the Federal Reserve building in Washington, its name cut into the stone above an ornamental iron window grille, with a construction crane hook hanging in the foreground.">
+  <defs>
+    <style>
+      .ink   { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid   { opacity: 0.6; }
+      .cut   { fill: currentColor; font-family: Georgia, 'Times New Roman', serif; letter-spacing: 14px; }
+    </style>
+  </defs>
+
+  <!-- Cornice band across the top, stepped out in three courses. -->
+  <g class="ink" stroke-width="2.2">
+    <path d="M0 40 L900 70"/>
+    <path d="M0 62 L900 92"/>
+    <path d="M0 96 L900 122"/>
+  </g>
+  <!-- Egg-and-dart moulding read as a row of small loops. -->
+  <g class="ink mid" stroke-width="1.1">
+    <path d="M20 72c6 10 14 10 20 0M60 73c6 10 14 10 20 0M100 74c6 10 14 10 20 0M140 75c6 10 14 10 20 0M180 76c6 10 14 10 20 0M220 77c6 10 14 10 20 0M260 78c6 10 14 10 20 0M300 79c6 10 14 10 20 0M340 80c6 10 14 10 20 0M380 81c6 10 14 10 20 0M420 82c6 10 14 10 20 0M460 83c6 10 14 10 20 0M500 84c6 10 14 10 20 0M540 85c6 10 14 10 20 0M580 86c6 10 14 10 20 0M620 87c6 10 14 10 20 0"/>
+  </g>
+
+  <!-- Ashlar blocks of the wall: long horizontal joints, staggered verticals. -->
+  <g class="ink faint" stroke-width="1">
+    <path d="M0 150 L900 168M0 330 L900 338M0 470 L230 470M690 470 L900 470M0 560 L230 560M690 560 L900 560"/>
+    <path d="M60 122 V150M330 128 V158M560 134 V164M800 140 V170"/>
+    <path d="M120 168 V330M720 170 V336M40 338 V470M840 338 V470M120 470 V560M780 470 V560"/>
+  </g>
+
+  <!-- The inscribed lintel. -->
+  <g class="ink" stroke-width="1.6">
+    <path d="M150 186 L700 196 L700 300 L150 296 Z"/>
+  </g>
+  <text class="cut" x="196" y="262" font-size="44">FEDERAL RESERVE</text>
+
+  <!-- Projecting window hood: a shelf of stone throwing a shadow below. -->
+  <g class="ink" stroke-width="2.2">
+    <path d="M210 352 L660 356 L630 404 L240 402 Z"/>
+  </g>
+  <g class="ink faint" stroke-width="0.9">
+    <path d="M250 410 L620 412M262 418 L610 420M274 426 L598 428"/>
+  </g>
+
+  <!-- Window frame and iron grille. -->
+  <g class="ink" stroke-width="2">
+    <path d="M250 436 H620 V600M250 436 V600"/>
+    <path d="M268 452 H602 V520 H268 Z"/>
+  </g>
+  <g class="ink mid" stroke-width="1.3">
+    <path d="M268 486 H602M350 452 V520M435 452 V520M520 452 V520"/>
+    <path d="M435 470 l14 16 l-14 16 l-14 -16 Z"/>
+    <path d="M300 470c10 -10 24 -4 20 8c-4 10 -18 8 -16 -2M370 470c10 -10 24 -4 20 8c-4 10 -18 8 -16 -2M470 470c10 -10 24 -4 20 8c-4 10 -18 8 -16 -2M550 470c10 -10 24 -4 20 8c-4 10 -18 8 -16 -2"/>
+    <path d="M330 600c0 -40 -30 -46 -26 -24c4 18 26 10 18 -4M410 600c0 -40 30 -46 26 -24c-4 18 -26 10 -18 -4M480 600c0 -40 -30 -46 -26 -24c4 18 26 10 18 -4M560 600c0 -40 30 -46 26 -24c-4 18 -26 10 -18 -4"/>
+    <path d="M268 530 V600M602 530 V600M268 530 H602"/>
+  </g>
+
+  <!-- Crane hook in the foreground, out of focus, drawn loose. -->
+  <g class="ink" stroke-width="3">
+    <path d="M790 0 C788 40 800 70 812 96"/>
+    <path d="M812 96 C750 110 726 190 760 250 C792 300 868 300 896 248"/>
+    <path d="M812 96 C860 100 900 140 900 190"/>
+    <path d="M820 290 C812 330 812 360 826 376"/>
+    <path d="M826 376 C806 400 800 450 826 480 C852 506 884 486 880 452 C876 430 858 432 852 446"/>
+  </g>
+  <g class="ink faint" stroke-width="1">
+    <path d="M770 160c10 -30 40 -46 70 -40M762 200c6 -20 20 -32 36 -36"/>
+  </g>
+</svg>
