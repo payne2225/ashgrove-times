@@ -1,0 +1,449 @@
+{
+  "edition_date": "2026-12-10",
+  "edition_number": 115,
+  "volume": "I",
+  "kicker": "The Spurs meet Boston in the NBA Cup final Friday at 8 p.m. ET; Marshall plays Cornell in the College Cup semifinals at 6 p.m. ET.",
+  "sources_note": "Compiled from box scores, standings pages, agency publications and gauge records",
+  "sections": [
+    {
+      "id": "teams",
+      "label": "Our Teams",
+      "briefs": [
+        {
+          "team": "Liverpool",
+          "headline": "Porto beat Liverpool 2-1 at Anfield with two late goals",
+          "summary": "Florian Wirtz scored on the hour before Pepe in the 80th minute and Borja Sainz in the 89th gave Porto its first win in England. Liverpool fell to seventh in the Champions League table on 12 points, ESPN reported.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401915369",
+          "result": {
+            "winner": "FC Porto",
+            "loser": "Liverpool",
+            "score": "2-1"
+          }
+        },
+        {
+          "team": "Cleveland Browns",
+          "headline": "Browns' Shedeur Sanders named AFC offensive player of the week",
+          "summary": "Sanders completed 14 of 21 passes for 209 yards and two touchdowns in Sunday's win over Cincinnati, his ninth career start. Cleveland hosts Atlanta and former coach Kevin Stefanski on Sunday, ESPN reported.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "headline": "Spurs list Harper and Johnson day to day for the NBA Cup final",
+          "summary": "Dylan Harper (ankle) and Keldon Johnson (hamstring), hurt in Tuesday's semifinal, are day to day for Friday's 8 p.m. ET final against Boston in Indianapolis, the AP preview's injury report said.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/preview/_/gameId/401909456"
+        },
+        {
+          "team": "West Virginia",
+          "headline": "West Virginia beats No. 23 Pittsburgh 93-59, handing Pitt its first loss",
+          "summary": "Miles Sadler had 22 points and nine assists for the Mountaineers, now 8-2, at PPG Paints Arena. Pitt, 10-1, had won 10 straight; West Virginia hosts Coppin State on Sunday, AP reported.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401909712",
+          "result": {
+            "winner": "West Virginia",
+            "loser": "Pittsburgh",
+            "score": "93-59"
+          }
+        }
+      ],
+      "standings": [
+        {
+          "team": "Chelsea",
+          "line": "Chelsea are 7th in the Premier League on 22 points from 14 matches (7 wins, 1 draw, 6 losses), level on points with 6th-place Brentford and 8th-place Bournemouth and 9 behind leaders Arsenal (31), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+        },
+        {
+          "team": "Liverpool",
+          "line": "Liverpool are 3rd in the Premier League on 25 points from 14 matches (7 wins, 4 draws, 3 losses), two behind second-place Manchester City (27) and six behind leaders Arsenal (31), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+        },
+        {
+          "team": "Tottenham",
+          "line": "Tottenham are 10th in the Premier League on 20 points from 14 matches (5 wins, 5 draws, 4 losses), one behind 9th-place Hull City (21) and 11 behind leaders Arsenal (31), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "line": "The Bengals are 8-4 (L1), tied with Pittsburgh (8-4) atop the AFC North with the Steelers listed first, and a game ahead of Cleveland (7-5), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3"
+        },
+        {
+          "team": "Cleveland Browns",
+          "line": "The Browns are 7-5 (W1) and third in the AFC North, one game behind Pittsburgh and Cincinnati (both 8-4), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "line": "The Spurs are 20-5 (W3) and first in the Western Conference, one game ahead of Houston and the Lakers (both 18-5) and one and a half ahead of Minnesota (18-6), per the ESPN table read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+        },
+        {
+          "team": "West Virginia",
+          "line": "West Virginia's men's basketball team is 8-2 and the women are 9-1, per ESPN's team pages read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule"
+        },
+        {
+          "team": "Marshall",
+          "line": "Marshall's men's basketball team is 5-5 and the women are 8-3, per ESPN's team pages read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/276/schedule"
+        },
+        {
+          "team": "Ohio University",
+          "line": "Ohio's men's basketball team is 5-3 and the women are 4-3, per ESPN's team pages read at 5:45 a.m. ET Thursday.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule"
+        }
+      ],
+      "upcoming": [
+        {
+          "team": "Marshall",
+          "fixture": "Cornell vs. Marshall, NCAA men's soccer College Cup semifinal; Oregon State and SMU play the other semifinal at 8:30 p.m. ET",
+          "when": "Friday, Dec. 11, 6 p.m. ET, WakeMed Soccer Park, Cary, N.C.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/scoreboard?dates=20261211"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "fixture": "San Antonio vs. Boston Celtics, NBA Cup final",
+          "when": "Friday, Dec. 11, 8 p.m. ET, Hinkle Fieldhouse, Indianapolis",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211"
+        },
+        {
+          "team": "Liverpool",
+          "fixture": "Leeds United at Liverpool, Premier League; Bradley Barcola and Alexis Mac Allister suspended, Virgil van Dijk to be assessed",
+          "when": "Saturday, Dec. 12, 10 a.m. ET (3 p.m. GMT), Anfield, Liverpool",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212"
+        },
+        {
+          "team": "Chelsea",
+          "fixture": "Chelsea at Manchester City, Premier League",
+          "when": "Saturday, Dec. 12, 12:30 p.m. ET (5:30 p.m. GMT), Etihad Stadium, Manchester",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212"
+        },
+        {
+          "team": "Marshall",
+          "fixture": "Marshall at Kent State, women's basketball",
+          "when": "Saturday, Dec. 12, 3:30 p.m. ET, M.A.C. Center, Kent, Ohio",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/276/schedule"
+        },
+        {
+          "team": "West Virginia",
+          "fixture": "West Virginia at Villanova, women's basketball",
+          "when": "Saturday, Dec. 12, 6:05 p.m. ET, Finneran Pavilion, Villanova, Pa.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule"
+        },
+        {
+          "team": "Marshall",
+          "fixture": "Kentucky Christian at Marshall, men's basketball",
+          "when": "Saturday, Dec. 12, 7 p.m. ET, Cam Henderson Center, Huntington",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/schedule"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "fixture": "Kansas City Chiefs at Bengals, NFL",
+          "when": "Sunday, Dec. 13, 1 p.m. ET, Paycor Stadium, Cincinnati",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213"
+        },
+        {
+          "team": "Cleveland Browns",
+          "fixture": "Atlanta Falcons at Browns, NFL",
+          "when": "Sunday, Dec. 13, 1 p.m. ET, Huntington Bank Field, Cleveland",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213"
+        },
+        {
+          "team": "West Virginia",
+          "fixture": "Coppin State at West Virginia, men's basketball",
+          "when": "Sunday, Dec. 13, 3 p.m. ET, Hope Coliseum, Morgantown",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule"
+        },
+        {
+          "team": "USMNT",
+          "fixture": "United States vs. Jamaica, friendly; TNT, truTV, HBO Max, Telemundo, Universo and Peacock",
+          "when": "Sunday, Dec. 13, 3:30 p.m. ET, Inter Miami CF Stadium, Fort Lauderdale, Fla.",
+          "source": "U.S. Soccer",
+          "url": "https://ussoccer.com/stories/2026/12/usmnt/december-camp-roster-coach-steve-cherundolo-vs-jamaica"
+        },
+        {
+          "team": "Ohio University",
+          "fixture": "Kent State Tuscarawas at Ohio, men's basketball",
+          "when": "Sunday, Dec. 13, 4 p.m. ET, Convocation Center, Athens, Ohio",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "fixture": "LA Clippers at San Antonio, NBA",
+          "when": "Sunday, Dec. 13, 7 p.m. ET, Frost Bank Center, San Antonio",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+        },
+        {
+          "team": "Ohio University",
+          "fixture": "Ohio at Southern Illinois, women's basketball",
+          "when": "Monday, Dec. 14, noon ET, Banterra Center, Carbondale, Ill.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/195/schedule"
+        },
+        {
+          "team": "Tottenham",
+          "fixture": "Tottenham at Hull City, Premier League; Hull are 9th on 21 points, one above Tottenham",
+          "when": "Monday, Dec. 14, 3 p.m. ET (8 p.m. GMT), MKM Stadium, Hull",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261214"
+        },
+        {
+          "team": "West Virginia",
+          "fixture": "Robert Morris at West Virginia, women's basketball",
+          "when": "Tuesday, Dec. 15, 7 p.m. ET, Hope Coliseum, Morgantown",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "fixture": "San Antonio at Cleveland Cavaliers, NBA",
+          "when": "Tuesday, Dec. 15, 8 p.m. ET, Rocket Arena, Cleveland",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+        },
+        {
+          "team": "Marshall",
+          "fixture": "App State at Marshall, women's basketball",
+          "when": "Wednesday, Dec. 16, 11 a.m. ET, Cam Henderson Center, Huntington",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/276/schedule"
+        },
+        {
+          "team": "West Virginia",
+          "fixture": "Northern Arizona at West Virginia, men's basketball",
+          "when": "Wednesday, Dec. 16, 7 p.m. ET, Hope Coliseum, Morgantown",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule"
+        },
+        {
+          "team": "Marshall",
+          "fixture": "Old Dominion at Marshall, men's basketball",
+          "when": "Wednesday, Dec. 16, 7 p.m. ET, Cam Henderson Center, Huntington",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/schedule"
+        },
+        {
+          "team": "Ohio University",
+          "fixture": "Ohio at Ball State, men's basketball",
+          "when": "Wednesday, Dec. 16, 7 p.m. ET, Worthen Arena, Muncie, Ind.",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule"
+        },
+        {
+          "team": "San Antonio Spurs",
+          "fixture": "San Antonio at Toronto Raptors, NBA",
+          "when": "Wednesday, Dec. 16, 7:30 p.m. ET, Scotiabank Arena, Toronto",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+        },
+        {
+          "team": "Ohio University",
+          "fixture": "Ohio at Saint Louis, women's basketball",
+          "when": "Wednesday, Dec. 16, 8 p.m. ET, Chaifetz Arena, St. Louis",
+          "source": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/195/schedule"
+        }
+      ],
+      "sat_out": [
+        {
+          "team": "Hannan",
+          "reason": "Season over since the Oct. 21 regional quarterfinal loss at Buffalo; reference/hannan-soccer-2026.json has no fixture left and nothing new was found Thursday morning."
+        },
+        {
+          "team": "Columbus Crew",
+          "reason": "Season over since the playoff loss at New England; nothing new on the club Thursday morning."
+        },
+        {
+          "team": "FC Cincinnati",
+          "reason": "Season ended Dec. 6 with the playoff loss at Charlotte; nothing new Thursday morning."
+        },
+        {
+          "team": "Cincinnati Reds",
+          "reason": "Offseason; the MLB transaction log for Dec. 9 lists three Reds picks in the minor league phase of the Rule 5 draft, not printed, and ESPN's Reds feed has nothing newer than Dec. 2."
+        },
+        {
+          "team": "Pittsburgh Pirates",
+          "reason": "Offseason; the MLB transaction log for Dec. 9 lists two Pirates picks in the minor league phase of the Rule 5 draft, not printed, and ESPN's Pirates feed has nothing new on the club."
+        }
+      ]
+    },
+    {
+      "id": "leagues",
+      "label": "Around the Leagues",
+      "briefs": [
+        {
+          "headline": "Sumo's winter tour reaches Yao, 11 days before the Hatsu rankings",
+          "summary": "The Japan Sumo Association lists today's winter tour stop in Yao, Osaka Prefecture, and Sanda on Friday. The banzuke (rankings) come out Dec. 21, and the Hatsu basho (New Year tournament) opens Jan. 10 at the Kokugikan in Tokyo, 31 days out.",
+          "source": "Japan Sumo Association",
+          "url": "https://www.sumo.or.jp/EnJungyo/schedule/"
+        }
+      ]
+    },
+    {
+      "id": "seasons",
+      "label": "In Season",
+      "coming_in": [
+        {
+          "state": "WV",
+          "species": "Deer",
+          "method": "Muzzleloader",
+          "dates": "Dec. 14 to 20",
+          "item": "4 days out. The muzzleloader deer season opens Monday, Dec. 14, and closes Sunday, Dec. 20, statewide, electronic registration required. Deer bag limits are on pamphlet pages 13 to 18, vary by county and permit class and are not in the table, so none is printed. The antlerless window that opens today carries the table's Selected Counties flag, and the county lists are not in the file, so it is not dated here. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+          "source": "WVDNR",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "reference": "reference/wv-hunting-2026-27.json",
+          "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+        }
+      ],
+      "prime": [
+        {
+          "state": "WV",
+          "species": "Deer, bear and wild boar",
+          "method": "Archery and crossbow",
+          "dates": "Sept. 26 to Dec. 31",
+          "item": "Day 76, 21 days left after today. The archery and crossbow seasons for deer and bear run Sept. 26 through Dec. 31 statewide, electronic registration required; wild boar archery and crossbow carries the same dates, season limit one. Deer and bear limits are on pamphlet pages 13 to 18 and 33 to 39 and are not in the table. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+          "source": "WVDNR",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "reference": "reference/wv-hunting-2026-27.json",
+          "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+        },
+        {
+          "state": "WV",
+          "species": "Bobwhite quail, cottontail rabbit, snowshoe hare, ring-necked pheasant, and the Nov. 7 fur lines",
+          "method": "Hunting and trapping openers of Saturday, Nov. 7",
+          "dates": "Nov. 7 opening",
+          "item": "Day 34. Bobwhite quail runs through Jan. 2, daily bag three, possession nine, closed on Tomblin WMA; cottontail rabbit and snowshoe or varying hare run through Feb. 28, daily bags five and two, possession 20 and eight; statewide pheasant, cock birds only, daily bag two, possession two, runs through Jan. 2. Fox, raccoon trapping, mink, muskrat, bobcat (season limit three, registration required) and otter (season limit one, registration required) run through Feb. 28; beaver through March 31. Migratory birds are not in the table, which points to WVDNR's separate migratory bird regulations and says HIP registration is required. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+          "source": "WVDNR",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "reference": "reference/wv-hunting-2026-27.json",
+          "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+        },
+        {
+          "state": "WV",
+          "species": "Ruffed grouse and raccoon",
+          "method": "Hunting",
+          "dates": "Oct. 17 to Feb. 28",
+          "item": "Day 55. Ruffed grouse runs Oct. 17 through Feb. 28, daily bag four, possession 16. Raccoon hunting runs the same dates at a daily bag of four, the 24-hour period from 6 a.m. to 6 a.m. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+          "source": "WVDNR",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "reference": "reference/wv-hunting-2026-27.json",
+          "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+        },
+        {
+          "state": "WV",
+          "species": "Squirrel",
+          "method": "Gray, Black, Albino and Fox",
+          "dates": "Sept. 12 to Feb. 28",
+          "item": "Day 90, 80 days remain after today. Daily bag six, possession 24, no season limit. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+          "source": "WVDNR",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "reference": "reference/wv-hunting-2026-27.json",
+          "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+        },
+        {
+          "state": "NC",
+          "species": "Spotted seatrout (speckled trout)",
+          "limit": "14- to 20-inch total length slot, one fish greater than 26 inches allowed; 3 per day",
+          "item": "Prime by the reference file's December calendar. The NCDMF table reads spotted seatrout at a 14- to 20-inch total length slot with one fish greater than 26 inches allowed, three per day, no federal regulations. NCDMF's recreational size and bag limits table, read this morning, Thursday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.",
+          "source": "NCDMF",
+          "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+        },
+        {
+          "state": "NC",
+          "species": "Red drum (channel bass, puppy drum)",
+          "limit": "18-inch minimum, 27-inch maximum total length; 1 per day",
+          "item": "Prime by the reference file's December calendar. The NCDMF table reads red drum at an 18-inch minimum and 27-inch maximum total length, one per day. NCDMF's recreational size and bag limits table, read this morning, Thursday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.",
+          "source": "NCDMF",
+          "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+        },
+        {
+          "state": "NC",
+          "species": "Black drum and sheepshead",
+          "limit": "Black drum 14- to 25-inch slot, 10 per day; sheepshead 14-inch total length, 5 per day",
+          "item": "Black drum is on the reference file's December calendar. The NCDMF table reads black drum at a 14-inch minimum and 25-inch maximum total length, 10 per day, and sheepshead at 14 inches total length, five per day. NCDMF's recreational size and bag limits table, read this morning, Thursday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.",
+          "source": "NCDMF",
+          "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+        },
+        {
+          "state": "NC",
+          "species": "Black sea bass (south of Cape Hatteras)",
+          "limit": "13-inch total length; 7 per day",
+          "item": "Topsail is south of the cape, where the NCDMF table reads 13 inches total length and seven per day. North of Cape Hatteras the table reads 13 inches, 15 per day, season open May 1 to Dec. 31, 21 days off. NCDMF's recreational size and bag limits table, read this morning, Thursday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.",
+          "source": "NCDMF",
+          "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+        }
+      ],
+      "going_out": [
+        {
+          "state": "NC",
+          "species": "Southern flounder and striped bass (closed)",
+          "limit": "Flounder, all species: unlawful to possess. Striped bass: unlawful to possess",
+          "item": "Not closing, closed: the NCDMF table lists flounder of all species as unlawful to possess and links proclamation FF-27-2026, whose recreational window ran Sept. 1 to 14, 2026. The table's striped bass line reads unlawful to possess under note (A), and tarpon are unlawful to possess. NCDMF's recreational size and bag limits table, read this morning, Thursday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect, and that fishery rules are subject to change.",
+          "source": "NCDMF",
+          "url": "https://www.deq.nc.gov/marine-fisheries/fisheries-management-proclamations/2026/flounder-recreational-internal-coastal-and-joint-fishing-waters-and-atlantic-ocean-waters/open"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "label": "On the Water",
+      "waters": [
+        {
+          "water": "Williams River",
+          "near": "Cowen",
+          "reading": "425 cfs, 2.74 feet at 5:15 a.m., falling.",
+          "read": "425 cfs - pushy. Wadeable at the edges, not across.",
+          "working": "The gauge at Dyer reads 425 cfs and 2.74 feet at 5:15 a.m., down from the 567 cfs and 3.05 feet this paper printed off the same gauge Wednesday morning; the fetcher's falling label agrees. Its comparison figure of 846 cfs is not Wednesday's reading, so it is not used here. The verdict is the fetcher's: pushy, wadeable at the edges and not across. That is below the 500 cfs line the playbook calls a heavy-nymph problem but well above clear low water, so the fishable water is the soft edge of the pocket water and the tail of the plunge pools, close to the bank. With stoneflies, caddis and sculpin the forage the config records, a weighted stonefly nymph or a dark sculpin streamer worked slowly along the undercut banks fits the reading.",
+          "source": "USGS 03186500 (Williams River at Dyer), via out/fishing.json; config.SPORTSMAN_WATERS"
+        },
+        {
+          "water": "Ohio River at Point Pleasant",
+          "near": "14 miles above R.C. Byrd Locks and Dam",
+          "reading": "25.63 feet at 5 a.m., falling.",
+          "read": "25.6 ft and falling — normal pool. Ordinary bank access.",
+          "working": "This is the upstream bracket, the pool side, 14 miles above the dam. The stage is down from the 27.03 feet this paper printed Wednesday, and the fetcher's verdict has moved back from up and pushing to normal pool. At normal pool the river fishes its structure: the wing dams, the riprap and the barge cuts, with shad, skipjack and crawfish the forage the config records. A white shad-pattern swimbait worked along the wing dams, or a crawfish-colour jig on the riprap. The R.C. Byrd tailwater itself is not gauged.",
+          "source": "USGS 03201500 (Ohio River at Point Pleasant), via out/fishing.json; config.SPORTSMAN_WATERS"
+        },
+        {
+          "water": "Ohio River at Huntington",
+          "near": "below R.C. Byrd Locks and Dam",
+          "reading": "30.06 feet at 5 a.m., rising.",
+          "read": "30.1 ft and rising — up and pushing. Expect colour and current; fish the slack behind anything solid.",
+          "working": "This is the downstream bracket, below the dam, not the tailwater reading, which the Corps publish and this pipeline cannot fetch. The fetcher labels the stage rising against its own 24-hour figure, but it is down from the 30.4 feet this paper printed Wednesday morning, so this paper does not repeat the trend. The verdict is the fetcher's: up and pushing. Up and coloured water fishes the slack behind structure: the eddies below the wing dams, the lock wall's downstream corner and the soft water behind riprap points, with shad and skipjack the forage the config records. A bigger, darker swimbait or a crawfish-colour jig slowed down in that slack.",
+          "source": "USGS 03206000 (Ohio River at Huntington), via out/fishing.json; config.SPORTSMAN_WATERS"
+        },
+        {
+          "water": "Topsail Sound",
+          "near": "New Topsail Inlet",
+          "reading": "Sound at Hampstead: low 2:35 AM at 0.1 ft, high 8:49 AM at 3.8 ft, low 3:24 PM at 0.4 ft, high 9:00 PM at 2.8 ft. Surf at Ocean City Beach pier: low 1:14 AM at 0.2 ft, high 7:55 AM at 5.0 ft, low 2:26 PM at 0.3 ft, high 8:11 PM at 3.3 ft. Water 58.6F at Beaufort, 60 miles up the coast, observed 5:30 a.m. Waxing crescent moon, 1% illuminated, 1 day old.",
+          "read": "Fish the moving water either side of high at 8:49 AM and 9:00 PM in the sound.",
+          "working": "The sound's table runs low 2:35 AM at 0.1 feet, high 8:49 AM at 3.8, low 3:24 PM at 0.4 and high 9:00 PM at 2.8. The surf station runs ahead of the sound by 54 minutes on the morning high, 58 on the midday low and 49 on the evening high. The moon is a waxing crescent a day past new, 1% illuminated: still spring tides, with bigger swings, harder inlet current and more bait moving. The water at Beaufort read 58.6F at 5:30 a.m., one station 60 miles up the coast. NWS Wilmington lists no active alert for the Topsail area this morning. On what is running, the Fisherman's Post Topsail and Sneads Ferry feed returned a Cloudflare block again this morning, and the newest report this paper has read is the monthly dated Nov. 1, 39 days old, so this paper falls back to the reference file's December calendar, the season's pattern and not a live report: speckled trout, red drum, black drum, sea mullet tapering. Tied to Thursday's table: red drum want the last of the fall, roughly 1:24 p.m. to the 3:24 PM low, cut mullet on a light head along the creek-channel edges where the draining grass dumps shrimp, finger mullet and mud minnows. The low itself is dead water. Trout want the last two hours of the flood into the 9:00 PM high, roughly 7 to 9 p.m., after dark, a small soft plastic on a light jig head along the grass edges and the ICWW channel edge, or a live shrimp or mud minnow under a popping cork over the oyster bars as they flood. Black drum and sheepshead want the pilings and oyster structure on either moving tide. Flounder are unlawful to possess.",
+          "source": "NOAA CO-OPS 8657813 (sound), 8657419 (surf), 8656483 (Beaufort); NWS Wilmington; reference/topsail-fishing.md; NCDMF"
+        }
+      ]
+    }
+  ]
+}
