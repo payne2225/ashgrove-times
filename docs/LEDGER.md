@@ -8360,3 +8360,31 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Open-Meteo 429 and resets on every Jim fetch again; best of seven runs lacked only Punta Cana (dormant).
 - Gauge fetcher 24h-baseline bug, twelfth morning (Williams "24h ago" 1670 vs 852 printed Tuesday).
 - My PG Now article pages behind a JavaScript wall; wvpublic.org 403; r/Sumo 403; Japan Times sumo 402; Fisherman's Post feed Cloudflare-blocked. Space.com refuses WebFetch but answers curl; Phys.org the reverse.
+
+## 2026-12-10 — No. 125 (Times) and No. 115 (Sports & Sportsman)
+
+**Record, 2026-12-10.** `morning_gate.py` printed `GO 2026-12-10: the 5:38 AM ET fire builds today's papers`; first command 5:38 EST. pip clean; hero rendered (75,439 bytes). Jim's desk spawned 5:38 and reported `DRAFT OK 2026-12-10: 3935 characters` (no SPC risk anywhere; 1 alert, ECCC special weather statement at Prince George, marked ended; no fetch errors). Sports desk and two research desks (WV notebook; Canada/Sci-Tech/AI) spawned 5:39-5:40. `fetch_stats.py` three entries (S&P 500 dropped on a Yahoo 429); `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Sports & Sportsman validated clean and pushed **5:44** (`7217bc6`); Times validated (advisories only) and pushed **5:45** (`c07e152`). `WAKE 6:50 AM ET ... INTERIM`; `send_later` set 5:45. `DRAFTED 2026-12-10: pushed` and weather page **5:46** (`fd4f7a1`). Interim wake 6:50:22, final wake set for 6:55; it fired 6:55:17. `CLAIMED 2026-12-10: by supervisor` 6:55:22; digest `OK ... digest posted to live channel (1032 embed chars, hero, link yes)` at **7:00:00**, message 1580554678037385247, degraded []; `REFRESH UNCHANGED` 7:08:00; Jim `OK: posted 3 message(s)` at **7:15:04**; `MARKED 2026-12-10: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **fed-hikes-to-4-4.25** — CBS News and Al Jazeera. Quarter point Wednesday Dec. 9, unanimous, second hike of 2026 (September the first); Warsh chair; projection 4.6% end-2027; 6,000 jobs shed in November; Trump Truth Social quote. November CPI due Thursday morning (CBS: 3.7% expected). CBS market figures (S&P -1.2%) conflict with the fetcher's Dow -0.01% close, so no market move printed in prose.
+- art: rung 1, `art/2026-12-10-lead.svg`, the Federal Reserve's inscribed marble facade and iron window grille with a crane hook, sketched from the Reuters photograph Al Jazeera published.
+- stat strip: Dow 50,735.17 -0.01%, Nasdaq 24,063.38 +0.16% (Wednesday closes), Bitcoin $47,850 -1.87%. S&P 500 missing (Yahoo 429).
+- weather ear: "Jim Claudtore has Thursday's forecast at 7:15."
+- U.S. runs three CBS bylines of four (Al Jazeera the fourth). World: Euronews twice, Al Jazeera twice.
+- cut: North Korea second day of launches (ran Dec. 9), Sanaa strikes, WHO DRC Ebola truce, Venezuela talks, Columbus school shooting, 401(k) rule, Nvidia/Huang pay; WV pension 16.4% (alternate), Manilla Ridge open house, Park Medical Center, Webster body cameras; Canada Bill C-39, Smithers encampment, Modi rally; Chandra black-hole pair.
+
+### Covered slugs, 2026-12-10
+- us: house-passes-stopgap-344-74, green-impeachment-tabled-232-149, patel-moscow-trip, unemployment-sites-ai-attacks.
+- world: copernicus-november-2-05c, eu-digital-euro-deal, rubio-sudan-90-day-ceasefire, de-la-espriella-pasto-drone.
+- wv: nscale-monarch-pause, coalfield-base-nomination, met-coal-severance-repeal, wvu-assault-hazing-foia. Regional: putnam_kanawha kanawha-six-schools-jan-14; mid_ohio_valley fairplains-demolition-189k; huntington_cabell 10th-street-sewer-lanes. No line: nicholas_webster, summers_new_river. Away: bennington-community-market-closes-dec-23. Hotspots: cabin cowen-psd-erbacon-sewer; topsail topsail-beach-accesses-16-19-20.
+- bc: unbc-balser-business-model, atmospheric-river-avalanche, dzsurdzsa-henry-apology, boc-hike-2-75.
+- scitech: bepicolombo-separation, mars-odyssey-ends, webb-orion-exomoon-candidates, araeoscelis-ear. ai: openai-violent-fixation-safeguards, hawley-data-center-moratorium, turntag-ai-coded-malware.
+- S&S No. 115: Porto 2-1 at Liverpool (UCL); Sanders AFC offensive player of the week; Spurs Harper/Johnson day to day; WVU 93-59 Pitt; sumo winter tour and countdown. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates.
+
+### Forward-dated
+- Dec. 10: Huntington council special meeting on $38M opioid settlement 4:30 p.m. (Cabell Commission same day); Knesset confidence vote; November CPI; NTB Planning Board 6 p.m. Dec. 11: funding deadline midnight; Marshall v Cornell College Cup 6 p.m. ET; Spurs v Celtics NBA Cup final 8 p.m. ET; Modi in Ottawa Dec. 11-12. Dec. 12: Leeds at Liverpool 10 a.m. ET; Chelsea at Man City 12:30 p.m. ET. Dec. 13: USMNT v Jamaica 3:30 p.m. ET; Chiefs at Bengals, Falcons at Browns. Dec. 14: muzzleloader opens; Saudi nuclear deal effective; Tottenham at Hull. Dec. 17: Dunbar Bullpups court. Dec. 21: Hatsu banzuke. Dec. 23: Bennington Community Market closes. Jan. 10: Hatsu opens. Jan. 13: WV session. Jan. 14: Kanawha school closures vote. Early 2027: Nscale financing close.
+
+### Follow-ups and access
+- Yahoo 429 on ^GSPC (S&P 500 missing from the strip).
+- Gauge fetcher 24h-baseline bug, 13th morning (Williams "24h ago" 846 vs 567 printed; Huntington labelled rising against 30.4 printed).
+- westvirginiawatch.com 403; princegeorgecitizen.com article pages 403; surfcitync.gov/civicalerts empty shell; Fisherman's Post Cloudflare 403 (newest report Nov. 1); r/Sumo 403. WebSearch returned nothing dated Dec. 9-10; outlet front pages and RSS feeds carried the morning.
