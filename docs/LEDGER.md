@@ -8416,3 +8416,32 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - editions/sportsman/index.json stopped updating around Aug. 25 (max number 11); editions are numbered from the dated files and this ledger (116 today). Index needs updating or retiring — Nate's call.
 - Jim's desk stalled "waiting on background work" with no process alive, 5:40-5:52; a nudge restarted it. Open-Meteo 429/resets on every try again (13 locations without forecast). Jim ran 3 messages (4,510 chars).
 - Yahoo 429 on ^IXIC. Gauge fetcher 24h-baseline bug, 14th morning. princegeorgecitizen.com 403; phys.org blocks curl; france24 article pages block curl; Fisherman's Post 403 (newest Nov. 1); r/Sumo 302; Bennington Banner RSS returns HTML.
+
+## 2026-12-12 — No. 127 (Times) and No. 117 (Sports & Sportsman)
+
+**Record, 2026-12-12.** `morning_gate.py` printed `GO 2026-12-12: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (81,241 bytes). Jim's desk spawned 5:33; Sports desk and two research desks (WV notebook; Canada/Sci-Tech/AI) 5:35. `fetch_stats.py` three entries (Nasdaq dropped on a Yahoo 429); `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Both papers validated (Times advisories only; S&S clean) and pushed together **5:39** (`6812c57`). `WAKE 6:44 AM ET ... INTERIM`; `send_later` set 5:39. Jim's desk reported `DRAFT OK 2026-12-12: 4419 characters` at about 5:48 (no SPC risk at any seat; 0 alerts; Open-Meteo 429/resets on all four runs, Parkersburg, Huntington, Mason County Fairgrounds, Hinton and North Bennington without forecasts). `DRAFTED 2026-12-12: pushed` and weather page **5:48**. Interim wake 6:44:21; final wake 6:55:28. `CLAIMED 2026-12-12: by supervisor` 6:55:36; digest `OK ... digest posted to live channel (1022 embed chars, hero, link yes)` at **7:00:02**, message 1581279458059354287, degraded []; `REFRESH UNCHANGED` 7:08:01; Jim `OK: posted 3 message(s)` at **7:15:03**; `MARKED 2026-12-12: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **senate-passes-stopgap-82-14** — CBS News and Al Jazeera. Late Friday, hours before midnight; through March 19; full-year leg branch, MilCon-VA; broader package (farm bill, NDAA, supplemental defense) stalled over the Democratic offensive-Iran-war funding bar; Rick Scott held passage for a daylight-saving vote; Hoeven says farm bill could pass Senate next week. Not yet signed at press time.
+- art: rung 1, `art/2026-12-12-lead.svg`, the Capitol dome over the west front, sketched from the Reuters photograph Al Jazeera published.
+- stat strip: S&P 500 7,066.17 +0.28%, Dow 48,993.88 -0.31% (Friday closes), Bitcoin $47,709 +2.02%. Nasdaq missing (Yahoo 429).
+- weather ear: "The weather desk files Saturday's forecast at 7:15."
+- Serbia blast: injury figures conflict (Euronews 300-700; Arabic edition 3,000) and deaths unconfirmed (CBS "several killed", Al Jazeera "one killed") — printed "hundreds injured", ~300 at Belgrade emergency centre, deaths not yet confirmed.
+- S&S: Marshall 1-0 Cornell moved to the top of Our Teams so the digest tease carries it (desk had Chelsea first by followed-teams order; validator clean either way).
+- cut: Kyiv car bomb killing a Ukrainian general (Europe slot went to Serbia), Russia-Ukraine holiday ceasefires (video only), Puigdemont return, Maryland cyber emergency (video only), Principal kept instead; SCOTUS acting U.S. attorneys cert; WV Glasgow U.S. 60 crash, Fransen BOE appointment; B.C. permanent time (alternate); Astroscale ADRAS-J; Anthropic economists' capability claim (second-hand).
+
+### Covered slugs, 2026-12-12
+- us: milwaukee-dawah-center-shooting, kagan-pauses-venezuela-tps, shen-yun-dragon-springs-search, principal-retirement-lockout-9-days.
+- world: serbia-prva-iskra-blast-baric, malaysia-deports-1450-myanmar, beirut-hezbollah-roads-day-12, pacific-drug-boat-strike-2-dead.
+- wv: psc-staff-deny-marl, umwa-justice-energy-audit, helton-vaccine-religious-exemption, hardy-measles-second-case. Regional: huntington_cabell cabell-courthouse-silling; putnam_kanawha south-charleston-sewer-29-41; mid_ohio_valley wood-jail-fees-2-91m. No line: nicholas_webster, summers_new_river. Away: bennington-college-president-rejects-faculty-plan. Hotspots: cabin webster-body-cameras; topsail ntb-12th-ave-crossover-dec-14.
+- bc: spirit-north-55m-cardiac, lhtako-gas-800k-fine, bc-royalties-5-40pct, wainwright-inquiry-martin.
+- scitech: voyager1-telemetry-resumes, alma-mira-flares, nickelate-90gpa-superconductor, wisdom-albatross-midway. ai: gpt-6-3-astra-critical-cyber, georgia-tech-pressure-violations, wh-90-day-cyber-memo.
+- S&S No. 117: Marshall 1-0 Cornell to College Cup final; Celtics 94-84 Spurs NBA Cup final; Palmer and Rogers cleared for City; Browns rule out Judkins; sumo winter tour (Uji) and countdown. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates.
+
+### Forward-dated
+- Dec. 12: Leeds at Liverpool 10 a.m. ET; Chelsea at Man City 12:30 p.m. ET; stopgap awaiting Trump's signature. Dec. 13: Chiefs at Bengals, Falcons at Browns 1 p.m. ET; USMNT v Jamaica 3:30 p.m. ET; Clippers at Spurs 7 p.m. ET. Dec. 14: College Cup final, Marshall v Oregon State 7 p.m. ET (WakeMed, Cary); muzzleloader opens (to Dec. 20); Tottenham at Hull 3 p.m. ET; Saudi nuclear deal effective; NTB 12th Ave crossover closure starts (to ~Jan. 4). Dec. 15: Parkersburg council on firefighter back pay. Dec. 17: Dunbar Bullpups court. Dec. 18: SCOTUS response due on Venezuelan TPS. Week of Dec. 14: Senate farm bill; NDAA conference. Dec. 21: Hatsu banzuke. Dec. 26-27: WV youth/Class Q/XS deer. Dec. 31: Hwy 16 transit deal expires; NC black sea bass north of Hatteras closes. Jan. 1: B.C. royalty regime. Jan. 3: new Congress. Jan. 10-24: Hatsu basho. Jan. 13: WV session. March 19: stopgap expires.
+
+### Follow-ups and access
+- Yahoo 429 on ^IXIC again. NPR article pages 503 to WebFetch (curl worked). herdzone.com Incapsula; ESPN article pages empty via WebFetch (content API worked); r/Sumo 403; Fisherman's Post 403 (newest Nov. 1, 41 days). webconews.com rate-limited after a few requests. Nicholas Chronicle RSS near-empty.
+- Open-Meteo 429/resets on every Jim run again (fifth-plus straight morning).
+- editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (117).
