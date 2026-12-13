@@ -1431,3 +1431,5 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-06 — Jim's desk: Open-Meteo 429 on all three runs; only Lesage, Summersville and Punta Cana carried full numbers. Desk also sat idle until nudged at 5:57.
 - 2026-12-06 — Gauge fetcher 24-hour baseline bug, ninth morning; Sports desk left the 24h comparison out.
 - 2026-12-10: stat strip ran without the S&P 500 (Yahoo 429 on ^GSPC); Dow, Nasdaq, Bitcoin only.
+- 2026-12-13 — Jim's desk: Open-Meteo connection reset for Hurricane; its numbers line carries air quality only. Refresh check: prince_george source reset.
+- 2026-12-13 — S&S: Marshall men's 115-70 score not printable (validator rejects three-digit scores); brief ran with the margin and no result.

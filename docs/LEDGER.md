@@ -8445,3 +8445,31 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Yahoo 429 on ^IXIC again. NPR article pages 503 to WebFetch (curl worked). herdzone.com Incapsula; ESPN article pages empty via WebFetch (content API worked); r/Sumo 403; Fisherman's Post 403 (newest Nov. 1, 41 days). webconews.com rate-limited after a few requests. Nicholas Chronicle RSS near-empty.
 - Open-Meteo 429/resets on every Jim run again (fifth-plus straight morning).
 - editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (117).
+
+## 2026-12-13 — No. 128 (Times) and No. 118 (Sports & Sportsman)
+
+**Record, 2026-12-13.** `morning_gate.py` printed `GO 2026-12-13: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (82,981 bytes). Jim's desk spawned 5:34; Sports desk and two research desks (WV notebook; Canada/Sci-Tech/AI) 5:35. `fetch_stats.py` all four entries (no 429 today); `fetch_fishing.py` clean; `fetch_standings.py` 0 clubs (offseason). Times validated (advisories only) and pushed **5:39** (`6824614`); Sports & Sportsman validated clean and pushed **5:42** (`36fe455`). `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42. Jim's desk reported `DRAFT OK 2026-12-13: 5018 characters` at about 5:39 (no SPC Day 1 risk at any seat; Day 2 Marginal at Topsail; 0 alerts; Open-Meteo reset on Hurricane only). `DRAFTED 2026-12-13: pushed` and weather page **5:42** (`7dad659`). Interim wake 6:47:18; final wake 6:55:34. `CLAIMED 2026-12-13: by supervisor` 6:55:42; digest `OK ... digest posted to live channel (1061 embed chars, hero, link yes)` at **7:00:01**, message 1581641842137628705, degraded []; `REFRESH UNCHANGED` 7:08 (prince_george source reset); Jim `OK: posted 4 message(s)` at **7:15:05**; `MARKED 2026-12-13: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **serbia-prva-iskra-13-dead-1700-hurt** — CBS News and Euronews. Moved from Dec. 12's World brief: deaths now confirmed (11 Saturday, two more bodies Sunday per Interior Ministry), 1,700+ sought help (Euronews has 1,642 at an earlier count), 41 children; Gasic "including sabotage"; organized crime prosecutor inquiry; three days of mourning from Sunday.
+- art: rung 1, `art/2026-12-13-lead.svg`, gutted main building amid craters and debris, sketched from the AP photograph CBS published. No fire or smoke drawn.
+- stat strip: S&P 500 7,066.17 +0.28%, Dow 48,993.88 -0.31%, Nasdaq 23,587.96 +1.09% (Friday closes), Bitcoin $47,809 +0.22%.
+- weather ear: "Jim Claudtore's Sunday forecast follows at 7:15."
+- S&S: standings lines said "read at 5:50 a.m. ET" though written before 5:39; corrected to "read before 6 a.m. ET Sunday" before render. Marshall men 115-70 printed without score: the validator's score check rejects three-digit scores (desk wrote "by 45 points", no `result`).
+- cut: Mangione life sentence sought, Trump signs stopgap (ran as lead Dec. 12), Vance globalism speech, Medicaid work rules (12 states, no list); Houthi Saudi strikes, Mojtaba Khamenei title, Italy cost-of-living protests; WV alternates (Huntington thermal imagers, PACF grants); Eagle Bluff wildfire settlement.
+
+### Covered slugs, 2026-12-13
+- us: louisiana-runoffs-gop-both, east-potomac-injunction-reyes, jacky-liang-100-rallies, ssa-cuts-state-ui-connections.
+- world: belgium-de-wever-resigns, tel-aviv-rival-rallies-16-arrests, g20-putin-by-video-doral, haiti-carrefour-boat-evacuation.
+- wv: gas-tax-1-5-cents-jan-1, nscale-denies-sale, logan-lynn-branch-rock-fatality, fransen-state-boe. Regional: huntington_cabell judge-ferguson-dies-89; putnam_kanawha kanawha-fema-330-applicants; mid_ohio_valley borkowski-council-president. No line: nicholas_webster, summers_new_river. Away: bennington-unclaimed-property-50k. Hotspots: cabin cowen-bo-pond-spring; topsail topsail-beach-building-code-fee.
+- bc: wicheeda-eu-strategic, bc-human-rights-tribunal-interim-chair, canada-india-fta-concluded, ontario-consumption-ban-struck.
+- scitech: stopgap-omb-grant-block, cdc-17-measles-deaths, atlas-rare-higgs-4-3-sigma, plesiosaur-fossil-vomit. ai: carney-g20-ai-security, asd-ai-speeds-attacks, tracebit-games-derail-agents.
+- S&S No. 118: Chelsea 3-3 at Man City; Liverpool 0-0 Leeds; Marshall women 79-66 at Kent State; Marshall men beat Kentucky Christian by 45; Harris Spurs debut, Fox hurt; Aaronson out three months; No. 22 WVU women 81-61 at Villanova; sumo tour (Shizuoka) and countdown. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates.
+
+### Forward-dated
+- Dec. 13: Chiefs at Bengals, Falcons at Browns 1 p.m. ET; Coppin State at WVU 3 p.m. ET; USMNT v Jamaica 3:30 p.m. ET; Clippers at Spurs 7 p.m. ET. Dec. 14: College Cup final, Marshall v Oregon State 7 p.m. ET; Tottenham at Hull 3 p.m. ET; WV muzzleloader opens (to Dec. 20); G20 at Doral (Dec. 14-15); NTB 12th Ave crossover closure starts; High Surf Advisory Ocracoke-Surf City 6 a.m. Mon-6 a.m. Tue (NWS Newport/Morehead City). Dec. 15: Parkersburg council picks 2027 officers; firefighter back pay. Dec. 18: SCOTUS TPS response due. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby). Dec. 21: Hatsu banzuke. Dec. 26-27: WV youth/Class Q/XS deer. Jan. 1: WV gas tax +1.5 cents; Topsail Beach building code fee; B.C. royalties. Jan. 3: new Congress (Democrats 260-175). Jan. 10-24: Hatsu basho. Jan. 13: WV session. March 19: stopgap expires.
+
+### Follow-ups and access
+- france24.com article pages 403 to curl (WebFetch worked). NPR RSS "Access Denied". webconews.com 429 after three requests. wvpublic.org RSS empty. theverge/arstechnica block WebFetch (curl works); techxplore blocks curl (WebFetch works).
+- validate_edition.py score check rejects three-digit scores (115-70) — Nate's call; desk printed the margin instead.
+- editions/sportsman/index.json still stale (max No. 11).
