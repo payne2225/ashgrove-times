@@ -1433,3 +1433,4 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-10: stat strip ran without the S&P 500 (Yahoo 429 on ^GSPC); Dow, Nasdaq, Bitcoin only.
 - 2026-12-13 — Jim's desk: Open-Meteo connection reset for Hurricane; its numbers line carries air quality only. Refresh check: prince_george source reset.
 - 2026-12-13 — S&S: Marshall men's 115-70 score not printable (validator rejects three-digit scores); brief ran with the margin and no result.
+- 2026-12-14: stat strip ran two entries; Dow and Nasdaq dropped on Yahoo 429s.

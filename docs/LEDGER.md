@@ -8473,3 +8473,31 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - france24.com article pages 403 to curl (WebFetch worked). NPR RSS "Access Denied". webconews.com 429 after three requests. wvpublic.org RSS empty. theverge/arstechnica block WebFetch (curl works); techxplore blocks curl (WebFetch works).
 - validate_edition.py score check rejects three-digit scores (115-70) — Nate's call; desk printed the margin instead.
 - editions/sportsman/index.json still stale (max No. 11).
+
+## 2026-12-14 — No. 129 (Times) and No. 119 (Sports & Sportsman)
+
+**Record, 2026-12-14.** `morning_gate.py` printed `GO 2026-12-14: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (81,510 bytes). Jim's desk spawned 5:33; Sports desk and two research desks (WV notebook; Canada/Sci-Tech/AI) 5:35. `fetch_stats.py` two entries (Dow and Nasdaq dropped on Yahoo 429s); `fetch_fishing.py` clean; `fetch_standings.py` clean (offseason). Times validated (advisories only) and both papers pushed together **5:43** (`9255931`). `WAKE 6:48 AM ET ... INTERIM`; `send_later` set 5:43. Jim's desk reported `DRAFT OK 2026-12-14: 3555 characters` at about 5:42 (Marginal Risk at every WV seat, Athens and Topsail; 5 alerts — Wind Advisory Summersville/Cowen, Topsail Flood Watch, Coastal Flood and High Surf advisories; Open-Meteo 429/resets, 9 locations without forecasts). `DRAFTED 2026-12-14: pushed` and weather page **5:43** (`55f726c`). Interim wake 6:48:27; final wake 6:55:18. `CLAIMED 2026-12-14: by supervisor` 6:55:26; digest `OK ... digest posted to live channel (1029 embed chars, hero, link yes)` at **7:00:01**, message 1582004229751570504, degraded []; `REFRESH UNCHANGED` 7:08:00; Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-14: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+### Editorial notes
+- lead: **gansu-huining-quake-61-dead** — CBS News and Al Jazeera. 5:13 a.m. Monday local; state media M5.8, USGS M5.4, 10 km deep; 59 dead in Gansu, 2 in Ningxia; 116 injured (CBS; Al Jazeera says "hundreds"); 6,300+ houses damaged or destroyed (Xinhua via Al Jazeera); 41 believed trapped (CCTV); about 27F at midday; Xi, at the G20 in Miami, ordered thorough search and rescue. The two outlets disagree on the 2023 Jishishan toll (126 v 151), so no figure was printed.
+- art: rung 1, `art/2026-12-14-lead.svg`, a rescue team lined up in falling snow at night in Baiyin before departing, fire trucks and apartment towers behind, sketched from the Xinhua photograph CBS published. Figures drawn as contours, no faces.
+- stat strip: S&P 500 7,066.17 +0.28% (Friday close), Bitcoin $46,805 -2.07%. Dow and Nasdaq missing (Yahoo 429).
+- weather ear: "Jim Claudtore files Monday's forecast at 7:15."
+- World's West Bengal mine brief comes from an Al Jazeera video page (two dead, dozens trapped, methane suspected, not confirmed); a follow-up with a count is the news.
+- WV silica brief is from Thursday's order (about 62 hours old), labelled "on Thursday".
+
+### Covered slugs, 2026-12-14
+- us: dnc-2028-philadelphia-aug-7-10, raman-sworn-in-la-mayor, johnson-weighs-leaving-congress, lee-majors-dies-87.
+- world: uk-blames-fsb-energy-hack, iran-claims-ali-al-salem-strike, west-bengal-mine-blast, aiko-succession-protests.
+- wv: hepc-closed-door-three-colleges, one-stop-portal-711k, college-boards-expired-terms, silica-suit-jan-8. Regional: huntington_cabell milton-first-christmas-parade; putnam_kanawha south-charleston-bar-shooting. No line: mid_ohio_valley, nicholas_webster, summers_new_river. Away: bennington-museum-family-day. Hotspots: cabin webster-administrator-search; topsail ntb-santa-pet-photos-dec-16.
+- bc: little-prince-train-council, pg-november-permits-19-6m, north-island-outage-woss, paul-martin-dies-88.
+- scitech: california-marine-heatwave-nasa, nih-renewal-delays-jama, collapse-models-clock-limit, hot-lips-fungus-kejimkujik. ai: ottawa-ai-cbsa-cra, wh-90-day-cyber-audit-memo, pangram-detector-disputes.
+- S&S No. 119: Bengals 30-20 Chiefs (AFC North lead); Browns 27-13 Falcons; Spurs OT win over Clippers (Wembanyama 46); USMNT 4-0 Jamaica; WVU men 89-47 Coppin State; Ohio men by 62. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates.
+
+### Forward-dated
+- Dec. 14: Tottenham at Hull 3 p.m. ET; College Cup final Marshall v Oregon State 7 p.m. ET; Steelers at Jaguars (Monday night, decides AFC North lead); G20 at Doral (Dec. 14-15); Prince George council on the Little Prince; WV muzzleloader opens (to Dec. 20). Dec. 15: Parkersburg council picks 2027 officers; firefighter back pay; Cabell BOE on surplus buses. Dec. 16: NTB Santa pet photos. Dec. 18: SCOTUS TPS response due. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby). Dec. 21: Hatsu banzuke; Aston Villa at Chelsea 3 p.m. ET; Bucks at Spurs. Jan. 3: new Congress; Johnson decision after. Jan. 8: mine board response due on silica petition. Jan. 10-24: Hatsu basho. Jan. 13: WV session.
+
+### Follow-ups and access
+- Yahoo 429 on ^DJI and ^IXIC. WebSearch returned nothing usable for "news Dec. 14"; outlet RSS feeds (Al Jazeera, CBS, PBS) were the working route. Surf City civicalerts empty to curl; wvpublic RSS near-empty; phys.org/techxplore article pages 403 to curl (WebFetch worked). JSA English tour/year-schedule URLs now return "wrong URL"; use sumo.or.jp/En/. Fisherman's Post 403 (newest Nov. 1, 43 days).
+- Open-Meteo 429/resets on Jim's runs again (9 of 14 locations without forecasts).
+- editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (119).
