@@ -8501,3 +8501,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Yahoo 429 on ^DJI and ^IXIC. WebSearch returned nothing usable for "news Dec. 14"; outlet RSS feeds (Al Jazeera, CBS, PBS) were the working route. Surf City civicalerts empty to curl; wvpublic RSS near-empty; phys.org/techxplore article pages 403 to curl (WebFetch worked). JSA English tour/year-schedule URLs now return "wrong URL"; use sumo.or.jp/En/. Fisherman's Post 403 (newest Nov. 1, 43 days).
 - Open-Meteo 429/resets on Jim's runs again (9 of 14 locations without forecasts).
 - editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (119).
+
+## 2026-12-15 — No. 130 (Times) and No. 120 (Sports & Sportsman)
+
+**Record, 2026-12-15.** `morning_gate.py` printed `GO 2026-12-15: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (82,969 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) 5:35. `fetch_stats.py` four entries; `fetch_fishing.py` and `fetch_standings.py` clean (MLB offseason, empty). S&S pushed **5:41**, Times **5:42**. `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42. Jim's desk `DRAFT OK 2026-12-15: 3416 characters` about 5:46 (no SPC risk, 0 alerts; Open-Meteo 429s left 12 of 14 locations without forecasts). `DRAFTED 2026-12-15: pushed` and weather page **5:47**. Interim wake 6:47:19; final wake 6:55:23. `CLAIMED 2026-12-15: by supervisor` 6:55:30; digest `OK ... digest posted to live channel (1031 embed chars, hero, link yes)` at **7:00:01**, message 1582366618934317118, degraded []; `REFRESH UNCHANGED` 7:08:02; Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-15: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+- art: rung 1, `art/2026-12-15-lead.svg`, the curved G20 table at Doral with India/Australia/Canada/Italy placards, the gold G20 emblem and a flag-framed video monitor, sketched from the AP photograph CBS published. Seated figures drawn as contours, no faces; the monitor shows no face.
+
+### Covered slugs, 2026-12-15
+- lead: g20-europeans-confront-putin + russia-three-holiday-ceasefires (Dec. 24-26, Dec. 31-Jan. 2, Jan. 6-8 Moscow time).
+- us: comey-leak-case-dismissed-mcfadden, scotus-ten-commandments-denied, us-india-interim-trade-deal, jfk-el-al-endeavor-tail-strike.
+- world: iran-blockade-breaking-rezaei, north-korea-revise-nuclear-plans, lecornu-survives-49-3-votes, senegal-budget-by-decree.
+- wv: hunt-prosecutors-johns-deeds, rural-health-year-two-202m, logan-closures-dec-16-vote, federal-hemp-rules-confusion. Regional: huntington_cabell hcw-shelter-distemper-pause; putnam_kanawha st-albans-meter-misreads; mid_ohio_valley parkersburg-firefighter-back-pay. No line: nicholas_webster, summers_new_river. Away: bennington-community-market-closing-dec-23. Hotspots: cabin webster-cvb-director-departs; topsail ntb-12th-ave-crossover-closed-to-jan-4.
+- bc: pg-council-rejects-pay-cut, granville-college-shut, porter-pilots-strike-notice, stellantis-windsor-idle. (Cut for count: Metis Nation Loyola Park daycare, CKPG.)
+- scitech: titan-methanimine-alma, la-fire-pfas-homes, ohio-teen-measles-death-18th, atlas-v-starliner-1-stacking. ai: denario-neurips-cosmology, cma-ai-evaluation-lab, tempo-morse-snn-benchmark.
+- S&S No. 120: Oregon State 1-0 Marshall (College Cup final); Hull 2-0 Tottenham; Tim Ream retires; Southern Illinois 70-61 Ohio women; Jaguars 27-9 Steelers (Bengals alone atop AFC North); sumo countdown (Hatsu Jan. 10-24, JSA isolate/639).
+
+### Forward-dated
+- Dec. 15: Parkersburg council picks 2027 officers (Borkowski); G20 closes, Trump-Xi dinner; Spurs at Cleveland 8 p.m. ET. Dec. 16: state school board on Logan closures; NTB Santa pet photos. Dec. 17: Lutnick before Senate Banking; Porter strike possible from 7 p.m. ET. Dec. 17 (Thu): Wood County Commission on Deem as sheriff. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby). Dec. 20: muzzleloader closes; Browns at Giants, Bengals at Panthers. Dec. 21: Hatsu banzuke (not re-confirmed today); Aston Villa at Chelsea. Dec. 23: Bennington Community Market closes. Dec. 24-26: first Russian holiday pause. Jan. 4: NTB 12th Ave intersection reopens. Jan. 10-24: Hatsu basho.
+
+### Follow-ups and access
+- wvmetronews.com bot-check, westvirginiawatch/wowktv/wvnstv 403; CBC, PG Citizen, My PG Now, Vancouver Sun, Ars Technica unreachable; npr.org 503. r/Sumo not checked (403; retry with browser UA was blocked).
+- Fisherman's Post back: December report dated Dec. 14.
+- Open-Meteo 429s again on Jim's runs (12 of 14 locations).
+- editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (120).
