@@ -8525,3 +8525,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Fisherman's Post back: December report dated Dec. 14.
 - Open-Meteo 429s again on Jim's runs (12 of 14 locations).
 - editions/sportsman/index.json still stale (max No. 11); S&S numbered from dated files (120).
+
+## 2026-12-16 — No. 131 (Times) and No. 121 (Sports & Sportsman)
+
+**Record, 2026-12-16.** `morning_gate.py` printed `GO 2026-12-16: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (82,162 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) about 5:35. `fetch_stats.py` four entries (indices still as of Dec. 14 close, Bitcoin Dec. 16); `fetch_fishing.py` four waters, 0 errors; `fetch_standings.py` empty (MLB offseason). Both papers pushed **5:41** (58dfebc). `WAKE 6:46 AM ET ... INTERIM`; `send_later` set 5:41. Jim's desk `DRAFT OK 2026-12-16: 3609 characters` about 5:43 (no SPC risk; 20 alerts per seat, 0 significant; Open-Meteo reset for Parkersburg). `DRAFTED 2026-12-16: pushed` and weather page **5:43**. Interim wake 6:46:26; final wake 6:55:17. `CLAIMED 2026-12-16: by supervisor` 6:55:25; digest `OK ... digest posted to live channel (1038 embed chars, hero, link yes)` at **7:00:01**, message 1582729006195671223, degraded []; `REFRESH UNCHANGED` 7:08:03; Jim `OK: posted 2 message(s)` at **7:15:03**; `MARKED 2026-12-16: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+- art: rung 2, `art/2026-12-16-scitech.svg`, the MUSE spectrograph on its mount on an optical bench with an alignment telescope in the foreground, sketched from a NASA photograph; placed in Science & Technology. Rung 1 (Kyiv strike aftermath, firefighters in a burned structure) declined: fire/smoke and a scene of distress.
+
+### Covered slugs, 2026-12-16
+- lead: russia-ukraine-prisoner-swap-belarus (first phase 500 each Tuesday; about 3,400 total per Kushner) + kyiv-missile-strikes-dec16 (at least 11 dead).
+- us: pretti-agent-murder-charge, scotus-washington-trans-athletes, sherrod-brown-sworn-in, csis-gallup-food-insecurity.
+- world: iraq-kataib-hezbollah-disband, balochistan-pasni-attack, salvadoran-troops-haiti-deaths, kenya-anthrax-hippo-meat.
+- wv: hunt-removal-call-pushkin, cabell-huntington-opioid-38m, wyoming-county-school-closures, wvdot-safety-backlog. Regional: huntington_cabell huntington-hfd-thermal-imagers; putnam_kanawha charleston-ebike-ordinance; mid_ohio_valley parkersburg-council-officers-2027 (Borkowski, Kuhl). No line: nicholas_webster, summers_new_river. Away: bennington-college-faculty-layoffs. Hotspots: cabin webster-springs-council-attorney; topsail topsail-beach-hydrant-dec17.
+- bc: conifex-mackenzie-curtailment, bc-cancer-mobile-screening, bc-first-nations-litigation-directives, c22-lawful-access-senate. (Cut: Singapore PM Wong in Ottawa, meeting is today.)
+- scitech: nasa-muse-instruments, colorado-new-shrew, praearcturus-giant-scorpion, chile-1960-quake-uplift-erased. ai: cma-meta-whatsapp-ai-agents, eu-quality-jobs-act-ai-firing. (Cut: DiscoverPhysics benchmark preprint ranking Anthropic models first; unreviewed and the desk is an Anthropic model.)
+- S&S No. 121: Liverpool without van Dijk for Bournemouth (Carabao Cup QF); Burrow burglary guilty pleas; Spurs 117-113 at Cleveland (Wembanyama 39); WVU women 84-52 Robert Morris; Jokic/Morant ejections; sumo tour Hasuda, Hatsu banzuke Dec. 21 (JSA schedule), basho Jan. 10-24.
+
+### Forward-dated
+- Dec. 16: state school board on Logan closures and Wyoming County emergency; Wong meets Carney; Bournemouth at Liverpool 3 p.m. ET; Spurs at Toronto. Dec. 17: Wood County Commission on Deem as sheriff; Topsail Beach hydrant work; Porter strike possible from 7 p.m. ET; Lutnick before Senate Banking. About Dec. 18: Iraq's 72-hour Kataib Hezbollah deadline. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby). Dec. 20: muzzleloader closes; Browns at Giants, Bengals at Panthers. Dec. 21: Hatsu banzuke; Aston Villa at Chelsea. Dec. 23: Bennington Community Market closes. Dec. 24-26: first Russian holiday pause. Dec. 26-27: WV youth/Class Q/XS deer. Jan. 4: NTB 12th Ave reopens. Jan. 10: US-China truce expires; Hatsu opens. Jan. 13: Legislature convenes. Feb. 2: Hunt trial.
+
+### Follow-ups and access
+- westvirginiawatch 403; register-herald 429; PG Citizen, cbc.ca, space.com, sciencenews.org 403; France24 lead page 403 (article pages fine); NPR 503; r/Sumo 403 again.
+- Stat strip indices still dated Dec. 14 close on the morning of Dec. 16; worth checking whether Yahoo is lagging.
+- validate_edition.py rejects three-digit basketball scores in `result.score` (S&S desk worked around by printing no score); a code question for Nate.
+- Williams River gauge "24 hours ago" (277 cfs) disagrees with yesterday's printed 1,620 cfs (Jim's desk note).
+- editions/sportsman/index.json still stale; S&S numbered from dated files (121).
