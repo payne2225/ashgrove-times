@@ -8550,3 +8550,29 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - validate_edition.py rejects three-digit basketball scores in `result.score` (S&S desk worked around by printing no score); a code question for Nate.
 - Williams River gauge "24 hours ago" (277 cfs) disagrees with yesterday's printed 1,620 cfs (Jim's desk note).
 - editions/sportsman/index.json still stale; S&S numbered from dated files (121).
+
+## 2026-12-17 — No. 132 (Times) and No. 122 (Sports & Sportsman)
+
+**Record, 2026-12-17.** `morning_gate.py` printed `GO 2026-12-17: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (76,961 bytes). Jim's desk spawned 5:33; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) about 5:35. `fetch_stats.py` three entries (S&P 500 dropped on Yahoo 429); `fetch_fishing.py` four waters; `fetch_standings.py` empty (MLB offseason). Times pushed **5:40** (5965981), S&S **5:41** (5bd08f4). `WAKE 6:46 AM ET ... INTERIM`; `send_later` set 5:41. Jim's desk `DRAFT OK 2026-12-17: 3451 characters` about 5:42 (no SPC risk; 1 alert, NWS Albany special weather statement for slick roads at North Bennington; Open-Meteo 429s left 6 locations without forecasts). `DRAFTED 2026-12-17: pushed` and weather page **5:42**. Interim wake 6:46:26; final wake 6:55:15. `CLAIMED 2026-12-17: by supervisor` 6:55:22; digest `OK ... digest posted to live channel (1042 embed chars, hero, link yes)` at **7:00:01**, message 1583091393381797941, degraded []; `REFRESH UNCHANGED` 7:08:02; Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-17: posted at 7:15 AM ET by supervisor`. Weather page re-render: nothing to commit.
+
+- art: rung 1-adjacent, `art/2026-12-17-lead.svg`, the U.S. Capitol from the East Front plaza reflected in wet pavement, sketched from the CBS News photograph (the House holds the override vote there). The lead's own photos were faces (Trump; Epstein portrait).
+- weather ear: "Thursday's forecast follows at 7:15, from Jim Claudtore."
+
+### Covered slugs, 2026-12-17
+- lead: trump-vetoes-epstein-files-act-ii (veto late Dec. 16; House override debate 9 a.m. Dec. 17; passed House 419-4 Dec. 1, Senate unanimous).
+- us: scotus-takes-carroll-westfall-appeal, house-passes-rotor-act, nvidia-chips-recovered-ontario-chase, ncpc-lincoln-promenade-waiver (exemption vote Dec. 31).
+- world: israeli-shell-kills-nepalese-peacekeepers-syria, philippine-senate-removes-sara-duterte, king-charles-plotter-sentenced-20-years, cuba-christmas-pardons-709.
+- wv: state-board-closes-10-schools, sts-aviation-350-jobs-huntington, south-man-closure-order-lifted, akers-hunt-impeachment-not-removal. Regional: huntington_cabell huntington-green-list-map-pulled; putnam_kanawha toyota-buffalo-hybrid-transaxle-line; mid_ohio_valley parkersburg-7th-street-water-main. No line: nicholas_webster (its closures are in the statewide brief), summers_new_river. Away: cornerstone-housing-putnam-block. Hotspots: cabin webster-eda-highland-acres-committee; topsail ntb-2027-parking-passes.
+- bc: lheidli-tenneh-canfor-timber-30m, pg-fewest-drug-deaths-five-years, bc-14b-deficit-2026-27, porter-pilots-tentative-deal.
+- scitech: x59-50th-flight, terra-ends-science, lofar-gj725a-radio-burst, lingjing-tools-146000-years. ai: google-ftc-1b-gemini-children, openai-beal-conjecture-claim (unverified), dutch-dpa-500-ai-leaks-week.
+- S&S No. 122: Liverpool 4-2 Bournemouth (Carabao QF); Marshall men 88-75 ODU; Marshall women 70-59 App State; Ohio men 83-78 at Ball State; Ohio women 83-74 at Saint Louis; Skenes extension "not off the board"; Spurs beat Toronto by 13 (sixth straight); WVU 82-65 Northern Arizona; Lakers over Minnesota (Doncic 42); Palace 1-0 Sunderland; Hatsu countdown (24 days). Sat out Hannan, Crew, FC Cincinnati, Reds, USMNT.
+
+### Forward-dated
+- Dec. 17: House veto override debate 9 a.m.; Wood County Commission on Deem as sheriff (no result yet); Fleetwood v Everton 3 p.m. ET and Carabao semifinal draw after. Porter strike averted (tentative deal Dec. 16). Dec. 18: SCOTUS TPS response; Bulls at Spurs 8 p.m. ET; about Dec. 18 Iraq's 72-hour Kataib Hezbollah deadline. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby); WVU v Wake Forest 3:30 p.m. Dec. 20: muzzleloader closes; Browns at Giants, Bengals at Panthers 1 p.m. Dec. 21: Hatsu banzuke (not re-confirmed; JSA pages redirect to errors); Aston Villa at Chelsea 3 p.m. Dec. 23: Bennington Community Market closes. Dec. 24-26: first Russian holiday pause. Dec. 26-27: WV youth/Class Q/XS deer. Dec. 31: NCPC promenade exemption vote; WV archery closes; black sea bass north of Hatteras closes. Jan. 4: NTB 12th Ave reopens. Jan. 10-24: Hatsu basho. Jan. 13: Legislature convenes. Feb. 2: Hunt trial.
+
+### Follow-ups and access
+- France24 article pages denied (RSS works); NPR RSS Akamai-denied; Euronews RSS empty; newsandsentinel.com 403; r/Sumo 403; Japan Times sumo 402. Yahoo 429 on ^GSPC.
+- Open-Meteo 429s again on Jim's runs (6 locations without forecasts).
+- validate_edition.py still rejects three-digit basketball scores in `result.score` (Spurs 106-93 and Lakers 121-118 printed without scores); a code question for Nate.
+- Ohio women v Davidson Dec. 22 is now 1 p.m. ET; the Dec. 16 S&S printed noon.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (122).
