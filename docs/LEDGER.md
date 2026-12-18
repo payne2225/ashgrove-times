@@ -8576,3 +8576,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - validate_edition.py still rejects three-digit basketball scores in `result.score` (Spurs 106-93 and Lakers 121-118 printed without scores); a code question for Nate.
 - Ohio women v Davidson Dec. 22 is now 1 p.m. ET; the Dec. 16 S&S printed noon.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (122).
+
+## 2026-12-18 — No. 133 (Times) and No. 123 (Sports & Sportsman)
+
+**Record, 2026-12-18.** `morning_gate.py` printed `GO 2026-12-18: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (82,219 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) about 5:35. `fetch_stats.py` four entries (indices as of Dec. 17 close; changes check against the Dec. 16 closes); `fetch_fishing.py` four waters; `fetch_standings.py` empty (MLB offseason). S&S pushed **5:38** (91449b8), Times **5:41** (22633c6). `WAKE 6:46 AM ET ... INTERIM`; `send_later` set 5:41. Jim's desk `DRAFT OK 2026-12-18: 3594 characters` about 5:40 (no SPC risk; 1 alert, NWS Albany special weather statement for black ice at North Bennington; Punta Cana Open-Meteo reset recovered on rerun). `DRAFTED 2026-12-18: pushed` and weather page **5:41** (6edd331). Interim wake 6:46:44; final wake 6:55:18. `CLAIMED 2026-12-18: by supervisor` 6:55:25; digest `OK ... digest posted to live channel (1070 embed chars, hero, link yes)` at **7:00:01**, message 1583453782271066133. `REFRESH UNCHANGED` 7:08:00. Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-18: posted at 7:15 AM ET by supervisor`. Weather page re-render matched the 5:41 page (nothing to commit).
+
+- art: rung 1, `art/2026-12-18-lead.svg`, the Capitol dome above the portico and steps with a hooded protester seen from behind holding a "Release all the files" sign, sketched from the Reuters photograph PBS NewsHour published. No face.
+- weather ear: "Friday's forecast and the weekend outlook land at 7:15."
+
+### Covered slugs, 2026-12-18
+- lead: congress-overrides-epstein-veto-act-ii-law (House 415-5, Senate 98-1, Dec. 17; Blanche signals court fight; Garcia's Dec. 24 request).
+- us: lutnick-senate-banking-testimony, glossip-time-served-probation, fda-approves-glemway, dc-ag-sues-ncpc-dec-31-vote.
+- world: west-bengal-mine-toll-42, burnham-abolish-house-of-lords, bondi-royal-commission-report, kataib-hezbollah-fighters-leave-jurf.
+- wv: mason-county-courthouse-fire, medicaid-work-rule-grace-period, fort-martin-surcharge-supreme-court-appeal, queen-pre-k-3-year-olds. Regional: putnam_kanawha google-putnam-1-5m-community-investments. No line: huntington_cabell (Mason fire is statewide), mid_ohio_valley, nicholas_webster, summers_new_river. Away: park-lawn-cemetery-vehicle-ban-petition. Hotspots: cabin sba-webster-county-high-1-5m; topsail topsail-beach-boil-water-n-anderson.
+- bc: northwood-pulp-closes-dec18, eby-to-resign-seat-after-ndp-leadership, massey-tunnel-cancelled-bridge, nb-fracking-review-extended-march-31.
+- scitech: ump-dla-1-pristine-galaxy, starliner-1-readiness-review-jan19, nicer-ends-science, priapulid-genomes-nature. ai: four-states-sue-ai-labs-high-risk, jeffries-ai-bill-of-rights, russia-recruiters-ai-tools-skala.
+- S&S No. 123: Chelsea Joao Pedro in contention for Villa; Liverpool draw Palace in Carabao semis (Everton 4-0 Fleetwood; City v Everton); Udogie gun-threat charges (court Jan. 12); 49ers 31-21 Chargers; NBA expansion-draft proposal (reported); Hatsu countdown 23 days. No followed team played Dec. 17. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 18: Iraq's Kataib Hezbollah deadline (outcome unreported at post); SCOTUS Venezuela TPS response; Supreme Court of Canada racial-profiling ruling; Bulls at Spurs 8 p.m. ET; Northwood Pulp goes dark. Dec. 19: Tottenham at Liverpool 12:30 p.m. ET (house derby); WVU v Wake Forest 3:30 p.m.; Ohio, Marshall games. Dec. 20: muzzleloader closes; Browns at Giants, Bengals at Panthers 1 p.m. Dec. 21: Hatsu banzuke (not re-confirmed); Aston Villa at Chelsea 3 p.m. ET. Dec. 23: Bennington Community Market closes. Dec. 24: Garcia's requested DOJ deadline on Trump documents; first Russian holiday pause Dec. 24-26. Dec. 26: Bournemouth at Tottenham 10 a.m., Liverpool at Hull 12:30 p.m.; WV youth/Class Q/XS deer Dec. 26-27. Dec. 31: NCPC vote (D.C. AG suit pending); WV archery closes; black sea bass north of Hatteras closes. Jan. 1: WV Medicaid work requirement. Jan. 4: NTB 12th Ave reopens. Jan. 10-24: Hatsu basho (JSA). Week of Jan. 11: Carabao semis first legs. Jan. 12: Udogie case. Jan. 13: Legislature convenes. Jan. 19: Starliner-1 NET. Feb. 2: Hunt trial. Mar. 31: N.B. fracking review.
+
+### Follow-ups and access
+- Wood County Commission vote on Deem as sheriff: still no result found (News and Sentinel 403). Mason courthouse fire cause pending. Topsail Beach boil advisory awaiting lift.
+- westvirginiawatch article pages 403 (RSS works); webconews RSS 429; phys.org 403; r/Sumo 403; fishermanspost.com blocks curl (WebFetch works).
+- Jim's desk: newest briefing archive before today was 2026-11-17, so no callbacks or forecast grading; the desk flagged the Justin bit as milder than the playbook register.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (123).
