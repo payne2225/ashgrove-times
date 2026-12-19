@@ -8601,3 +8601,26 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - westvirginiawatch article pages 403 (RSS works); webconews RSS 429; phys.org 403; r/Sumo 403; fishermanspost.com blocks curl (WebFetch works).
 - Jim's desk: newest briefing archive before today was 2026-11-17, so no callbacks or forecast grading; the desk flagged the Justin bit as milder than the playbook register.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (123).
+
+## 2026-12-19 — No. 134 (Times) and No. 124 (Sports & Sportsman)
+
+**Record, 2026-12-19.** `morning_gate.py` printed `GO 2026-12-19: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean. Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` four entries; `fetch_fishing.py` four waters; `fetch_standings.py` empty (MLB offseason). Both papers pushed **5:42** (a698e95). `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42. Jim's desk `DRAFT OK 2026-12-19: 3561 characters` about 5:42 (no SPC risk; 0 alerts; Open-Meteo resets/429s recovered by merging two runs). `DRAFTED 2026-12-19: pushed` 5:42:33; weather page **5:42** (7f7e0b5). Interim wake 6:47:28; final wake 6:55:25. `CLAIMED 2026-12-19: by supervisor` 6:55:33; digest `OK ... digest posted to live channel (1027 embed chars, hero, link yes)` at **7:00:01**, message 1583816169373306920. `REFRESH UNCHANGED` 7:08:00. Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-19: posted at 7:15 AM ET by supervisor`. Weather page re-render matched the 5:42 page.
+
+- art: rung 3, `art/2026-12-19-wv.svg`, the Williams River at 332 cfs falling (514 a day earlier), wet cobble band above the waterline, bare hardwoods. Rung 1 refused: the only lead photo was a face close-up of Mangione.
+- weather ear: "Saturday's forecast comes from Jim Claudtore at 7:15."
+
+### Covered slugs, 2026-12-19
+- lead: mangione-federal-sentence-425-months (Judge Garnett; prosecutors sought life; state trial Feb. 9 per Al Jazeera).
+- us: guantanamo-immigrant-detention-barred, senate-farm-bill-88-9, tariff-refunds-small-importers, retailers-pull-ai-chatbot-toys.
+- world: drones-hit-ships-off-sulina-romania, trump-threatens-south-korea-troop-pullout, peru-huancavelica-mudslide-21, un-caretaker-secretary-general.
+- wv: united-coal-shutdown-309-jobs, mason-courthouse-fire-cause-undetermined, elkins-plot-guilty-plea, wv-joins-pjm-ferc-complaint. Regional: huntington_cabell mason-data-center-dep-hearings (Dec. 22, Jan. 4); putnam_kanawha south-charleston-sewer-rates; mid_ohio_valley wood-county-chief-deputy-named-sheriff. Away: green-mountain-express-route-changes. Hotspots: cabin webster-cvb-director-departs; topsail topsail-beach-boil-notice-lifted.
+- bc: williston-floating-island-ashore, bc-clean-energy-act-93-percent, scc-delays-bc-mineral-claims-appeal, 17-first-nations-sue-nrta.
+- scitech: webb-hebe-first-stars, small-neas-spin-fast, nasa-pc12-single-photons, tonga-seafloor-geothermal. ai: commerce-entity-list-47-megaspeed, openai-tumbler-ridge-venue-bc, bmc-teen-chatbot-cognition.
+- S&S No. 124: Chelsea/Welbeck before Villa; Liverpool-Tottenham preview (12:30 p.m. ET today, house derby); De Zerbi backs Mateus Fernandes; Perine questionable; Judkins out; Bulls beat Spurs by four (111-107); Lakers beat Minnesota by 15; sumo winter tour Uruma, Hatsu 22 days out.
+
+### Forward-dated
+- Dec. 19: Tottenham at Liverpool result; WVU at Wake Forest (now **3:45 p.m. ET**, Greensboro); Ohio, Marshall games. Dec. 20: muzzleloader closes; Browns at Giants, Bengals at Panthers. Dec. 21: Hatsu banzuke (JSA-unconfirmed); Aston Villa at Chelsea 3 p.m. ET; U.N. caretaker pick. Dec. 22: DEP hearing on Monarch gas lines. Dec. 28: Mason County offices reopen. Dec. 31: Guterres term ends. Jan. 4: Tamarack runoff hearing. Feb. 9: Mangione state trial.
+
+### Follow-ups and access
+- **Validator rejects three-digit scores in `result.score`** (basketball, e.g. 111-107), and reads records like "21-6" in summaries as scores. The sports desk dropped the numbers instead of touching the validator. Nate's call; left for him.
+- NPR 503; Ars Technica unfetchable; newsandsentinel 403; westvirginiawatch article pages 403 (RSS works); r/Sumo 403.
