@@ -8624,3 +8624,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 ### Follow-ups and access
 - **Validator rejects three-digit scores in `result.score`** (basketball, e.g. 111-107), and reads records like "21-6" in summaries as scores. The sports desk dropped the numbers instead of touching the validator. Nate's call; left for him.
 - NPR 503; Ars Technica unfetchable; newsandsentinel 403; westvirginiawatch article pages 403 (RSS works); r/Sumo 403.
+
+## 2026-12-20 — No. 135 (Times) and No. 125 (Sports & Sportsman)
+
+**Record, 2026-12-20.** `morning_gate.py` printed `GO 2026-12-20: the 5:33 AM ET fire builds today's papers`; first command 5:34 EST. pip clean. Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` four entries; `fetch_fishing.py` four waters, 0 errors; `fetch_standings.py` no MLB rows (offseason). Both papers pushed **5:40** (bf7980a). `WAKE 6:45 AM ET ... INTERIM`; `send_later` set 5:40. Jim's desk `DRAFT OK 2026-12-20: 3666 characters` about 6:06 (no SPC risk; 0 alerts; Open-Meteo 429/resets, only 4 of 14 locations recovered across five runs, briefing says so). `DRAFTED 2026-12-20: pushed` 6:06:56; weather page **6:07** (2d77840). Interim wake 6:45:21; final wake 6:55:26. `CLAIMED 2026-12-20: by supervisor` 6:55:38; digest `OK ... digest posted to live channel (1045 embed chars, hero, link yes)` at **7:00:02**, message 1584178558241345543. `REFRESH UNCHANGED` 7:08 (prince_george source reset). Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-20: posted at 7:15 AM ET by supervisor`. Weather page re-render matched the 6:07 page.
+
+- art: rung 1, `art/2026-12-20-lead.svg`, the Tel Aviv protest crowd from above (highway wall, shelter roofs, stage truss, light poles), sketched from a Reuters photograph published by PBS NewsHour. No faces.
+- weather ear: "Sunday's forecast follows this edition at 7:15."
+
+### Covered slugs, 2026-12-20
+- lead: netanyahu-backers-largest-protest-eisenkot (Tel Aviv highway; 43 officers hurt, 45 arrested per Al Jazeera; Eisenkot meets Trump in Florida Tuesday; Netanyahu called another rally next Saturday).
+- us: protect-college-sports-act-senate-71-27, ice-somali-refugee-arrests-rubio-order, ohio-supreme-court-upholds-trans-care-ban, democrats-object-israel-arms-sales-7b.
+- world: houthi-drone-jeddah-gas-plant, us-intel-russia-serbia-factory-blast, bangladesh-hasina-supporters-clash-7-dead, ecuador-manabi-flash-flood-9.
+- wv: hope-scholarship-unaccredited-schools, wvu-5m-doe-mining-prize, greenbrier-ronceverte-measles, wood-delegate-elect-plate-reader-ban. Regional: huntington_cabell cencora-opioid-appeal-4th-circuit; putnam_kanawha beverage-market-strike-continues; summers_new_river grandview-playground-bill-passes. Away: shaftsbury-budget-hearing-monday. Hotspots: cabin webster-springs-city-attorney-hired; topsail surf-city-wastewater-uv-bid.
+- bc: williams-lake-mayor-letter-disowned, prince-rupert-trigon-strike-ends, smithers-68-orphaned-bear-cubs, alberta-cyberattack-350000.
+- scitech: ariane6-metop-sg-b1-slips-dec-22, slim-mantle-rocks, shipping-sulfur-cuts-warming, microsoft-quantum-safe-2027. ai: nvidia-neocloud-customer-vetting, eurostat-third-eu-firms-ai, california-ai-transparency-act-labels.
+- S&S No. 125: Liverpool beat Tottenham 2-1 (Gakpo twice, house derby); WVU beat Wake Forest 83-69; Marshall men lost 75-69 at Louisiana; Marshall women won 64-45 at South Alabama; Ohio beat Buffalo 79-73; Lakers beat Denver; Man City beat Hull 2-1; sumo winter tour Uruma, Hatsu 21 days out.
+
+### Forward-dated
+- Dec. 20: Browns at Giants, Bengals at Panthers 1 p.m.; WVU women at UCF 2 p.m.; Spurs at Pelicans 7 p.m.; muzzleloader closes. Dec. 21: Aston Villa at Chelsea 3 p.m. ET; Hatsu banzuke (unconfirmed). Dec. 22: Ariane 6 MetOp-SG-B1 01:36 CET; DEP Monarch hearing; Shaftsbury budget hearing (Dec. 21, Monday). Dec. 22-23: Eisenkot-Trump meeting (Tuesday). Dec. 26: Bournemouth at Tottenham, Liverpool at Hull; WV youth/Q/XS deer Dec. 26-27. Dec. 31: Guterres term ends; Hasina return target; WV archery closes. Jan. 10-24: Hatsu basho. Jan. 28: Surf City UV bids open.
+
+### Follow-ups and access
+- Open-Meteo refused most of Jim's requests (429 / resets); four merged runs recovered 4 of 14 locations. Worth watching tomorrow.
+- Fisherman's Post report in S&S is the Dec. 14 one (six days old), carried from yesterday rather than re-fetched.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (125). Validator still refuses three-digit `result.score` (Lakers 114-106 not printed).
+- Westvirginiawatch 403, Register-Herald 429; EUMETSAT blocked; IEEE Spectrum page date unconfirmed (shows "7h").
