@@ -1,0 +1,487 @@
+{
+ "edition_date": "2026-12-20",
+ "edition_number": 125,
+ "volume": "I",
+ "kicker": "West Virginia's muzzleloader deer season closes today; Aston Villa visit Chelsea Monday at 3 p.m. ET.",
+ "sources_note": "Compiled from box scores, standings pages, agency publications and gauge records",
+ "sections": [
+  {
+   "id": "teams",
+   "label": "Our Teams",
+   "briefs": [
+    {
+     "team": "Liverpool",
+     "headline": "Liverpool beat Tottenham 2-1 at Anfield on two Gakpo goals",
+     "summary": "Cody Gakpo scored in the 37th and 83rd minutes, the second a header from Bradley Barcola's cross; James Maddison had levelled for Tottenham in the 55th after a VAR check. Liverpool are third on 29 points, Tottenham 12th on 20.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879200",
+     "result": {
+      "winner": "Liverpool",
+      "loser": "Tottenham",
+      "score": "2-1"
+     }
+    },
+    {
+     "team": "West Virginia",
+     "headline": "No. 22 West Virginia beat Wake Forest 83-69 for a seventh straight win",
+     "summary": "Freshman Miles Sadler had 22 points and nine assists and Brenen Lorient 19 in Greensboro; the Mountaineers, 40-38 up at halftime, shot 65.4% after the break and are 11-2, AP reported.",
+     "source": "AP via ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909735",
+     "result": {
+      "winner": "West Virginia",
+      "loser": "Wake Forest",
+      "score": "83-69"
+     }
+    },
+    {
+     "team": "Marshall",
+     "headline": "Louisiana beat Marshall's men 75-69 in Lafayette",
+     "summary": "Emmanuel Manyuon scored 16 for the Thundering Herd, now 7-6 and 1-1 in the Sun Belt; Isaiah Wilks had 15 points and five steals for Louisiana, AP reported. Marshall host WVU Tech on Wednesday.",
+     "source": "AP via ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911955",
+     "result": {
+      "winner": "Louisiana",
+      "loser": "Marshall",
+      "score": "75-69"
+     }
+    },
+    {
+     "team": "Marshall",
+     "headline": "Marshall's women beat South Alabama 64-45 in Mobile",
+     "summary": "Olivia Olson led the Thundering Herd with 17 points and Leyocha Marigney had 12 rebounds, per the ESPN box score; Marshall are 11-3.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912079",
+     "result": {
+      "winner": "Marshall",
+      "loser": "South Alabama",
+      "score": "64-45"
+     }
+    },
+    {
+     "team": "Ohio University",
+     "headline": "Ohio beat Buffalo 79-73 behind 27 from Javan Simmons",
+     "summary": "Simmons went 9 of 14 from the field and 7 for 7 at the line, 15 of his points after halftime; the Bobcats are 8-3 and 3-1 in the Mid-American Conference, AP reported.",
+     "source": "AP via ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911057",
+     "result": {
+      "winner": "Ohio",
+      "loser": "Buffalo",
+      "score": "79-73"
+     }
+    }
+   ],
+   "standings": [
+    {
+     "team": "Liverpool",
+     "line": "Liverpool are 3rd in the Premier League on 29 points from 16 matches (8 wins, 5 draws, 3 losses), two behind 2nd-place Manchester City (31) and five behind leaders Arsenal (34), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+    },
+    {
+     "team": "Chelsea",
+     "line": "Chelsea are 9th in the Premier League on 23 points from 15 matches (7 wins, 2 draws, 6 losses), one behind 8th-place Hull City (24) and 11 behind leaders Arsenal (34), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+    },
+    {
+     "team": "Tottenham",
+     "line": "Tottenham are 12th in the Premier League on 20 points from 16 matches (5 wins, 5 draws, 6 losses), two behind 11th-place Aston Villa (22) and 14 behind leaders Arsenal (34), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "line": "The Bengals are 9-4 (W1) and first in the AFC North, one game ahead of Cleveland and Pittsburgh (8-5 each), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3"
+    },
+    {
+     "team": "Cleveland Browns",
+     "line": "The Browns are 8-5 (W2), second in the AFC North in ESPN's order, level on record with Pittsburgh (8-5) and one game behind Cincinnati (9-4), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "line": "The Spurs are 23-6 (L1) and first in the Western Conference, half a game ahead of the Lakers (22-6), one and a half ahead of Houston (21-7) and three ahead of Minnesota (20-9), per the ESPN table read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+    },
+    {
+     "team": "West Virginia",
+     "line": "West Virginia's men's basketball team is 11-2 and the women are 11-1, per ESPN's team schedule pages read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule"
+    },
+    {
+     "team": "Marshall",
+     "line": "Marshall's men's basketball team is 7-6 and the women are 11-3, per ESPN's team schedule pages read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/276/schedule"
+    },
+    {
+     "team": "Ohio University",
+     "line": "Ohio's men's basketball team is 8-3 and the women are 5-4, per ESPN's team schedule pages read Sunday morning.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule"
+    }
+   ],
+   "upcoming": [
+    {
+     "team": "Cleveland Browns",
+     "fixture": "Browns at New York Giants, NFL; CBS",
+     "when": "Sunday, Dec. 20, 1 p.m. ET",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15"
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "fixture": "Bengals at Carolina Panthers, NFL; Fox",
+     "when": "Sunday, Dec. 20, 1 p.m. ET",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15"
+    },
+    {
+     "team": "West Virginia",
+     "fixture": "West Virginia at UCF, women's basketball; ESPN+",
+     "when": "Sunday, Dec. 20, 2 p.m. ET, Addition Financial Arena, Orlando, Fla.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/277/schedule"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "fixture": "San Antonio at New Orleans Pelicans, NBA",
+     "when": "Sunday, Dec. 20, 7 p.m. ET, Smoothie King Center, New Orleans",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+    },
+    {
+     "team": "Chelsea",
+     "fixture": "Aston Villa at Chelsea, Premier League",
+     "when": "Monday, Dec. 21, 3 p.m. ET (8 p.m. GMT), Stamford Bridge, London",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221"
+    },
+    {
+     "team": "West Virginia",
+     "fixture": "South Carolina State at West Virginia, men's basketball; ESPN+",
+     "when": "Monday, Dec. 21, 7 p.m. ET, Hope Coliseum, Morgantown",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/schedule"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "fixture": "Milwaukee Bucks at San Antonio, NBA",
+     "when": "Monday, Dec. 21, 8 p.m. ET, Frost Bank Center, San Antonio",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+    },
+    {
+     "team": "Marshall",
+     "fixture": "Marshall at Northern Kentucky, women's basketball; ESPN+",
+     "when": "Tuesday, Dec. 22, noon ET, Truist Arena, Highland Heights, Ky.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/276/schedule"
+    },
+    {
+     "team": "Ohio University",
+     "fixture": "Davidson at Ohio, women's basketball; ESPN+",
+     "when": "Tuesday, Dec. 22, 1 p.m. ET, Convocation Center, Athens, Ohio",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/195/schedule"
+    },
+    {
+     "team": "Ohio University",
+     "fixture": "Ohio at Robert Morris, men's basketball; ESPN+",
+     "when": "Wednesday, Dec. 23, 2 p.m. ET, UPMC Events Center, Moon Township, Pa.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/schedule"
+    },
+    {
+     "team": "Marshall",
+     "fixture": "WVU Tech at Marshall, men's basketball; ESPN+",
+     "when": "Wednesday, Dec. 23, 7 p.m. ET, Cam Henderson Center, Huntington",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/schedule"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "fixture": "San Antonio at Brooklyn Nets, NBA",
+     "when": "Wednesday, Dec. 23, 7:30 p.m. ET, Barclays Center, Brooklyn, N.Y.",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "fixture": "San Antonio at New York Knicks, NBA; ABC, ESPN",
+     "when": "Friday, Dec. 25, noon ET, Madison Square Garden, New York",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/schedule"
+    },
+    {
+     "team": "Tottenham",
+     "fixture": "Bournemouth at Tottenham, Premier League",
+     "when": "Saturday, Dec. 26, 10 a.m. ET (3 p.m. GMT), Tottenham Hotspur Stadium, London",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
+    },
+    {
+     "team": "Liverpool",
+     "fixture": "Liverpool at Hull City, Premier League",
+     "when": "Saturday, Dec. 26, 12:30 p.m. ET (5:30 p.m. GMT), MKM Stadium, Hull",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "fixture": "Bengals at Indianapolis Colts, NFL",
+     "when": "Saturday, Dec. 26, 4:30 p.m. ET",
+     "source": "ESPN",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16"
+    }
+   ],
+   "sat_out": [
+    {
+     "team": "Hannan",
+     "reason": "Season over since the Oct. 21 regional quarterfinal loss at Buffalo; reference/hannan-soccer-2026.json has no fixture left."
+    },
+    {
+     "team": "Columbus Crew",
+     "reason": "MLS offseason; no club news found Sunday morning."
+    },
+    {
+     "team": "FC Cincinnati",
+     "reason": "MLS offseason; no club news found Sunday morning."
+    },
+    {
+     "team": "Cincinnati Reds",
+     "reason": "MLB offseason and lockout; no Reds move found Sunday morning, and the MLB standings fetch returned no rows."
+    },
+    {
+     "team": "Pittsburgh Pirates",
+     "reason": "MLB offseason and lockout; no Pirates move found Sunday morning, and the MLB standings fetch returned no rows."
+    },
+    {
+     "team": "USMNT",
+     "reason": "No match or roster news found Sunday morning."
+    }
+   ]
+  },
+  {
+   "id": "leagues",
+   "label": "Around the Leagues",
+   "briefs": [
+    {
+     "headline": "Lakers beat Denver by eight without Doncic, half a game behind the Spurs",
+     "summary": "Austin Reaves scored 27 and Quentin Grimes 25 as Los Angeles won a fourth straight with Luka Doncic out with a calf contusion, AP reported.",
+     "source": "AP via ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910148"
+    },
+    {
+     "headline": "Haaland scores twice as Manchester City beat Hull 2-1",
+     "summary": "City cut Arsenal's lead at the top to three points with their second league win in nine; Hull's goal came four minutes from time off a Gianluigi Donnarumma error.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879199",
+     "result": {
+      "winner": "Manchester City",
+      "loser": "Hull City",
+      "score": "2-1"
+     }
+    },
+    {
+     "headline": "Sumo's winter tour stays in Uruma with the Hatsu basho 21 days out",
+     "summary": "The Japan Sumo Association lists the winter tour in Uruma, Okinawa, again Sunday; the New Year tournament runs Jan. 10 to 24 at the Ryogoku Kokugikan, sold out on all dates, and the January banzuke (rankings) is not yet posted.",
+     "source": "Japan Sumo Association",
+     "url": "https://www.sumo.or.jp/En/"
+    }
+   ]
+  },
+  {
+   "id": "seasons",
+   "label": "In Season",
+   "coming_in": [
+    {
+     "state": "WV",
+     "species": "Deer",
+     "method": "Youth, Class Q and Class XS",
+     "dates": "Dec. 26 to 27",
+     "item": "Six days out. The table lists a youth, Class Q and Class XS deer window Saturday, Dec. 26, and Sunday, Dec. 27, electronic registration required; limits are on pamphlet page 27, which is not in the table, so none is printed. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Crow",
+     "method": "Split season",
+     "dates": "Jan. 1 to March 6",
+     "item": "Opens in 12 days. The second half of the crow split season runs Jan. 1 through March 6; the table notes nuisance crows committing depredations may be killed at any time, with details in the pamphlet. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Red Fox, Gray Fox",
+     "method": "Hunting at night with artificial light or night vision",
+     "dates": "Jan. 1 to Feb. 28",
+     "item": "Opens in 12 days. Night hunting for red and gray fox with artificial light or night vision runs Jan. 1 through Feb. 28; the table points to pamphlet page 1 for the rules, which are not in the table. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    }
+   ],
+   "prime": [
+    {
+     "state": "WV",
+     "species": "Cottontail rabbit, snowshoe hare and the Nov. 7 fur lines",
+     "method": "Hunting and trapping openers of Saturday, Nov. 7",
+     "dates": "Nov. 7 opening",
+     "item": "Day 44. Cottontail rabbit and snowshoe or varying hare run through Feb. 28, daily bags five and two, possession 20 and eight. Fox, raccoon trapping, mink, muskrat, bobcat (season limit three, registration required) and otter (season limit one, registration required) run through Feb. 28; beaver through March 31. Migratory birds are not in the table, which points to WVDNR's separate migratory bird regulations and says HIP registration is required. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Ruffed grouse and raccoon",
+     "method": "Hunting",
+     "dates": "Oct. 17 to Feb. 28",
+     "item": "Day 65. Ruffed grouse runs Oct. 17 through Feb. 28, daily bag four, possession 16. Raccoon hunting runs the same dates at a daily bag of four, the 24-hour period from 6 a.m. to 6 a.m. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Squirrel",
+     "method": "Gray, Black, Albino and Fox",
+     "dates": "Sept. 12 to Feb. 28",
+     "item": "Day 100, 70 days remain after today. Daily bag six, possession 24, no season limit. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "NC",
+     "species": "Spotted seatrout (speckled trout)",
+     "limit": "14- to 20-inch total length slot, one fish greater than 26 inches allowed; 3 per day",
+     "item": "Prime by the reference file's December calendar and the Dec. 14 Fisherman's Post report, six days old. The NCDMF table reads spotted seatrout at a 14- to 20-inch total length slot with one fish greater than 26 inches allowed, three per day, no federal regulations. NCDMF's recreational size and bag limits table, read this morning, Sunday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect.",
+     "source": "NCDMF",
+     "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+    },
+    {
+     "state": "NC",
+     "species": "Red drum (channel bass, puppy drum)",
+     "limit": "18-inch minimum, 27-inch maximum total length; 1 per day",
+     "item": "Prime by the reference file's December calendar. The NCDMF table reads red drum at an 18-inch minimum and 27-inch maximum total length, one per day. NCDMF's recreational size and bag limits table, read this morning, Sunday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect.",
+     "source": "NCDMF",
+     "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+    },
+    {
+     "state": "NC",
+     "species": "Black drum and sheepshead",
+     "limit": "Black drum 14- to 25-inch slot, 10 per day; sheepshead 14-inch total length, 5 per day",
+     "item": "Black drum is on the reference file's December calendar and in the Dec. 14 report. The NCDMF table reads black drum at a 14-inch minimum and 25-inch maximum total length, 10 per day, and sheepshead at 14 inches total length, five per day. NCDMF's recreational size and bag limits table, read this morning, Sunday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect.",
+     "source": "NCDMF",
+     "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+    },
+    {
+     "state": "NC",
+     "species": "Black sea bass (south of Cape Hatteras)",
+     "limit": "13-inch total length; 7 per day",
+     "item": "Topsail is south of the cape, where the NCDMF table reads 13 inches total length and seven per day. North of Cape Hatteras the table reads 13 inches, 15 per day, season open May 1 to Dec. 31, 11 days off. NCDMF's recreational size and bag limits table, read this morning, Sunday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect.",
+     "source": "NCDMF",
+     "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+    }
+   ],
+   "going_out": [
+    {
+     "state": "WV",
+     "species": "Deer",
+     "method": "Muzzleloader",
+     "dates": "Dec. 14 to 20",
+     "item": "Last day. Opened Monday, Dec. 14, and closes today, Sunday, Dec. 20, statewide, electronic registration required. Deer bag limits are on pamphlet pages 13 to 18, vary by county and permit class and are not in the table, so none is printed. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Deer, bear and wild boar",
+     "method": "Archery and crossbow",
+     "dates": "Sept. 26 to Dec. 31",
+     "item": "Day 86; closes Thursday, Dec. 31, 11 days out. The archery and crossbow seasons for deer and bear run Sept. 26 through Dec. 31 statewide, electronic registration required; wild boar archery and crossbow carries the same dates, season limit one. Deer and bear limits are on pamphlet pages 13 to 18 and 33 to 39 and are not in the table. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "WV",
+     "species": "Bobwhite quail and ring-necked pheasant",
+     "method": "Hunting",
+     "dates": "Nov. 7 to Jan. 2",
+     "item": "Closes Saturday, Jan. 2, 13 days out. Bobwhite quail runs Nov. 7 through Jan. 2, daily bag three, possession nine, closed on Tomblin WMA; statewide pheasant, cock birds only, runs the same dates at a daily bag of two, possession two. The pamphlet is valid through June 30, 2027, checked against this morning's date.",
+     "source": "WVDNR",
+     "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+     "reference": "reference/wv-hunting-2026-27.json",
+     "publication": "West Virginia Hunting and Trapping Regulations Summary, July 2026 - June 2027"
+    },
+    {
+     "state": "NC",
+     "species": "Southern flounder and striped bass (closed)",
+     "limit": "Flounder, all species: unlawful to possess. Striped bass, internal waters: unlawful to possess",
+     "item": "Not closing, closed: the NCDMF table lists flounder of all species, and tarpon, as unlawful to possess. Striped bass reads unlawful to possess under note (A), which gives the Atlantic Ocean a year-round limit of one per day in a 28- to 31-inch total length slot. NCDMF's recreational size and bag limits table, read this morning, Sunday, states it is effective Nov. 1, 2026, is for general informational purposes and has no legal force or effect.",
+     "source": "NCDMF",
+     "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "label": "On the Water",
+   "waters": [
+    {
+     "water": "Williams River",
+     "near": "Cowen",
+     "reading": "270 cfs at 3:15 a.m., 2.31 feet at 4:15 a.m., falling.",
+     "read": "270 cfs - pushy. Wadeable at the edges, not across.",
+     "working": "The gauge at Dyer reads 270 cfs at 3:15 a.m. and 2.31 feet at 4:15 a.m., down from 413 cfs and 2.71 feet 24 hours earlier; the fetcher calls both falling, and its verdict is pushy, wadeable at the edges but not across. Still dropping off the high water, it fishes as a heavy-nymph-on-the-seam problem: weighted nymphs drifted along the soft edges and seams from the bank, not across the main current.",
+     "source": "USGS 03186500 (Williams River at Dyer), via out/fishing.json; config.SPORTSMAN_WATERS"
+    },
+    {
+     "water": "Ohio River at Point Pleasant",
+     "near": "14 miles above R.C. Byrd Locks and Dam",
+     "reading": "25.19 feet at 4 a.m., falling.",
+     "read": "25.2 ft and falling — normal pool. Ordinary bank access.",
+     "working": "This is the upstream bracket, the pool side, 14 miles above the dam. The stage reads 25.19 feet against 25.84 feet 24 hours earlier, which the fetcher calls falling, and its verdict is normal pool. At normal pool the river fishes its structure: the wing dams, the riprap and the barge cuts, with shad, skipjack and crawfish the forage the config records. A white shad-pattern swimbait worked along the wing dams, or a crawfish-colour jig on the riprap. The R.C. Byrd tailwater itself is not gauged.",
+     "source": "USGS 03201500 (Ohio River at Point Pleasant), via out/fishing.json; config.SPORTSMAN_WATERS"
+    },
+    {
+     "water": "Ohio River at Huntington",
+     "near": "below R.C. Byrd Locks and Dam",
+     "reading": "28.33 feet at 4 a.m., falling.",
+     "read": "28.3 ft and falling — up and pushing. Expect colour and current; fish the slack behind anything solid.",
+     "working": "This is the downstream bracket, below the dam, not the tailwater reading, which the Corps publish and this pipeline cannot fetch. The stage reads 28.33 feet against 29.73 feet 24 hours earlier, which the fetcher calls falling, and its verdict is still up and pushing, with colour and current. Up and coloured, the river fishes the slack behind its structure rather than the structure itself: the eddies below the wing dams, the riprap points and the lock wall, where shad and skipjack, the forage the config records, get pushed out of the current. A heavier, darker jig or a crawfish-pattern bait worked slowly through the slack water fits the reading.",
+     "source": "USGS 03206000 (Ohio River at Huntington), via out/fishing.json; config.SPORTSMAN_WATERS"
+    },
+    {
+     "water": "Topsail Sound",
+     "near": "New Topsail Inlet",
+     "reading": "Sound at Hampstead: high 4:24 AM at 3.6 ft, low 11:10 AM at 0.2 ft, high 4:44 PM at 2.8 ft, low 11:05 PM at -0.3 ft. Surf at Ocean City Beach pier: high 3:28 AM at 4.8 ft, low 9:55 AM at 0.2 ft, high 3:40 PM at 3.4 ft, low 9:36 PM at -0.3 ft. Water 53.1F at Beaufort, 60 miles up the coast, observed 5:24 a.m. Waxing gibbous moon, 85% illuminated, 11 days old.",
+     "read": "Fish the moving water either side of high at 4:24 AM and 4:44 PM in the sound.",
+     "working": "The weather service listed no active alert for Topsail or the coastal waters from Surf City to Cape Fear this morning. The sound's table runs high 4:24 AM at 3.6 feet, low 11:10 AM at 0.2, high 4:44 PM at 2.8 and low 11:05 PM at -0.3; the surf station runs about an hour ahead. The moon is waxing gibbous, 85% illuminated, 11 days old, building toward the full moon and its spring tides, so the swings and the inlet current keep growing. The water at Beaufort read 53.1F at 5:24 a.m., one station 60 miles up the coast. Fisherman's Post's monthly Topsail/Sneads Ferry report for December, published Monday, Dec. 14, is six days old; it is the month's report, not today's conditions, and it had speckled trout on current seams and deeper banks on soft plastics and suspending hard baits, red drum in the marsh on paddle-tails or cut mullet, and black drum on shrimp around dock pilings. Tied to today's table: trout want the flood into the 4:44 PM high and the first of the ebb on the creek-mouth seams; reds want the last of the fall into the 11:05 PM low on the flats edges; black drum want shrimp around the pilings on either moving tide. Flounder are unlawful to possess.",
+     "source": "NOAA CO-OPS 8657813 (sound), 8657419 (surf), Beaufort; NWS Wilmington; Fisherman's Post; reference/topsail-fishing.md; NCDMF"
+    }
+   ]
+  }
+ ]
+}

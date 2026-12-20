@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Netanyahu backers stage Israel&#x27;s largest protest yet against Eisenkot government Police use water cannon on a blocked Tel Aviv highway; Eisenkot meets Trump in Florida on Tuesday">
+<title>THE ASHGROVE TIMES — Sunday, December 20, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+  :root {
+    --parchment: #f4f0e6;
+    --parchment-alt: #e9e4d8;
+    --wv-tint: #ede7d6;
+    --ink: #1c1a16;
+    --ink-soft: #3a362a;
+    --ink-mute: #4a4536;
+    --ink-faint: #6b6555;
+    --rule: #c9c2ac;
+    --display: "Playfair Display", "Iowan Old Style", "Palatino Linotype",
+               Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    --alt: "Old Standard TT", "Playfair Display", Georgia, "Times New Roman", serif;
+    /* Small headlines. Playfair is a Didone: its hairlines are drawn for
+       the masthead and the lead, and at 16px they fall below a pixel and
+       the tops of letters vanish (Nate, 2026-09-03, reading a brief head).
+       Source Serif at 600 has the same warmth with strokes that survive a
+       screen; Playfair stays for everything set large or in black weight. */
+    --headline: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+      Georgia, "Times New Roman", serif;
+    --body: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+            Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--parchment-alt);
+    margin: 0;
+    padding: 24px 12px 60px;
+    font-family: var(--body);
+    color: var(--ink);
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+    padding: 28px 34px 40px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.18);
+  }
+
+  /* ---------- top bar and the weather ear ---------- */
+
+  .top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  /* The pointer to Claude the Weatherman's 7:15 forecast. Sits in the top
+     band rather than beside the masthead: at 58px the wordmark leaves about
+     120px of margin, which no ear fits into without shrinking the plate. */
+  .ear {
+    max-width: 320px;
+    margin: 0 0 6px auto;
+    text-wrap: balance;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    padding: 5px 9px 6px;
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: right;
+  }
+
+  .ear-label {
+    display: block;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* The family banner: the WHOLE thing is The Ashgrove Times (Nate,
+     2026-08-21), so every section page carries it above its own name. */
+  .family-line {
+    text-align: center;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 2px 0 0;
+  }
+
+  /* Section-to-section buttons, house-styled like the section labels. */
+  /* The rule that closes the wire columns off from the anchor sections
+     below them (Nate, 2026-08-26). A column bottom is a ragged edge, and
+     without this the notebook read as one more thing the last column ran
+     into. In the BASE stylesheet, not a breakpoint: the sections stack on a
+     phone and the break between the wire and the anchors still needs
+     saying — a browser-default <hr> in a letterpress page does not. */
+  .rule-anchor {
+    border: 0;
+    border-top: 1px solid var(--ink);
+    margin: 6px 0 16px;
+  }
+
+  /* A tier heading inside the Canada section. Smaller than a section label
+     and not reversed out — it is a sub-head, and three black chips stacked
+     under one black chip would read as four sections. Matches the
+     notebook's .wv-block-label, which is the same idea one box over. */
+  .tier-label {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin: 0 0 10px;
+  }
+  .sec-canada .tier { margin-bottom: 6px; }
+
+  .paper-nav { text-align: center; margin: 0 0 18px; }
+  .paper-nav a {
+    display: inline-block;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    margin: 0 4px 6px;
+  }
+  .paper-nav a:hover { background: var(--ink); color: var(--parchment); }
+  /* The same row repeated at the foot of the page, where a reader who has
+     finished actually is. Ruled off above so it reads as the end of the
+     paper rather than as one more thing to read. */
+  .paper-nav-foot {
+    margin: 22px 0 2px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* The tide table: a real table, because Nate asked for one. */
+  .tide-table, .wx-stats { border-collapse: collapse; margin: 10px auto 4px; font-size: 13.5px; }
+  .tide-table caption {
+    font-family: var(--display); font-weight: 700; font-size: 13px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mute);
+    padding-bottom: 6px;
+  }
+  .tide-table th, .tide-table td, .wx-stats th, .wx-stats td {
+    border: 1px solid var(--rule); padding: 4px 12px; text-align: center;
+  }
+  .tide-table th, .wx-stats th {
+    font-family: var(--display); font-size: 11.5px; letter-spacing: 0.08em;
+    text-transform: uppercase; background: var(--wv-tint);
+  }
+  .tide-table td:first-child { font-weight: 600; }
+  /* The weather page's numbers table: the first thing under every location
+     chip since 2026-09-03 (Nate: "show the data first and foremost"), so
+     the read underneath can be a read and not a ledger. Full measure, a
+     little tighter than the tide table, and it must never overflow a
+     column on a phone. */
+  .wx-stats { width: 100%; margin: 2px 0 10px; font-size: 13px; }
+  .wx-stats th, .wx-stats td { padding: 3px 6px; white-space: nowrap; }
+  .wx-stats td:first-child { font-weight: 600; }
+  .sec .wx-stats { break-inside: avoid; }
+
+  /* ---------- masthead ---------- */
+
+  .masthead {
+    text-align: center;
+    font-family: var(--alt);
+    font-weight: 700;
+    font-size: 58px;
+    letter-spacing: 1px;
+    margin: 6px 0 2px;
+    line-height: 1;
+  }
+
+  .tagline {
+    text-align: center;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+
+  .rule-thick { border: none; border-top: 4px double var(--ink); margin: 6px 0 0; }
+  .rule-thin { border: none; border-top: 1px solid var(--ink); margin: 4px 0 16px; }
+
+  /* ---------- lead story ---------- */
+
+  .headline {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 27px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+
+  .subhead {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+
+  .byline {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 0 0 12px;
+  }
+
+  .columns {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .columns p { margin: 0 0 12px; }
+  .columns p:last-child { margin-bottom: 0; }
+
+  .drop {
+    float: left;
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 0.8;
+    padding: 4px 6px 0 0;
+  }
+
+  /* ---------- stat strip ---------- */
+
+  .stat-strip {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 8px 0;
+    margin: 18px 0;
+    font-size: 13px;
+  }
+
+  .stat-strip div { text-align: center; flex: 1; }
+
+  .stat-strip b {
+    display: block;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-label {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .stat-change {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    margin-top: 1px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-soft);
+  }
+
+  /* Direction is a drawn triangle, not a glyph or a hue - it survives any
+     font fallback and reads without color vision. */
+  .tri {
+    width: 0;
+    height: 0;
+    border-left: 0.3em solid transparent;
+    border-right: 0.3em solid transparent;
+  }
+
+  .tri.up { border-bottom: 0.42em solid var(--ink); }
+  .tri.down { border-top: 0.42em solid var(--ink); }
+
+  .tri.flat {
+    width: 0.6em;
+    height: 2px;
+    border: 0;
+    background: var(--ink);
+  }
+
+  .stats-note {
+    margin: -8px 0 20px;
+    text-align: center;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  /* ---------- sections ---------- */
+
+  .section-label {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--parchment);
+    display: inline-block;
+    padding: 3px 10px;
+    margin: 26px 0 12px;
+  }
+
+  .brief {
+    margin-bottom: 14px;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .brief-head {
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.25;
+    margin: 0 0 3px;
+  }
+
+  .brief p { margin: 0; }
+
+  .two-col-briefs {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+  }
+
+  .two-col-briefs .brief { break-inside: avoid; page-break-inside: avoid; }
+  .two-col-briefs .brief:last-child { margin-bottom: 0; }
+
+  .src {
+    display: block;
+    margin-top: 3px;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .src a { color: inherit; text-decoration-thickness: 1px; }
+  .src a:hover { color: var(--ink); }
+
+  /* ---------- West Virginia: the local anchor, not another wire section ---- */
+
+  .wv-box {
+    border: 2px solid var(--ink);
+    padding: 14px 18px;
+    margin-top: 10px;
+    background: var(--wv-tint);
+  }
+
+  .wv-title {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 20px;
+    margin: 0 0 4px;
+  }
+
+  .wv-box > .brief:last-child { margin-bottom: 0; }
+
+  .wv-block {
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .wv-block-label {
+    margin: 0 0 7px;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .roundup { list-style: none; margin: 0; padding: 0; }
+
+  .roundup li {
+    margin: 0 0 8px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .roundup li:last-child { margin-bottom: 0; }
+
+  .roundup .src { display: inline; margin: 0 0 0 5px; }
+
+  .place,
+  .water {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .folk { font-style: italic; color: var(--ink-mute); }
+
+  /* The out-of-town column: same shape as the regional roundup, one step
+     quieter, so it never competes with the in-state lines above it. */
+  .wv-away { border-left: 2px solid var(--rule); padding-left: 12px; }
+  .wv-away .roundup li { margin-bottom: 6px; font-size: 13px; color: var(--ink-soft); }
+  .wv-away .place { font-size: 11.5px; }
+
+  .wv-fishing { border-top: 1px solid var(--ink); }
+  .wv-fishing .roundup li { font-size: 13.5px; }
+
+  /* ---------- kicker and colophon ---------- */
+
+  .kicker {
+    margin-top: 26px;
+    padding: 12px 0;
+    border-top: 1px solid var(--ink);
+    border-bottom: 4px double var(--ink);
+    text-align: center;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--ink-faint);
+    margin-top: 30px;
+    font-style: italic;
+  }
+
+  .footer-note a { color: inherit; }
+  .footer-note .sep { padding: 0 0.5em; }
+
+  /* ---------- archive ---------- */
+
+  .issues { list-style: none; margin: 18px 0 0; padding: 0; }
+
+  .issue {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    align-items: baseline;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .issue .no {
+    flex: 0 0 15rem;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .issue .hed {
+    flex: 1 1 16rem;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.28;
+  }
+
+  .issue .hed a { color: inherit; text-decoration: none; }
+  .issue .hed a:hover { text-decoration: underline; }
+
+  .empty { margin-top: 20px; text-align: center; font-style: italic; }
+
+  /* ---------- the drawing ---------- */
+
+  .art { margin: 0 0 16px; }
+  .art svg { max-height: 46vh; object-fit: contain; }
+
+  /* currentColor is what makes the drawing ink rather than a picture: the
+     SVG inherits the page's colour, so it prints and inverts with the type
+     instead of sitting on top of it as a foreign object. */
+  .art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: var(--ink);
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+  }
+
+  .art figcaption {
+    margin-top: 5px;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+  }
+
+  /* The credit is small caps and says "sketched" out loud - a reader must
+     never mistake the drawing for a photograph. */
+  .art-credit {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    white-space: nowrap;
+  }
+
+  /* ---------- phone: most of the group opens this in Discord on mobile ---- */
+
+  @media (max-width: 840px) {
+    body { padding: 12px 8px 40px; }
+    .page { padding: 18px 16px 28px; }
+    /* THE ASHGROVE TIMES sets about 12.4x its font-size in Old Standard TT,
+       so 58px needs an 811px viewport. Below that the wordmark is measured
+       to the page rather than wrapped; /13 leaves slack for the fallback
+       serifs, which set wider. */
+    .masthead {
+      font-size: min(58px, calc((100vw - 48px) / 13));
+      letter-spacing: 0.5px;
+    }
+    .top-bar { justify-content: center; text-align: center; }
+    .ear { max-width: none; margin: 0 0 8px; text-align: center; }
+    .headline { font-size: 23px; }
+    .wv-box { padding: 12px 13px; }
+  }
+
+  @media (max-width: 640px) {
+    .columns,
+    .two-col-briefs { column-count: 1; column-rule: none; }
+    .stat-strip { flex-wrap: wrap; gap: 8px 0; }
+    .stat-strip div { flex: 0 0 50%; }
+    .issue .no { flex: 1 1 100%; }
+  }
+
+  /* ---------- desktop: this is where it becomes a real broadsheet --------
+
+     Everything above is the phone and tablet paper, which stays compact on
+     purpose. From here up the page stops being a narrow strip on a big
+     monitor and starts behaving like a front page: a wordmark that fills
+     the width, a lead that runs across several columns, and the wire
+     sections FLOWING through newspaper columns instead of stacking.
+
+     `.sections` uses CSS multi-column rather than grid because that is
+     genuinely how a page is set — copy fills column one, continues into
+     column two — and it keeps DOM order, so the phone layout and the
+     screen-reader order need no separate handling. */
+
+  @media (min-width: 1024px) {
+    body { padding: 34px 24px 70px; }
+    /* Art is furniture, not a banner. Left-aligned at roughly a third of
+       the measure so the lead still reads as the lead. */
+    .art { max-width: 480px; }
+    .art svg { max-height: none; }
+    .page { max-width: 1180px; padding: 34px 44px 46px; }
+    .masthead { font-size: 76px; letter-spacing: 2px; }
+    .tagline { font-size: 15px; margin-bottom: 10px; }
+    .headline { font-size: 40px; line-height: 1.08; }
+    .subhead { font-size: 17px; }
+    .columns { column-count: 2; font-size: 15.5px; }
+    .drop { font-size: 58px; }
+
+    /* WITH a drawing: art at roughly a third of the measure, story beside
+       it. Scoped to .with-art deliberately — when this rule was on the bare
+       .lead-block and the day's drawing went to another section, the story
+       became the first grid child, inherited the 27% art column, and left
+       three quarters of the page white beside eight lines of type. */
+    .lead-block.with-art {
+      display: grid;
+      grid-template-columns: minmax(240px, 27%) 1fr;
+      gap: 0 30px;
+      align-items: start;
+    }
+    .lead-block.with-art .art { max-width: none; margin: 0; }
+    /* Cap the drawing so its bottom lands near the text's, instead of
+       running past it and opening a hole under the columns. */
+    .lead-block.with-art .art svg { max-height: 210px; width: 100%; }
+
+    /* WITHOUT one: nothing shares this line of the page, so the lead runs
+       the full measure. Column COUNT rather than width, because a lead is
+       short and a fixed column-width would leave a half-empty third column
+       on a thin news day. */
+    .lead-block.no-art .columns { column-count: 2; }
+  }
+
+  @media (min-width: 1320px) {
+    .page { max-width: 1420px; padding: 40px 54px 56px; }
+    .masthead { font-size: 96px; letter-spacing: 3px; }
+    .headline { font-size: 50px; }
+
+    /* Three columns across ~1,310px of measure is about 420px a column —
+       roughly 58 characters, which is a newspaper line. Two would set 85+
+       and read like a blog. Measured against a real lead: 766 characters on
+       2026-08-24, which fills three columns about five lines deep. */
+    .lead-block.no-art .columns { column-count: 3; }
+
+    /* The wire sections FLOW through these columns; they are not placed in
+       them. (2026-08-26 — this was a grid until Pat said "lots and lots of
+       unused space.")
+
+       A grid gave each section its own cell and made every row as tall as
+       its tallest member. On an ordinary morning — U.S. 524px, World 637px,
+       Sci/Tech 901px — that stood 28% of the section area empty, and a last
+       row that did not divide evenly was worse. Copy that runs down one
+       column and continues into the next cannot leave a hole, whatever
+       shape the news turns out to be that day. Measured on the 2026-08-26
+       edition: the section block went 1917px to 999px and the page 3093px
+       to 2653px, with nothing added and nothing cut.
+
+       The original objection to multi-column here was real and is now
+       answered rather than ignored: a `column-span: all` child splits a
+       flow and strands columns, which is exactly what happened the first
+       time. So the notebook is not a child of the flow at all — it is a
+       sibling block below it, and nothing inside the flow spans.
+
+       Sports & Sportsman has set this way since it launched. */
+    .sections { display: block; }
+    .wire-flow {
+      column-count: var(--wire-cols, 3);
+      column-gap: 30px;
+      column-rule: 1px solid #c9c2ac;
+    }
+    .wire-flow > .sec {
+      break-inside: auto;      /* a section MAY continue into the next column */
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 18px;
+    }
+    /* ...but a brief, the drawing, and a label stranded from the brief
+       under it may not be split. Those are the atoms. */
+    .wire-flow .brief { break-inside: avoid; }
+    .wire-flow .art { break-inside: avoid; }
+    .wire-flow .section-label { break-after: avoid; margin-top: 0; }
+    .wire-flow .sec + .sec .section-label { margin-top: 12px; }
+    .sec { margin-bottom: 20px; }
+    .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .sec .section-label { margin-top: 0; }
+
+
+    /* Anchored sections — the notebook and British Columbia — take the full
+       measure below the flow. Their briefs run in their own columns, since
+       one column across 1,310px would set 85-character lines. */
+    .sec-anchor { margin: 0 0 18px; }
+    .sec-anchor .two-col-briefs {
+      column-count: 3;
+      column-gap: 30px;
+      column-rule: 1px solid var(--rule);
+    }
+    .sec-anchor .brief { break-inside: avoid; }
+
+    /* Canada does its own columns, so the anchor rule above must not also
+       fragment it — a grid inside a CSS multi-column container gets sliced
+       across the columns, which put a tier label above an empty column and
+       stranded its brief two columns away. */
+    .sec-canada .two-col-briefs { column-count: 1; column-rule: none; }
+
+    /* The Canada section's three tiers sit side by side across the measure,
+       local first. A tier with nothing in it does not render, so a thin
+       morning closes to two columns rather than standing one empty — the
+       whole page was rebuilt to stop doing exactly that. */
+    .sec-canada .tiers {
+      display: grid;
+      grid-template-columns: repeat(var(--tier-cols, 3), 1fr);
+      column-gap: 30px;
+      align-items: start;
+    }
+    .sec-canada .tier + .tier { border-left: 1px solid var(--rule); padding-left: 30px; }
+
+    /* The notebook is the anchor and it is wide content — four sub-blocks
+       that would strangle in a 300px column. It takes the whole measure as
+       a boxed feature, which is both where the space is and the treatment
+       Ian asked for. It sits BELOW the flow because the renderer emits it
+       as a sibling after .wire-flow, not because of a CSS `order` — that
+       was a grid trick and the grid is gone. Screen readers and the phone
+       layout get the same sequence the markup has. */
+    .sec-wv { margin: 10px 0 8px; }
+    .sec-wv .wv-box { padding: 22px 28px; column-count: 2; column-gap: 36px; }
+    .sec-wv .wv-title { column-span: all; font-size: 24px; }
+    .sec-wv .wv-box > .brief,
+    .sec-wv .wv-block { break-inside: avoid; }
+  }
+
+  @media (min-width: 1700px) {
+    .page { max-width: 1600px; }
+    .masthead { font-size: 108px; }
+    /* Three, not four, even here. The lead runs about 700 characters — a
+       fourth column would set it three lines deep and read as a caption
+       rather than as the day's story. */
+  }
+
+  /* ---------- Sports & Sportsman page layout ----------
+     A true newsprint fill. Fixed left/right blocks stranded whitespace the
+     moment one side outgrew the other, so instead the whole paper flows
+     through balanced CSS columns: Our Teams runs down column one and spills
+     into column two, Around the Leagues starts right where it ends, and the
+     browser balances the column bottoms. Briefs and roundup lines are
+     atomic; sections and state blocks are allowed to break between them. */
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections {
+      display: block;   /* undo the Times grid — columns need flow layout */
+      column-count: 2;
+      column-gap: 34px;
+      column-rule: 1px solid var(--rule);
+    }
+  }
+
+  @media (min-width: 1320px) {
+    .page.sportsman .sections { column-count: 3; }
+  }
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections > .sec {
+      break-inside: auto;
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 20px;
+    }
+    .page.sportsman .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .page.sportsman .brief,
+    .page.sportsman .roundup li { break-inside: avoid; }
+    .page.sportsman .section-label { break-after: avoid; margin-top: 0; }
+    .page.sportsman .sec + .sec .section-label { margin-top: 10px; }
+    .page.sportsman .wv-block { break-inside: auto; }
+    .page.sportsman .wv-block-label { break-after: avoid; }
+  }
+
+  /* ---------- the weather page (Jim Claudtore's briefing, typeset) ---- */
+
+  .wx-briefing { max-width: 760px; margin: 0 auto; font-size: 15px; line-height: 1.55; }
+  .wx-briefing p { margin: 0 0 12px; }
+  .wx-day {
+    font-family: var(--display); font-weight: 900; font-size: 26px;
+    line-height: 1.15; margin: 4px 0 6px;
+  }
+  .wx-dek { font-style: italic; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; }
+  .wx-loc {
+    font-family: var(--display); font-weight: 700; font-size: 17px;
+    border-top: 1px solid var(--rule); padding-top: 12px; margin: 18px 0 6px;
+  }
+  .wx-list { margin: 0 0 12px; padding-left: 20px; }
+  .wx-list li { margin-bottom: 6px; }
+  /* The weather page stopped borrowing the sportsman column fill on
+     2026-08-25 — it sets as a newspaper page now, with the same section
+     grid the front page uses, so there is no multi-column flow left to
+     undo. What it does need is its own handling of Jim's confidence note,
+     which is a single paragraph inside a full-width box: the notebook's
+     two columns would split one short paragraph down the middle. */
+  .wx-confidence .wv-box { column-count: 1; }
+  .wx-confidence .wv-box p { margin: 0 0 10px; max-width: 92ch; }
+  .wx-confidence .wv-box p:last-child { margin-bottom: 0; }
+  .wx-roundup { margin: 0; }
+  /* Jim writes in half a dozen short reports rather than long copy, so the
+     label chip has to survive a stacked heading — three towns sharing one
+     forecast — without pushing the section out of its column. */
+  .page.weather .section-label { white-space: normal; line-height: 1.35; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { border: 0; box-shadow: none; max-width: none; }
+    .wire-flow { column-count: var(--wire-cols, 3); column-gap: 24px; }
+    .sec-wv { grid-column: 1 / -1; order: 9; }
+    /* Buttons and the anchor rule are screen furniture: a printed page
+       has no other sections to go to, and the rule was drawn to separate
+       columns that print does not stack the same way. */
+    .paper-nav, .rule-anchor { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page ">
+
+  <div class="top-bar">
+    <span>Vol. I — No. 135</span>
+    <span>Sunday, December 20, 2026</span>
+    <span>Price: Free</span>
+  </div>
+  <div class="ear">
+    <span class="ear-label">Weather</span>Sunday&#x27;s forecast follows this edition at 7:15.
+  </div>
+  <div class="family-line">The Ashgrove Times</div>
+  <div class="masthead">THE NEWS DESK</div>
+  <div class="tagline">&ldquo;For the Fellers&rdquo;</div>
+  <hr class="rule-thick">
+  <hr class="rule-thin">
+
+  <nav class="paper-nav" aria-label="Sections"><a href="../home.html">Home</a><a href="../sportsman/">Sports &amp; Sportsman</a><a href="../weather/">The Weather Claude</a></nav>
+
+  <div class="headline">Netanyahu backers stage Israel&#x27;s largest protest yet against Eisenkot government</div>
+  <div class="subhead">Police use water cannon on a blocked Tel Aviv highway; Eisenkot meets Trump in Florida on Tuesday</div>
+  <div class="byline">By Wire Reports</div>
+
+  <div class="lead-block with-art">
+    <figure class="art">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img"
+     aria-label="Sketch: a night crowd seen from above filling a Tel Aviv road junction beside a highway retaining wall, with flat shelter roofs, a stage truss, light poles and a low flat-roofed building in the foreground.">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid { opacity: 0.6; }
+    </style>
+  </defs>
+  <path class="ink" stroke-width="1.8" d="M500 140 L900 70"/>
+  <path class="ink" stroke-width="1.8" d="M505 175 L900 100"/>
+  <path class="ink mid" stroke-width="0.9" d="M540 136 L540 168"/>
+  <path class="ink mid" stroke-width="0.9" d="M582 129 L582 160"/>
+  <path class="ink mid" stroke-width="0.9" d="M624 121 L624 152"/>
+  <path class="ink mid" stroke-width="0.9" d="M666 114 L666 144"/>
+  <path class="ink mid" stroke-width="0.9" d="M708 107 L708 136"/>
+  <path class="ink mid" stroke-width="0.9" d="M750 99 L750 128"/>
+  <path class="ink mid" stroke-width="0.9" d="M792 92 L792 121"/>
+  <path class="ink mid" stroke-width="0.9" d="M834 85 L834 113"/>
+  <path class="ink mid" stroke-width="0.9" d="M876 77 L876 105"/>
+  <path class="ink faint" stroke-width="1.1" d="M560 178 L900 118"/>
+  <path class="ink" stroke-width="1.4" d="M600 215 L900 160"/>
+  <path class="ink mid" stroke-width="1.0" d="M620 193 l14 -2.6 M654 187 l14 -2.6 M688 181 l14 -2.6 M722 175 l14 -2.6 M756 168 l14 -2.6 M790 162 l14 -2.6 M824 156 l14 -2.6 M858 150 l14 -2.6 M892 143 l14 -2.6 "/>
+  <path class="ink faint" stroke-width="1.2" d="M0 40 L330 0"/>
+  <path class="ink faint" stroke-width="1.0" d="M600 60 L900 20"/>
+  <path class="ink" stroke-width="1.6" d="M60 200 L150 190 L215 232 L125 265 Z"/>
+  <path class="ink faint" stroke-width="0.7" d="M70 205 L132 258"/>
+  <path class="ink faint" stroke-width="0.7" d="M95 200 L160 248"/>
+  <path class="ink faint" stroke-width="0.7" d="M120 196 L188 240"/>
+  <path class="ink" stroke-width="1.6" d="M470 165 L530 140 L660 200 L600 228 Z"/>
+  <path class="ink faint" stroke-width="0.8" d="M480 170 L605 224"/>
+  <path class="ink faint" stroke-width="0.7" d="M495 160 L620 215"/>
+  <path class="ink" stroke-width="1.4" d="M220 180 L220 120 L300 110 L300 175"/>
+  <path class="ink mid" stroke-width="0.7" d="M220 120 L300 175 M300 110 L220 180"/>
+  <path class="ink" stroke-width="1.3" d="M285 230 L300 222 L300 262 L285 270 Z"/>
+  <path class="ink" stroke-width="2.0" d="M305 395 L370 385 L490 585 L420 600"/>
+  <path class="ink mid" stroke-width="1.0" d="M310 405 L375 395 L480 575"/>
+  <path class="ink" stroke-width="1.6" d="M370 385 L560 600"/>
+  <path class="ink" stroke-width="1.4" d="M380 590 L520 572 L545 600"/>
+  <path class="ink mid" stroke-width="0.9" d="M358 452 h9 v6 h-9 Z"/>
+  <path class="ink mid" stroke-width="0.9" d="M368 470 h9 v6 h-9 Z"/>
+  <path class="ink mid" stroke-width="0.9" d="M380 486 h9 v6 h-9 Z"/>
+  <path class="ink mid" stroke-width="0.9" d="M390 504 h9 v6 h-9 Z"/>
+  <path class="ink mid" stroke-width="0.9" d="M402 520 h9 v6 h-9 Z"/>
+  <path class="ink mid" stroke-width="0.9" d="M412 538 h9 v6 h-9 Z"/>
+  <path class="ink faint" stroke-width="0.8" d="M392 598 l18 -24 M406 598 l18 -24 M420 598 l18 -24 M434 598 l18 -24 M448 598 l18 -24 M462 598 l18 -24 M476 598 l18 -24 M490 598 l18 -24 M504 598 l18 -24 "/>
+  <path class="ink mid" stroke-width="1.1" d="M120 470 117 478 Q114 487 105 492 Q97 497 89 505 Q82 513 71 511 Q59 508 51 503 Q42 498 35 492 Q28 486 22 478 Q16 470 21 461 Q25 453 32 446 Q40 440 49 435 Q59 430 70 429 Q82 427 90 435 Q97 443 108 447 Q119 451 119 461 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M179 430 179 437 Q178 445 171 449 Q163 453 156 457 Q149 461 140 460 Q132 458 123 457 Q114 456 109 450 Q104 444 104 437 Q104 430 102 422 Q100 415 109 411 Q118 408 125 406 Q132 403 141 401 Q149 399 156 403 Q162 407 170 412 Q177 416 178 423 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M305 470 304 480 Q303 490 294 498 Q285 505 274 510 Q263 516 251 512 Q239 508 229 505 Q219 501 211 495 Q203 488 204 479 Q205 470 203 461 Q202 452 209 443 Q215 435 226 430 Q237 426 250 425 Q263 425 271 433 Q279 441 287 447 Q295 453 300 461 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M249 540 251 548 Q253 556 244 561 Q236 566 228 570 Q220 574 210 573 Q201 571 190 571 Q179 571 175 563 Q170 555 166 548 Q162 540 164 531 Q165 523 175 519 Q185 515 193 513 Q201 510 211 506 Q221 502 228 508 Q236 514 241 520 Q245 526 247 533 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M82 560 77 566 Q72 572 67 577 Q62 583 55 585 Q48 587 40 587 Q32 586 23 587 Q13 588 11 580 Q9 572 6 566 Q4 560 3 553 Q2 545 9 541 Q17 537 24 532 Q31 527 40 528 Q49 530 56 534 Q63 537 71 541 Q80 545 81 552 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M555 500 552 506 Q550 511 546 517 Q542 522 535 525 Q528 527 520 527 Q512 527 507 523 Q502 518 496 515 Q490 512 488 506 Q486 500 486 494 Q487 487 493 484 Q500 480 507 478 Q513 475 520 475 Q527 474 534 477 Q540 480 547 483 Q554 487 554 494 Z"/>
+  <path class="ink mid" stroke-width="1.1" d="M571 560 571 565 Q571 570 567 574 Q563 578 557 580 Q551 582 545 581 Q539 580 535 577 Q531 574 526 572 Q522 569 522 564 Q521 560 521 555 Q520 550 525 548 Q530 545 535 544 Q540 542 545 542 Q550 542 555 543 Q560 545 564 548 Q567 552 569 556 Z"/>
+  <path class="ink" stroke-width="1.2" d="M30 345 l38 -8 l8 30 l-38 8 Z"/>
+  <path class="ink" stroke-width="1.2" d="M75 360 l38 -8 l8 30 l-38 8 Z"/>
+  <path class="ink" stroke-width="1.2" d="M240 290 l38 -8 l8 30 l-38 8 Z"/>
+  <path class="ink" stroke-width="1.4" d="M715 265 L715 500 M709 265 h12"/>
+  <path class="ink" stroke-width="1.4" d="M470 230 L470 330 M464 230 h12"/>
+  <path class="ink" stroke-width="1.4" d="M860 150 L860 260 M854 150 h12"/>
+  <path class="ink" stroke-width="1.4" d="M195 30 L195 90 M189 30 h12"/>
+  <path class="ink" stroke-width="1.3" d="M619 438 l-0.2 3.1M756 176 l1.2 2.8M86 314 l0.2 2.1M83 115 l1.3 2.0M231 91 l-0.6 1.7M285 320 l0.6 1.9M881 514 l0.7 1.5M609 425 l-0.9 1.7M734 505 l-0.6 1.5M834 345 l-0.0 1.8M536 380 l-1.0 2.9M386 129 l-0.4 1.9M423 130 l-0.6 2.0M697 480 l0.7 1.6M863 153 l0.6 2.6M601 339 l-0.2 1.7M141 381 l1.0 2.8M426 266 l-1.1 1.8M243 106 l0.3 1.6M59 101 l0.9 2.0M492 56 l0.7 2.4M389 53 l0.8 1.6M463 248 l-0.5 2.8M711 301 l-1.3 2.7M829 244 l0.0 1.7M248 102 l-0.5 2.1M766 518 l0.4 2.0M865 397 l-1.2 3.0M158 149 l0.6 1.7M431 391 l-1.3 2.5M834 310 l0.0 2.3M354 162 l-1.3 2.5M592 352 l1.5 2.3M697 194 l-0.2 2.6M695 203 l0.5 2.3M648 533 l0.2 3.0M638 368 l-0.9 2.1M227 366 l-1.7 2.7M510 331 l-0.8 2.5M886 542 l-1.0 1.7M666 303 l1.5 2.5M218 120 l0.5 2.7M747 539 l0.4 1.5M664 494 l-1.0 1.6M160 316 l-0.2 1.8M220 210 l-0.5 1.6M347 599 l-0.1 1.6M128 106 l1.1 2.8M731 365 l0.3 2.1M865 492 l-1.3 2.8M440 227 l-0.8 1.6M252 250 l1.1 2.2M738 276 l0.3 1.9M774 177 l-0.5 2.1M398 65 l-1.1 2.8M594 393 l1.2 2.7M387 195 l0.2 2.6M841 221 l0.2 1.8M852 217 l-0.6 1.9M778 316 l-1.1 1.9M93 371 l1.2 2.9M726 390 l0.1 2.9M575 337 l-0.4 2.6M709 562 l0.6 1.9M849 155 l-0.8 1.7M679 561 l-0.4 2.0M349 235 l-0.6 2.1M10 187 l1.3 2.5M345 590 l1.2 2.2M663 339 l-1.0 2.6M789 219 l-0.9 2.9M247 271 l1.7 2.7M311 370 l-0.1 1.8M298 341 l-0.7 1.8M301 496 l0.0 1.5M772 437 l0.2 1.7M709 554 l-0.6 1.9M655 338 l0.8 1.6M189 90 l-0.8 2.3M713 325 l1.2 1.8M693 281 l1.0 1.9M883 318 l-1.3 2.0M14 123 l-0.4 1.8M853 450 l-0.6 2.0M141 288 l-1.4 2.3M300 585 l-0.8 2.4M345 310 l1.1 1.8M595 341 l0.3 2.1M760 585 l-1.1 1.6M497 298 l-1.6 2.7M770 269 l-1.4 2.5M756 388 l-0.2 1.5M538 386 l-0.4 2.6M614 469 l0.6 1.6M592 372 l-1.0 1.7M598 573 l0.2 3.1M361 361 l0.5 2.6M348 300 l-1.3 2.1M820 343 l1.3 1.9M649 475 l1.5 2.6M301 444 l1.2 2.4M510 402 l-0.1 1.5M373 216 l0.7 1.5M159 122 l-0.3 2.9M451 359 l0.7 2.2M658 441 l-0.5 2.5M890 281 l-0.7 2.0M477 235 l-0.8 1.3M658 573 l-0.5 1.4M856 458 l1.1 1.8M53 92 l0.3 2.6M323 209 l-0.7 2.1M29 162 l0.4 2.1M297 188 l-0.7 1.7M855 546 l1.0 1.6M514 222 l0.8 2.2M585 474 l0.6 2.9M462 357 l1.6 2.6M761 479 l-1.0 1.6M22 105 l-0.8 1.4M876 350 l1.2 2.5M285 213 l-0.9 1.6M278 247 l-0.9 3.0M825 584 l0.9 2.8M598 493 l0.3 2.6M501 389 l-0.6 1.5M739 245 l-0.1 2.6M359 146 l-0.9 2.3M610 453 l-1.3 2.9M311 222 l0.4 2.4M518 262 l-0.2 1.8M86 265 l0.1 2.0M549 245 l-0.7 1.8M684 190 l-0.1 1.6M292 345 l-1.3 2.7M154 279 l0.6 2.1M519 347 l-0.6 2.9M434 385 l0.2 3.1M470 362 l1.1 2.7M657 501 l0.4 2.9M521 263 l-0.4 2.2M723 495 l0.7 2.7M683 233 l1.1 2.9M717 491 l-0.2 2.2M636 257 l-0.3 1.9M265 70 l1.1 1.8M420 145 l-1.2 2.5M587 241 l1.4 2.7M597 377 l1.5 2.6M247 117 l0.1 1.9M719 490 l1.6 2.5M556 297 l-1.3 2.9M275 50 l0.8 1.7M375 369 l-0.6 2.2M717 226 l-1.0 2.0M285 116 l-0.4 1.7M316 67 l-0.9 1.7M347 216 l-1.3 2.4M723 269 l0.2 3.0M698 519 l-1.0 2.5M317 466 l-0.2 2.1M433 179 l-0.7 2.4M899 186 l0.8 2.0M798 226 l0.3 2.2M80 143 l1.1 2.8M571 554 l1.1 2.2M448 104 l-0.4 1.6M311 307 l-1.1 2.0M107 349 l-0.5 1.8M701 319 l0.9 2.7M326 104 l0.5 1.4M324 466 l0.2 2.5M174 375 l0.7 2.3M578 449 l-0.2 1.5M649 344 l0.0 1.6M184 360 l0.4 1.7M780 166 l-1.4 2.5M841 562 l1.1 2.6M896 105 l-1.3 2.6M706 184 l0.4 2.5M437 195 l-0.5 1.7M454 240 l1.1 1.9M450 118 l-0.5 1.9M55 215 l-1.3 2.2M693 317 l1.2 2.2M751 579 l0.3 1.5M40 92 l0.3 2.7M778 349 l0.9 2.6M230 238 l0.3 2.3M652 380 l0.2 3.0M765 559 l-0.7 2.2M591 535 l0.9 1.6M64 80 l-0.9 2.9M498 343 l0.3 2.6M896 503 l-0.7 1.5M230 262 l-0.9 2.1M249 328 l0.5 2.6M675 237 l-0.6 1.7M364 143 l0.7 1.8M692 406 l-0.8 3.0M866 217 l-1.4 2.2M781 346 l0.9 1.7M572 568 l0.7 2.0M413 296 l-0.9 2.0M384 135 l0.6 2.3M323 323 l0.9 2.3M801 585 l-0.7 1.8M824 449 l-0.4 2.0M208 154 l0.3 1.7M897 433 l0.9 1.9M563 400 l-1.1 1.9M343 190 l-0.3 2.3M688 289 l1.4 2.7M353 597 l0.4 3.1M103 350 l0.9 2.5M724 282 l-0.4 2.3M825 358 l-0.1 2.0M301 421 l0.2 2.8M440 309 l-0.7 1.7M188 76 l-0.8 1.6M186 346 l0.3 3.2M372 277 l-0.8 2.2M330 497 l-0.7 1.7M454 321 l1.0 1.7M773 173 l-0.5 1.6M202 78 l-1.5 2.2M585 388 l0.1 1.6M392 98 l-0.9 2.5M743 340 l-1.1 2.6M442 362 l-0.2 2.2M352 174 l-1.0 2.4M76 98 l-1.1 2.4M850 530 l-0.8 2.4M178 169 l0.2 3.1M220 333 l0.3 2.6M843 517 l-1.5 2.7M879 257 l0.2 1.9M147 76 l0.7 2.1M480 275 l0.5 2.8M277 148 l0.5 1.5M706 512 l0.4 2.0M410 206 l-0.5 2.7M287 75 l-0.5 2.4M596 229 l0.5 2.4M389 159 l0.4 1.7M324 64 l-1.3 2.5M227 192 l-0.7 1.6M813 226 l0.7 2.7M741 317 l-0.2 2.8M299 138 l1.5 2.5M698 541 l-0.0 2.7M829 342 l0.6 2.0M215 51 l-1.4 2.2M245 357 l0.9 2.3M69 320 l-0.2 3.1M247 306 l-0.4 2.1M618 570 l-1.3 2.3M706 331 l0.3 3.2M731 367 l-1.3 2.8M502 263 l-0.2 2.1M284 224 l-1.0 1.7M446 165 l-0.6 1.5M463 296 l0.7 2.7M285 186 l0.6 2.4M318 219 l-0.0 1.9M849 573 l-0.6 2.0M298 48 l0.7 1.6M247 209 l0.8 1.6M281 52 l0.0 1.9M48 189 l0.4 2.1M219 196 l1.5 2.6M208 375 l-0.7 1.7M237 368 l-0.2 1.5M855 236 l-0.4 1.9M381 570 l-0.7 2.1M779 372 l0.3 1.6M206 53 l0.2 3.0M801 381 l1.2 2.9M368 590 l1.0 1.7M750 531 l0.5 2.2M380 124 l-0.7 2.6M830 177 l0.3 1.6M485 367 l-0.5 2.7M129 180 l-1.4 2.2M579 283 l0.6 1.5M561 539 l-1.1 2.2M489 63 l-0.7 2.1M95 376 l-0.6 2.1M228 385 l-0.0 1.9M745 461 l0.9 1.3M765 487 l-1.2 2.5M173 187 l-1.1 2.0M139 147 l-1.6 2.7M783 582 l0.5 2.5M855 188 l-0.2 1.9M759 357 l0.3 1.8M684 293 l-0.5 1.7M489 287 l-0.7 2.9M618 359 l1.3 2.2M760 399 l0.0 2.1M306 596 l0.1 2.9M79 269 l1.5 2.6M384 51 l1.0 2.4M730 550 l-0.2 2.9M590 345 l-0.7 2.3M5 147 l1.4 2.7M722 320 l0.9 2.5M819 224 l0.1 2.1M54 206 l-0.1 1.7M819 574 l-0.1 2.3M379 319 l-0.4 2.0M825 214 l0.7 1.4M700 586 l-1.3 2.2M712 189 l0.2 1.6M703 557 l0.4 2.7M285 65 l0.1 3.2M656 518 l-0.2 1.6M246 330 l0.3 2.1M273 353 l1.4 2.1M760 233 l0.2 2.4M303 564 l0.7 2.1M764 96 l-0.1 1.8M167 82 l0.5 2.7M253 89 l1.1 2.8M568 412 l0.7 2.7M635 428 l-0.5 2.2M736 321 l-0.5 2.1M438 223 l-0.9 1.6M115 187 l0.5 2.9M570 410 l-1.0 2.4M853 218 l-1.2 2.6M441 391 l0.5 1.6M437 323 l-0.8 2.0M746 352 l-0.0 2.2M850 584 l-0.2 1.8M407 187 l0.2 1.6M238 315 l-0.8 1.5M900 240 l-0.3 3.2M581 354 l-0.8 2.5M581 392 l0.6 1.6M615 338 l-0.3 2.4M594 591 l-0.4 2.3M440 210 l1.1 2.3M259 108 l-0.2 1.5M450 229 l0.9 1.8M639 574 l-1.8 2.6M705 405 l-0.5 1.6M212 97 l1.3 2.2M580 591 l-0.8 1.5M389 145 l0.6 1.9M725 340 l-0.5 1.7M393 62 l-0.9 2.4M883 371 l-1.0 2.6M571 403 l0.9 2.7M284 300 l1.2 2.9M521 201 l-0.5 2.2M235 80 l-0.9 2.0M202 266 l-0.2 2.4M604 68 l-0.4 1.6M304 126 l-1.3 2.0M133 122 l0.3 3.0M469 91 l-1.0 3.0M184 386 l-0.6 1.8M734 234 l-0.9 2.5M687 368 l-0.3 3.1M484 235 l0.5 1.9M143 92 l-0.6 2.5M421 234 l-0.5 1.6M612 360 l0.8 2.6M183 376 l1.3 2.4M800 382 l1.5 2.6M540 247 l0.9 1.8M112 55 l-1.6 2.7M510 223 l0.3 1.5M57 210 l0.6 1.7M431 201 l-0.9 2.2M572 379 l0.9 2.0M673 581 l-0.7 2.5M884 395 l-0.5 2.4M771 417 l0.5 2.0M2 72 l1.1 2.8M773 326 l0.3 2.6M697 334 l0.9 1.8M666 438 l-0.0 2.4M401 271 l-0.9 2.0M757 544 l-1.1 1.7M670 540 l-0.9 2.5M337 134 l0.2 1.5M615 351 l-1.1 2.5M177 171 l-1.6 2.5M266 216 l-0.3 2.6M766 253 l-1.4 2.2M597 455 l-0.5 2.3M79 101 l0.3 2.7M387 350 l0.6 1.5M777 543 l-1.4 2.8M568 274 l-1.0 1.5M482 63 l-1.3 2.5M885 250 l-0.2 2.3M783 170 l-0.7 3.1M286 116 l-0.9 2.9M767 301 l-0.5 2.3M321 324 l1.7 2.5M305 546 l-0.2 1.6M101 340 l0.5 1.6M461 166 l-1.0 1.7M579 316 l0.4 2.4M425 140 l-1.0 1.7M694 266 l0.7 2.1M499 337 l-0.6 2.0M582 380 l1.5 2.7M180 329 l-1.0 2.8M755 325 l-0.2 3.0M666 499 l1.1 2.9M148 286 l0.7 2.2M746 331 l-1.2 2.6M808 511 l0.9 1.5M447 304 l-0.0 2.1M483 300 l-0.8 2.3M574 472 l-1.6 2.5M473 110 l-0.6 3.1M559 345 l0.8 1.5M656 574 l0.4 1.5M342 124 l0.1 2.3M535 226 l0.4 1.5M678 438 l0.7 2.3M271 151 l-0.2 2.9M15 149 l1.3 2.9M248 275 l0.5 3.0M443 176 l0.6 3.0M752 383 l1.2 2.4M359 64 l0.7 2.2M725 563 l1.1 2.7M539 371 l-0.2 2.2M342 86 l-1.6 2.5M781 413 l1.1 1.8M374 179 l0.6 2.2M365 160 l0.9 1.6M107 323 l0.4 2.6M723 253 l-0.4 2.3M420 267 l-1.4 2.7M866 318 l1.1 2.8M763 215 l-0.7 2.2M848 599 l0.3 2.3M397 191 l-0.3 1.8M730 559 l0.0 2.7M751 545 l-0.6 3.1M318 73 l0.8 1.5M127 386 l1.0 2.5M814 372 l-1.6 2.5M743 281 l-0.5 1.4M248 166 l0.3 1.8M881 383 l0.6 1.4M468 87 l0.2 1.8M766 429 l-0.7 2.8M706 483 l-0.8 2.3M835 275 l-0.4 1.6M545 258 l1.0 2.0M179 122 l1.5 2.4M793 183 l-0.9 2.0M622 499 l0.4 1.8M468 364 l-0.8 1.4M344 547 l-0.5 1.9M193 296 l0.5 2.3M381 582 l1.2 2.1M746 540 l0.3 1.7M304 563 l0.9 1.4M726 404 l-0.9 2.6M564 569 l0.3 1.9M564 396 l0.5 2.0M469 84 l0.7 1.7M564 71 l0.4 1.8M868 407 l-0.7 2.5M457 250 l0.1 2.4M418 103 l0.8 1.8M151 164 l0.4 2.8M781 464 l0.4 2.7M755 565 l0.8 1.7M648 457 l-0.4 2.3M682 445 l0.1 2.1M302 414 l-0.8 1.5M872 370 l1.6 2.5M815 566 l0.7 1.9M861 395 l0.8 2.1M351 129 l-1.0 1.7M172 116 l-0.8 2.4M84 387 l-0.1 1.8M831 217 l-1.5 2.4M652 564 l-0.3 2.2M242 246 l0.5 1.5M207 83 l0.9 2.5M550 280 l1.2 1.8M813 382 l0.3 2.2M247 55 l0.2 2.4M655 473 l0.6 2.5M350 175 l0.7 2.0M308 105 l-0.7 1.9M710 397 l-0.1 2.0M253 259 l0.3 1.6M564 267 l0.9 2.0M472 367 l-0.8 2.4M858 568 l-0.1 1.6M778 591 l0.3 2.8M449 240 l-0.1 1.5M165 328 l1.0 1.9M826 215 l0.8 3.0M627 172 l-0.3 2.5M759 227 l0.7 2.3M390 351 l-0.4 1.6M676 553 l-0.0 3.1M835 388 l-1.6 2.5M217 388 l-0.9 1.5M744 279 l0.0 2.9M626 163 l-0.0 1.8M423 52 l-0.2 2.8M407 161 l1.4 2.6M364 557 l-0.5 1.5M825 367 l-0.1 2.1M404 391 l-1.5 2.5M814 531 l-0.5 2.0M532 356 l0.8 2.4M495 243 l0.4 2.9M282 347 l-1.4 2.7M487 200 l1.6 2.5M587 393 l0.8 2.8M415 323 l1.4 2.6M239 341 l-1.3 2.6M267 76 l1.0 2.8M331 569 l-0.2 2.3M622 459 l-0.4 1.5M560 500 l-0.9 2.3M788 184 l0.4 2.9M110 370 l0.4 3.0M127 292 l0.4 3.0M762 354 l-0.6 1.5M304 226 l-1.2 2.3M696 528 l-0.3 2.2M283 161 l1.3 2.3M529 162 l-0.5 2.5M384 82 l0.9 2.4M802 450 l-0.1 1.9M883 247 l-0.0 2.5M214 108 l-0.7 1.9M20 143 l-0.9 1.5M347 365 l-1.0 2.4M623 483 l-1.0 1.6M181 128 l0.4 1.6M818 181 l-0.2 2.7M561 398 l-1.2 2.1M145 384 l0.0 2.0M4 108 l1.1 1.7M72 173 l1.1 2.6M373 269 l-1.0 2.6M437 388 l-1.0 1.9M830 434 l0.5 2.5M660 277 l0.0 2.4M626 302 l-0.3 2.3M709 536 l0.2 2.6M442 73 l-0.3 1.8M112 375 l-0.8 2.9M890 553 l0.5 1.5M332 548 l-0.6 2.8M172 375 l-0.9 1.5M411 364 l0.4 1.8M743 180 l-0.6 2.2M484 309 l-0.9 1.5M498 379 l-1.3 2.8M545 316 l-1.6 2.5M141 77 l-0.8 1.5M76 278 l0.3 2.3M829 497 l0.9 1.7M436 92 l-0.1 3.0M809 205 l-0.0 2.6M545 255 l-0.3 1.5M360 206 l1.2 2.7M377 311 l0.9 1.3M339 159 l0.5 1.8M808 184 l0.0 3.1M385 151 l-0.3 2.6M535 312 l-0.5 1.5M43 71 l-0.0 1.6M543 135 l0.1 2.3M482 45 l0.9 2.2M855 171 l0.7 2.1M24 190 l-0.4 2.8M667 352 l-0.4 2.5M565 538 l-1.4 2.7M868 487 l0.5 3.1M122 52 l0.5 3.0M680 412 l0.5 2.1M529 280 l-1.2 1.9M425 230 l0.7 1.9M460 172 l0.3 2.3M339 154 l0.2 2.9M707 132 l-0.1 2.1M346 282 l-0.6 3.0M800 271 l-0.2 1.8M682 534 l0.6 2.0M409 330 l-0.7 2.0M881 469 l1.4 2.8M239 246 l-0.4 3.1M249 121 l0.4 1.6M427 137 l-0.0 1.8M102 87 l0.7 2.2M435 251 l-0.1 2.1M293 268 l0.3 2.3M399 212 l-1.4 2.3M710 383 l-1.2 2.3M141 286 l0.0 2.3M823 287 l0.4 1.6M2 163 l1.4 2.5M867 490 l0.5 2.8M320 228 l-0.4 2.8M327 268 l1.1 1.9M778 427 l-0.8 2.8M567 536 l-0.0 2.0M462 159 l-0.5 1.6M423 385 l-0.5 3.0M396 280 l-0.1 2.2M200 55 l-0.5 2.7M307 381 l0.4 2.6M437 263 l-0.6 1.8M278 103 l-1.6 2.3M443 94 l-0.3 2.4M160 55 l0.7 1.4M843 292 l-0.6 2.3M328 174 l1.3 1.9M612 423 l0.8 1.9M154 107 l0.8 2.4M330 117 l-1.3 2.3M656 288 l-1.1 2.6M65 108 l-0.0 2.4M479 352 l0.3 3.1M657 287 l1.0 2.5M360 600 l-0.1 1.8M676 315 l0.9 2.8M48 150 l-1.3 2.9M679 400 l1.3 2.8M638 295 l-0.3 3.2M868 283 l0.2 2.2M41 152 l-0.6 1.9M215 286 l0.9 1.8M87 109 l0.1 2.9M383 376 l0.4 2.1M445 95 l0.3 3.1M280 101 l-0.5 1.6M716 507 l-0.6 1.9M366 81 l-0.0 2.6M272 83 l1.1 2.7M341 61 l0.5 1.4"/>
+  <path class="ink" stroke-width="1.3" d="M486 64 l-0.1 2.2M834 523 l0.7 1.4M683 506 l-0.7 2.2M735 272 l-0.3 2.9M692 229 l-0.5 3.1M679 93 l1.6 2.4M507 210 l-1.1 2.1M826 309 l0.7 2.7M238 197 l-0.8 2.3M871 239 l0.3 1.6M877 412 l-0.9 1.3M798 476 l0.1 1.9M733 413 l-0.9 2.8M610 62 l0.4 3.1M868 546 l0.6 2.4M493 289 l0.0 2.4M727 482 l0.2 1.7M102 350 l0.9 2.3M160 183 l0.0 2.6M579 508 l-1.6 2.6M365 152 l-0.4 2.4M387 372 l0.1 2.7M846 414 l0.2 1.9M719 512 l-0.3 2.7M438 221 l0.9 2.2M155 336 l1.4 2.3M627 424 l-0.6 1.5M680 415 l-0.1 3.0M365 174 l-0.4 2.0M759 288 l1.6 2.3M255 231 l-0.3 2.0M882 234 l-0.5 2.8M886 533 l1.1 2.8M663 124 l-0.2 2.4M125 113 l1.2 2.0M295 100 l-0.0 2.7M231 248 l-0.7 1.7M5 227 l0.8 2.2M270 103 l-0.8 2.5M844 394 l1.0 1.7M519 276 l-0.4 2.3M577 310 l1.6 2.8M676 301 l-0.4 2.3M775 331 l0.7 3.0M830 234 l-0.2 2.2M346 204 l-0.8 1.3M762 580 l0.7 2.6M433 375 l0.9 3.0M112 309 l-0.0 2.4M858 375 l-0.0 2.8M750 442 l-0.6 3.1M462 224 l0.3 2.5M20 154 l-0.6 2.7M171 146 l0.2 2.8M168 375 l0.3 1.5M339 257 l-1.6 2.4M860 147 l0.2 2.1M458 87 l-0.8 2.3M431 235 l-0.4 2.1M747 191 l-0.2 2.3M387 104 l-0.3 2.5M718 208 l-0.5 2.1M612 473 l1.1 2.3M237 46 l-1.7 2.5M272 300 l-1.5 2.3M609 130 l1.1 2.5M440 60 l-0.8 1.7M502 282 l-0.3 1.8M841 369 l-1.0 1.5M592 431 l-0.6 2.4M612 288 l1.0 2.0M771 257 l-0.8 2.5M145 118 l-0.6 2.1M776 430 l0.3 3.2M688 437 l1.6 2.5M297 134 l-0.3 1.8M859 529 l1.1 2.1M390 182 l1.6 2.6M777 335 l0.0 2.3M680 503 l1.1 2.8M675 419 l-0.1 1.6M702 495 l0.4 2.2M453 297 l-1.1 2.0M661 240 l-0.6 1.7M315 500 l-0.6 2.6M85 355 l-0.8 2.8M665 360 l1.3 2.1M573 581 l1.7 2.5M405 273 l0.7 1.6M702 586 l0.5 2.4M438 179 l0.5 2.6M740 327 l0.2 1.6M539 267 l-0.9 1.6M897 545 l0.3 2.4M353 228 l-0.4 2.1M760 312 l-0.5 2.8M105 134 l0.5 2.6M674 239 l-0.0 1.9M288 169 l-0.4 2.7M407 86 l-0.5 2.5M634 367 l-0.6 2.1M261 129 l-0.8 2.2M733 470 l-0.7 1.5M758 323 l-0.2 3.0M272 160 l-0.6 1.7M539 323 l0.5 2.0M858 515 l1.3 2.8M839 302 l-0.8 1.3M769 178 l-0.9 1.9M882 308 l0.9 2.0M55 94 l0.6 3.1M367 308 l0.7 2.7M862 298 l-0.2 2.3M306 199 l-0.1 2.1M609 384 l-0.2 1.6M596 322 l0.1 1.8M237 60 l-1.0 1.5M604 486 l-0.8 1.8M365 278 l1.3 2.6M287 149 l0.1 2.2M105 117 l1.1 2.1M843 284 l1.1 2.9M881 317 l-0.1 2.7M447 90 l-0.9 2.5M444 183 l0.2 2.4M574 492 l1.2 1.8M722 270 l1.0 2.8M698 399 l-0.9 1.9M20 162 l-0.5 2.4M181 275 l-0.3 1.8M529 401 l0.6 2.5M884 216 l-0.6 1.7M214 159 l-0.8 2.1M528 375 l0.7 2.0M667 596 l0.2 2.4M775 226 l0.5 2.2M654 390 l-0.6 1.7M665 448 l1.0 1.8M425 281 l-1.5 2.4M369 353 l0.6 1.4M789 201 l-0.8 2.6M411 387 l0.0 2.8M281 267 l0.7 2.8M143 343 l-0.1 1.7M770 314 l0.8 1.4M324 92 l0.4 2.0M879 519 l-0.9 1.5M564 255 l-0.6 2.5M32 58 l0.3 1.8M640 589 l-0.0 2.0M891 587 l-1.0 2.0M698 226 l0.9 1.8M48 65 l-0.2 2.0M571 361 l0.9 2.1M354 105 l-0.4 1.9M299 204 l-0.2 2.5M5 183 l-0.7 1.6M849 366 l0.5 2.0M317 565 l-1.2 1.9M215 372 l0.2 1.8M550 347 l0.6 1.6M850 299 l-0.6 1.9M562 483 l0.2 1.6M716 337 l-1.4 2.9M48 105 l-0.1 2.9M455 260 l-0.5 1.6M781 279 l0.7 2.8M649 282 l1.0 3.0M453 98 l0.1 2.6M150 77 l-0.5 2.9M737 421 l1.1 2.4M691 206 l0.2 2.9M364 378 l1.5 2.3M454 57 l0.3 2.9M173 358 l0.5 2.0M224 141 l-0.2 2.1M654 584 l0.8 1.5M708 261 l0.6 2.1M170 307 l-1.2 2.1M701 352 l-0.6 2.0M548 332 l-0.4 1.6M568 472 l-1.2 2.0M743 416 l-0.3 3.0M277 162 l0.2 1.6M634 413 l-0.9 2.7M577 285 l-1.4 2.4M748 452 l-0.7 1.8M873 451 l-1.2 2.6M530 215 l-0.5 1.8M211 369 l0.5 2.3M760 476 l0.7 3.1M342 156 l0.9 2.1M850 246 l-0.8 1.7M131 151 l0.3 3.0M131 163 l-0.6 2.3M327 103 l-0.0 2.4M719 193 l0.3 2.2M718 459 l0.2 2.0M334 291 l0.0 1.6M873 486 l-1.3 2.0M80 70 l-1.1 2.5M611 380 l-0.5 1.7M828 240 l0.6 2.2M305 59 l-0.6 2.9M244 225 l0.5 1.6M369 317 l-0.8 1.9M75 105 l1.1 2.8M876 230 l-0.6 2.9M337 196 l0.4 3.1M615 192 l-0.9 1.8M239 51 l-1.1 1.8M641 508 l0.6 2.6M44 102 l-0.7 2.8M680 239 l0.8 2.2M250 258 l-0.2 2.0M595 578 l-0.6 1.9M411 194 l0.9 2.2M814 523 l0.5 2.2M389 66 l-0.3 2.3M695 187 l0.5 1.7M673 425 l-1.0 2.8M881 242 l-0.1 1.7M152 62 l1.1 2.1M270 145 l-0.6 2.4M587 309 l-0.0 2.2M392 108 l1.2 1.9M84 76 l0.1 1.6M442 163 l0.7 1.5M690 543 l-0.7 2.7M337 139 l0.4 2.1M819 533 l-1.0 2.2M404 76 l0.9 1.6M265 255 l0.4 2.3M795 399 l-1.3 2.1M791 518 l-0.7 1.5M410 78 l-0.1 2.0M398 310 l-0.7 1.3M693 510 l-0.9 1.5M886 188 l0.2 2.5M772 431 l-0.9 1.3M684 453 l1.0 2.3M553 391 l0.3 2.1M611 575 l0.7 1.5M337 222 l1.4 2.3M632 238 l-0.5 3.1M330 107 l0.1 2.9M196 387 l-0.4 3.1M239 75 l-1.3 2.5M442 379 l-0.0 1.7M426 80 l0.3 2.2M32 156 l0.4 2.2M470 392 l-1.0 1.7M238 118 l0.4 3.0M704 277 l-0.5 1.8M186 266 l0.9 1.8M66 55 l0.4 2.3M832 571 l-0.6 3.0M226 121 l0.0 1.7M648 370 l-0.1 2.9M822 309 l0.2 2.0M493 227 l1.0 2.6M453 168 l0.6 1.7M686 365 l-1.0 1.5M122 133 l0.8 1.7M338 256 l-0.1 2.2M561 599 l0.5 1.8M793 460 l0.7 1.9M463 339 l1.6 2.6M659 479 l-0.2 1.8M719 384 l0.8 3.1M768 328 l-0.4 1.8M376 147 l0.4 1.7M525 283 l-1.2 1.9M188 307 l0.5 2.1M774 322 l0.1 2.4M694 193 l-1.5 2.8M156 151 l0.2 1.9M405 117 l0.1 1.7M696 549 l-0.4 2.5M383 278 l-0.9 2.2M568 478 l-0.4 2.3M189 146 l0.2 2.4M804 369 l0.7 2.4M415 93 l-1.0 2.9M469 299 l1.0 2.4M563 293 l0.4 1.6M177 346 l-0.2 1.7M637 333 l0.0 1.7M476 385 l0.8 1.8M34 189 l-0.1 1.8M411 68 l-0.3 1.6M738 63 l0.1 2.0M630 538 l0.8 1.8M253 141 l1.5 2.3M601 282 l-1.1 1.9M213 58 l0.8 1.6M872 340 l-0.8 2.1M134 124 l-0.2 1.8M293 176 l0.2 2.6M443 299 l0.9 2.0M410 246 l0.5 1.8M708 368 l-0.0 2.6M194 323 l0.7 2.0M600 554 l-0.2 2.8M888 514 l-1.3 2.7M312 498 l-0.2 1.5M313 369 l0.3 1.8M859 176 l0.2 1.6M486 46 l-1.1 2.7M538 257 l0.7 2.7M607 260 l-0.4 1.5M653 483 l-0.9 1.4M107 130 l-1.1 2.4M734 451 l0.1 2.3M628 467 l-1.7 2.7M588 475 l-0.5 2.8M829 358 l-0.2 2.3M628 593 l-0.5 3.0M733 273 l-0.5 3.0M355 254 l-0.6 2.4M139 117 l0.9 2.4M645 323 l-0.9 1.3M15 120 l1.2 2.7M376 343 l-0.2 1.9M345 526 l-1.1 1.9M233 329 l-0.6 1.9M462 209 l-1.1 2.9M786 458 l1.4 2.3M720 517 l0.9 1.7M348 239 l-0.4 2.0M692 192 l-1.5 2.3M177 390 l0.0 2.3M412 103 l0.8 1.8M752 486 l0.4 3.1M293 300 l-0.9 2.0M719 511 l1.2 2.9M129 327 l0.8 2.2M785 170 l0.4 3.0M450 120 l-0.8 2.0M318 377 l-0.9 2.8M558 317 l-0.4 3.0M290 48 l0.0 2.0M416 390 l0.2 3.1M90 156 l-0.7 1.4M677 199 l-1.7 2.6M350 243 l-0.6 3.0M856 418 l0.9 2.9M510 262 l0.4 2.1M265 239 l0.0 2.7M378 139 l0.8 1.8M783 522 l-0.5 2.0M118 168 l-0.5 1.5M704 594 l-0.4 1.6M255 159 l-0.4 3.1M684 291 l-1.2 1.9M655 407 l-0.9 2.2M91 134 l0.8 1.9M656 558 l-1.3 2.8M284 174 l-0.5 2.0M706 505 l-0.9 1.4M891 260 l0.9 2.6M724 462 l-0.0 2.4M782 521 l0.1 2.0M797 196 l1.0 1.6M696 521 l-1.1 1.7M77 50 l0.2 1.7M171 58 l0.5 2.6M495 388 l0.4 3.0M204 67 l1.0 1.7M683 567 l0.7 1.7M566 278 l-0.3 2.5M129 350 l-1.1 2.1M95 274 l0.2 2.1M247 270 l1.2 2.8M396 228 l-1.1 1.7M597 255 l0.2 3.0M861 517 l0.4 2.0M337 532 l1.3 2.7M856 394 l-0.5 2.3M801 227 l0.8 2.7M854 366 l-0.3 2.0M238 206 l-0.9 2.5M603 309 l-1.0 2.6M683 393 l1.3 1.9M791 177 l-1.6 2.5M87 267 l-0.2 1.9M596 316 l-1.2 2.5M350 297 l-1.6 2.4M207 67 l-0.4 1.6M277 302 l0.0 1.6M514 324 l-0.9 2.0M859 516 l-1.3 2.2M401 263 l-0.1 1.7M706 221 l0.5 1.6M872 257 l0.2 2.0M137 267 l-0.4 2.2M426 324 l0.4 2.6M286 287 l0.3 2.2M862 282 l-1.3 2.5M253 113 l-1.0 2.7M540 247 l-1.0 1.8M66 180 l-0.6 3.1M413 377 l0.9 1.4M651 575 l-0.0 1.6M643 273 l-1.5 2.5M818 318 l-1.1 1.6M1 98 l0.9 2.0M440 297 l1.3 2.1M845 190 l0.7 2.1M184 98 l-0.8 2.7M360 544 l-0.5 1.8M402 305 l-0.6 1.4M546 247 l0.1 1.7M598 328 l0.1 2.3M320 312 l-0.4 1.9M795 508 l1.5 2.2M836 399 l-0.2 1.6M393 270 l1.1 1.8M806 258 l1.0 2.4M774 174 l-0.8 1.7M495 373 l-0.5 1.7M643 360 l0.7 2.5M290 169 l-0.2 2.2M772 101 l-0.8 1.7M572 354 l0.5 2.4M255 195 l1.1 2.0M178 295 l-0.0 1.5M341 230 l-0.8 3.0M727 428 l-0.4 2.3M242 81 l1.6 2.7M827 368 l0.9 2.0M116 185 l-0.2 1.6M271 93 l0.3 2.9M595 450 l-0.1 2.8M186 180 l0.8 1.8M353 340 l-0.0 2.7M574 577 l0.9 2.7M778 522 l-0.8 2.1M404 147 l0.6 2.0M353 78 l1.3 2.3M51 106 l0.4 2.4M564 580 l0.9 1.5M311 376 l1.0 2.2M117 288 l1.1 2.5M310 65 l-0.8 2.6M297 304 l-1.1 2.1M884 402 l0.8 1.7M320 540 l-0.4 2.3M611 488 l1.2 1.8M627 531 l-1.0 1.6M663 453 l-0.2 1.7M871 285 l0.7 2.7M881 219 l0.4 1.9M348 594 l-0.6 1.8M171 119 l0.5 1.6M431 385 l0.3 2.3M93 325 l0.4 1.6M367 358 l-0.5 2.9M301 101 l1.0 2.5M440 277 l-1.0 2.7M296 147 l-0.4 2.0M260 329 l-0.3 2.0M241 299 l1.3 2.9M12 218 l-0.2 3.1M446 290 l-1.4 2.0M490 101 l-0.7 1.4M310 135 l0.8 3.0M96 144 l-0.6 2.6M822 417 l1.2 2.4M181 276 l-0.7 1.5M887 411 l-0.6 1.4M711 213 l-0.9 2.1M795 142 l0.0 2.3M48 224 l1.3 2.4M779 415 l-0.1 2.1M190 344 l1.3 2.0M430 63 l-1.1 2.0M734 252 l-0.3 1.7M408 342 l1.0 1.8M793 175 l0.8 1.5M382 576 l0.7 1.7M862 182 l-0.6 2.6M750 256 l0.4 1.9M20 80 l-1.0 2.8M138 292 l0.3 2.4M773 486 l0.6 2.4M611 596 l-0.3 1.5M680 431 l0.4 2.8M401 207 l0.0 3.1M653 404 l-0.8 1.9M402 258 l-1.0 2.8M232 333 l-0.3 1.8M93 162 l0.9 2.0M38 221 l-0.3 2.2M775 554 l0.0 2.9M437 139 l0.1 2.6M397 345 l-0.1 2.8M661 399 l-1.6 2.7M706 471 l-0.1 3.0M785 326 l0.3 3.1M414 307 l0.8 1.5M475 358 l1.1 1.8M228 318 l-0.9 2.0M533 339 l-0.5 1.5M209 158 l-1.2 2.0M330 314 l0.5 3.1M318 546 l0.8 1.3M278 258 l1.0 1.5M606 192 l0.2 1.5M557 367 l1.3 2.0M684 520 l-1.2 2.0M304 103 l-1.4 2.1M680 194 l-0.4 2.9M544 281 l-1.1 1.6M673 457 l0.5 1.5M514 380 l0.7 1.5M50 71 l-0.2 1.7M777 593 l-0.8 2.4M426 81 l0.4 2.1M257 95 l-1.0 2.4M137 124 l-1.3 1.9M742 345 l0.9 1.7M831 468 l0.8 3.1M591 499 l0.0 3.2M680 303 l0.3 2.1M78 171 l0.9 1.7M665 486 l-0.6 1.5M64 101 l-0.8 2.8M274 358 l-0.6 1.5M126 311 l0.5 3.1M334 302 l0.3 1.8M238 152 l-0.1 1.7M100 70 l0.3 1.7M160 292 l0.5 1.8M75 78 l0.2 1.7M876 231 l-1.3 2.5M304 268 l0.8 2.5M570 260 l-0.2 2.6M895 457 l-0.2 2.0M322 544 l1.0 2.4M204 74 l-0.2 2.5M61 269 l-1.2 2.1M125 346 l-0.7 1.4M404 359 l-0.0 2.4M586 376 l-1.1 2.2M246 137 l0.5 2.2M661 192 l1.6 2.7M66 82 l-0.6 1.8M702 428 l0.5 1.5M699 459 l-0.9 1.4M530 362 l-1.2 2.8M385 242 l-1.2 2.7M383 79 l-0.4 3.0M371 318 l0.3 1.5M174 334 l-0.1 2.7M677 281 l-0.6 1.6M359 192 l-1.0 1.6M723 70 l-1.2 2.1M817 213 l-1.1 2.2M678 592 l1.0 2.1M366 308 l0.6 1.6M592 572 l-0.4 2.9M793 178 l-0.6 2.5M657 422 l-1.0 2.8M793 175 l-0.4 2.5M220 170 l-1.0 2.8M702 449 l1.2 2.5M388 362 l-0.9 1.9M489 120 l-0.9 1.3M251 299 l0.5 2.0M150 305 l-1.0 2.5M441 145 l1.1 1.7M131 322 l0.8 2.7M566 371 l-0.3 2.6M666 378 l-0.6 1.5M544 383 l-0.1 1.7M644 500 l0.7 2.9M850 594 l-0.6 1.6M532 330 l-0.5 1.8M867 441 l0.6 2.1M742 233 l-0.7 2.2M600 537 l1.5 2.2M725 454 l0.4 2.2M454 170 l0.5 1.9M638 536 l1.3 2.6M898 231 l-0.5 1.6M624 298 l-0.4 1.7M844 468 l-0.8 2.6M268 191 l0.4 2.9M801 352 l-0.8 1.6M443 290 l0.8 2.4M165 376 l0.8 1.4M332 365 l-1.5 2.2M295 321 l0.3 2.7M387 108 l1.5 2.6M331 514 l-0.4 1.8M335 523 l-1.4 2.4M734 371 l1.1 2.9M656 428 l0.7 1.4M17 142 l0.4 1.8M525 207 l-0.8 2.5M404 181 l-0.4 2.6M62 115 l-0.5 2.2M91 266 l1.1 1.7M289 329 l0.6 2.3M722 192 l-1.2 2.2M812 312 l-1.1 1.6M339 344 l0.7 2.6M416 232 l-1.6 2.4M476 251 l-1.1 2.1M370 327 l-0.5 1.7M146 89 l-1.4 2.3M454 305 l-0.1 2.0M598 382 l-1.0 2.8M781 550 l-1.0 1.6M677 413 l-0.0 3.0M738 384 l-1.2 2.4M67 146 l0.1 1.6M270 120 l-1.0 2.2M249 262 l0.2 2.1M648 437 l0.9 2.2M731 536 l0.1 2.7M637 461 l1.4 2.7M738 417 l-1.5 2.5M377 355 l-0.6 2.4M393 318 l-0.6 1.9M836 511 l1.2 2.8M310 219 l-1.3 2.5M718 297 l1.0 2.5M263 189 l-0.5 2.1M462 207 l0.8 2.6M582 545 l-0.3 1.9M201 348 l-0.3 3.2M349 79 l-0.2 2.2M718 384 l1.2 2.1M660 323 l-0.2 1.5M752 543 l-0.4 2.3M477 392 l0.7 1.9M594 589 l1.0 2.8M655 249 l-0.9 2.0M247 323 l1.4 2.2M206 375 l0.7 3.1M851 519 l-0.3 2.1M342 254 l-0.3 1.8M192 137 l0.9 3.0M625 467 l1.1 1.6M272 52 l-1.3 2.6M731 148 l0.3 2.4M82 364 l0.2 2.9M72 137 l-0.1 1.7"/>
+  <path class="ink" stroke-width="1.3" d="M369 551 l1.2 2.2M437 259 l-0.5 2.9M335 116 l-0.1 2.4M681 336 l0.1 2.0M252 383 l0.4 1.6M255 154 l-1.6 2.4M338 543 l-1.2 2.7M641 515 l0.6 1.7M521 271 l-1.1 1.8M347 194 l-0.5 1.9M597 257 l-1.3 2.5M679 217 l0.1 1.6M755 117 l-0.1 2.6M590 509 l0.3 2.3M213 279 l-0.5 3.0M533 369 l-0.8 2.5M580 376 l-0.3 1.8M783 256 l-0.5 2.3M197 352 l-0.1 2.7M668 541 l-1.0 2.9M126 334 l-0.2 1.5M69 108 l1.2 2.9M885 79 l1.1 2.1M849 90 l-0.2 1.7M351 550 l-0.3 1.9M20 137 l0.3 2.7M224 369 l0.4 2.0M595 319 l1.1 1.7M260 234 l-1.0 2.9M428 234 l-0.8 2.0M654 526 l-0.6 1.5M848 426 l0.1 2.5M277 209 l1.2 2.8M692 337 l0.4 2.7M793 380 l1.1 2.6M663 379 l1.4 2.7M425 211 l-0.0 2.9M283 317 l0.1 2.5M689 543 l0.1 1.7M742 347 l-1.1 2.3M711 306 l0.5 3.1M89 322 l-1.6 2.3M419 311 l0.7 1.6M795 402 l1.2 2.6M75 187 l-0.3 1.6M312 489 l0.6 2.5M781 367 l-0.3 3.1M469 58 l1.4 2.2M701 514 l0.5 2.5M78 282 l-0.6 1.7M758 524 l0.5 2.0M843 475 l-0.8 1.7M585 405 l-0.6 2.3M32 84 l-0.7 3.0M900 283 l1.6 2.4M735 211 l-0.6 2.0M465 45 l0.2 2.1M88 93 l0.1 2.5M53 187 l0.7 2.0M361 114 l1.2 2.0M612 253 l-0.2 1.8M807 189 l1.3 2.1M152 186 l-1.3 2.1M722 140 l0.1 1.9M786 533 l0.1 1.6M139 85 l-0.5 2.0M818 537 l0.9 1.7M693 472 l-0.4 1.6M145 187 l-0.5 1.5M616 338 l-0.8 2.8M612 487 l0.1 2.3M881 477 l0.9 1.9M405 599 l-0.8 2.4M690 481 l-0.1 1.9M176 84 l0.5 1.5M642 326 l-1.2 2.5M557 290 l1.1 1.9M75 268 l-0.5 1.8M139 153 l-0.3 1.8M441 72 l0.4 2.6M124 74 l-0.1 3.2M622 582 l-1.0 1.9M831 474 l-0.9 1.6M324 339 l0.1 1.8M715 409 l-0.5 3.0M472 232 l0.3 2.4M356 314 l-0.6 1.6M493 77 l-0.6 1.6M84 332 l-1.0 3.0M838 341 l1.2 2.3M171 154 l0.0 1.8M595 592 l0.6 2.4M613 328 l0.3 2.1M427 137 l0.0 3.1M365 130 l0.1 1.8M764 426 l-1.2 2.3M102 75 l-0.5 2.2M404 598 l1.1 2.5M405 49 l0.6 2.0M621 287 l0.7 3.0M285 226 l0.8 2.3M319 359 l-0.4 1.8M766 447 l-0.1 2.4M605 351 l0.4 1.7M449 219 l-0.4 1.8M427 105 l-0.6 2.7M295 336 l1.4 2.8M343 278 l0.1 2.8M856 493 l-1.0 1.8M795 514 l-1.2 2.4M234 298 l-0.5 1.6M861 561 l0.4 1.9M648 537 l-1.2 1.8M595 335 l-0.9 2.9M872 480 l1.1 2.2M428 262 l-0.9 1.8M353 389 l0.6 1.8M422 213 l1.1 2.0M693 531 l1.0 2.2M658 342 l-0.5 1.7M633 323 l0.8 2.3M503 204 l0.8 1.5M898 248 l0.9 1.4M695 283 l-0.8 1.7M691 401 l-0.8 1.8M452 184 l0.1 1.8M246 78 l0.6 2.6M207 368 l-0.0 2.1M290 93 l-0.1 1.6M832 473 l0.0 2.0M575 300 l-0.4 2.0M41 223 l0.3 2.3M72 333 l0.1 1.8M456 217 l-0.7 1.4M373 273 l0.4 2.7M900 558 l-0.0 1.8M688 594 l-0.9 1.9M455 395 l-0.9 2.1M666 445 l-0.6 2.3M665 480 l-1.5 2.2M780 546 l-0.2 1.6M746 370 l0.8 2.7M287 382 l0.1 1.9M795 572 l-1.5 2.5M96 144 l0.3 1.5M225 235 l-0.3 2.4M37 77 l-0.1 1.7M785 232 l0.8 2.1M643 530 l0.7 1.8M692 342 l-1.1 2.7M682 375 l-0.7 2.4M669 502 l0.5 2.4M662 198 l1.1 2.1M893 391 l0.1 2.6M477 70 l0.9 2.3M407 390 l0.7 1.5M674 221 l0.8 1.3M744 525 l-0.4 2.1M764 367 l-0.8 1.7M723 472 l-0.6 1.8M567 443 l0.4 2.9M502 351 l0.4 1.8M190 179 l0.6 1.9M430 122 l0.7 1.7M49 48 l-0.9 2.8M706 515 l-1.3 2.0M50 178 l0.2 1.8M260 244 l-0.8 1.7M303 558 l1.0 1.6M801 241 l1.4 2.5M705 474 l-1.3 2.5M322 195 l0.7 3.0M787 493 l-0.5 3.0M424 62 l-1.1 1.9M715 387 l-0.1 2.6M698 581 l-0.1 1.8M722 509 l-0.2 1.9M334 147 l0.8 2.7M664 569 l0.6 1.8M498 56 l-0.4 1.8M181 285 l-0.1 3.0M693 315 l0.6 2.3M177 311 l-0.2 2.2M448 151 l-0.9 1.4M723 307 l-0.8 2.0M733 378 l0.4 1.8M324 212 l-1.5 2.7M679 250 l0.4 2.3M741 234 l-0.8 2.9M750 360 l0.6 1.9M26 203 l-0.2 2.0M853 562 l0.3 2.2M801 357 l-1.4 2.8M534 318 l-0.3 1.7M586 476 l-0.5 1.5M239 350 l-0.2 2.3M66 281 l-0.7 2.6M456 62 l0.4 3.0M510 306 l-1.4 2.8M543 376 l-0.6 1.5M415 266 l0.2 1.8M498 331 l0.4 3.0M678 329 l0.7 3.1M294 278 l-0.4 2.0M667 447 l-1.1 2.8M781 416 l-0.1 2.3M527 311 l-0.2 2.0M836 303 l-1.2 2.7M787 591 l-0.1 2.5M784 419 l0.2 2.2M362 224 l1.1 2.2M830 590 l0.5 2.1M443 350 l1.0 3.0M564 585 l1.5 2.8M635 269 l-0.2 2.5M364 274 l0.3 2.5M70 58 l-0.2 1.6M609 528 l-0.7 1.8M200 351 l-1.3 2.6M570 277 l0.7 2.4M504 385 l0.8 2.7M367 162 l0.6 1.8M784 529 l-1.3 2.0M667 236 l-0.7 1.6M571 338 l0.9 1.7M780 515 l-0.2 2.0M795 409 l-0.3 1.5M377 204 l-0.6 1.6M362 115 l-0.8 2.8M292 248 l0.0 1.7M126 148 l-0.4 1.7M294 327 l-0.3 1.5M297 277 l0.7 2.7M760 473 l-0.5 2.7M772 192 l1.7 2.6M726 363 l-0.8 2.2M224 181 l0.4 2.9M763 208 l-0.7 2.5M324 147 l1.1 2.4M527 341 l0.3 2.1M718 229 l1.0 1.8M281 346 l0.5 1.5M706 240 l-1.3 2.7M607 466 l-1.3 2.5M255 134 l0.0 2.1M490 255 l-0.1 2.8M735 257 l0.5 2.4M222 47 l-0.5 2.6M611 481 l-0.3 2.8M12 159 l-0.3 1.8M60 296 l-1.0 1.8M279 242 l0.4 3.1M786 422 l-0.9 1.6M289 173 l0.2 1.8M623 497 l0.3 2.0M378 371 l0.4 2.9M193 132 l-0.5 1.7M570 389 l-0.5 1.9M144 50 l-1.2 2.2M758 402 l-0.0 1.7M467 310 l-0.0 2.5M706 195 l-1.3 2.7M371 121 l-1.1 2.8M759 196 l-1.7 2.7M354 243 l0.6 2.2M456 283 l-1.3 2.4M66 142 l1.4 2.1M4 98 l-0.7 2.6M231 133 l-1.4 2.1M592 452 l-0.8 1.4M895 520 l0.3 2.0M607 569 l-1.0 2.6M794 275 l0.4 2.5M168 337 l-0.7 2.7M169 187 l-1.0 2.3M900 287 l0.4 1.9M877 450 l-0.4 3.0M345 545 l-1.3 2.9M159 185 l1.0 2.2M613 568 l-0.9 1.7M80 281 l-1.6 2.5M884 587 l0.4 2.1M681 556 l-0.3 3.0M707 237 l1.5 2.5M219 324 l1.1 2.5M474 63 l-1.1 1.8M781 332 l-0.2 2.6M606 398 l0.7 1.3M300 232 l1.0 1.7M636 259 l1.1 1.7M166 78 l1.2 1.9M396 348 l-0.7 2.5M194 376 l-0.9 2.9M606 491 l0.0 1.7M90 293 l0.0 1.8M386 75 l0.4 1.8M436 234 l-1.1 2.7M586 468 l0.6 2.4M403 358 l0.4 2.8M620 397 l0.7 3.0M704 396 l-1.1 2.3M742 344 l0.2 2.2M841 514 l-1.0 2.3M815 232 l-0.7 3.1M433 380 l0.9 2.2M111 134 l-1.2 2.2M450 193 l-1.2 2.8M798 544 l1.0 1.7M247 266 l-1.3 2.3M647 115 l-0.1 2.1M701 224 l1.5 2.6M779 333 l1.3 2.1M207 330 l0.3 2.5M546 322 l0.1 2.3M884 436 l0.1 1.8M158 90 l-0.2 2.7M92 336 l1.2 2.9M788 193 l0.3 1.8M370 118 l-0.9 1.3M8 68 l0.8 2.3M694 362 l0.3 1.5M121 271 l1.1 2.3M101 189 l0.6 2.6M742 259 l1.1 2.7M788 414 l-0.2 1.7M270 371 l0.5 3.1M708 208 l-0.6 2.6M537 353 l-0.2 2.8M631 505 l-0.2 1.9M710 328 l-0.7 1.4M200 49 l-0.0 1.7M657 315 l0.6 1.7M77 156 l-0.7 1.8M262 275 l-0.4 1.5M162 73 l0.1 1.9M877 319 l0.9 1.9M366 89 l0.0 2.2M304 219 l-0.2 1.9M512 280 l0.5 1.7M173 343 l0.2 2.3M174 100 l0.5 2.6M880 429 l-1.2 2.3M404 126 l-0.5 1.5M204 66 l-0.1 2.1M863 424 l-1.1 2.3M171 379 l-0.8 1.3M544 235 l-1.4 2.4M450 101 l0.1 1.5M301 240 l0.9 1.8M384 154 l-0.3 2.7M227 177 l-0.9 2.5M57 202 l0.5 2.4M381 377 l-0.2 1.9M83 57 l0.3 2.1M117 289 l0.3 2.1M373 251 l1.0 1.7M562 322 l0.6 2.2M567 241 l-0.6 2.7M265 184 l0.5 1.7M259 118 l0.9 1.5M71 110 l0.8 1.8M374 286 l0.3 2.9M779 272 l-0.8 2.0M10 142 l0.7 1.4M412 71 l-0.2 1.7M484 244 l-0.1 2.9M661 347 l-0.2 3.1M570 492 l-0.6 2.8M748 320 l-0.9 1.6M357 515 l-1.6 2.7M720 538 l0.7 2.8M73 160 l0.4 2.3M147 270 l1.0 2.2M79 159 l1.0 1.7M351 57 l-0.4 2.0M222 152 l0.7 3.1M806 444 l0.8 1.9M583 585 l1.0 2.2M573 596 l-0.3 2.1M835 485 l-0.1 2.1M451 243 l-0.6 1.4M336 120 l-0.9 2.7M170 323 l-0.6 2.3M215 282 l-1.2 2.1M329 272 l-1.2 2.9M182 128 l1.2 2.6M356 370 l0.9 2.5M732 331 l0.7 2.0M613 559 l0.7 1.4M143 292 l0.8 1.4M401 129 l0.7 2.5M574 450 l-0.5 2.2M773 579 l-0.0 3.1M782 215 l0.5 2.9M345 573 l1.1 2.3M490 79 l-0.7 2.3M858 336 l-1.3 2.5M298 257 l-0.9 2.6M489 81 l-1.3 2.8M378 211 l1.4 2.7M744 432 l-0.7 2.4M372 344 l-0.9 2.8M757 196 l0.7 2.8M282 204 l-0.8 1.5M625 421 l0.5 2.4M310 68 l-0.1 1.9M673 219 l-1.4 2.7M806 479 l-0.8 1.8M617 392 l-0.4 3.0M314 519 l1.1 2.0M677 374 l-1.2 2.9M798 256 l-0.4 2.4M335 174 l0.2 1.9M65 297 l1.5 2.4M650 357 l1.1 2.6M268 369 l0.4 2.4M803 61 l-1.7 2.6M596 331 l1.2 2.6M578 526 l1.1 2.9M592 419 l-1.1 2.5M588 386 l-0.5 1.6M119 287 l-1.4 2.3M492 263 l-1.4 2.1M503 348 l0.8 1.3M170 337 l0.3 2.0M486 235 l-0.2 2.0M899 451 l0.2 2.1M384 243 l0.4 1.9M777 571 l0.6 2.9M653 300 l-0.6 2.2M322 58 l-0.8 2.1M746 263 l-1.2 2.4M221 386 l0.3 1.7M712 443 l0.9 2.3M77 92 l1.1 2.7M302 514 l-0.4 1.7M296 268 l-0.5 1.8M852 345 l-0.3 2.2M588 458 l-0.1 1.6M149 63 l-0.9 1.6M50 130 l1.4 2.3M577 392 l0.8 1.3M889 401 l-1.1 2.4M243 162 l0.9 1.5M79 335 l0.3 2.8M762 541 l-1.0 2.2M341 295 l0.7 2.3M254 186 l-0.7 2.3M235 313 l1.0 1.5M274 321 l1.2 1.9M239 173 l0.4 2.7M0 80 l-1.0 2.2M695 511 l0.3 1.9M584 243 l0.2 2.2M174 97 l1.5 2.5M453 349 l-0.5 2.8M469 212 l-0.4 1.5M45 173 l0.1 1.6M333 74 l-0.3 2.0M891 232 l-0.9 2.0M850 312 l-1.5 2.6M473 233 l-1.0 2.6M738 598 l-0.2 1.6M814 93 l0.7 2.6M391 130 l-1.2 2.3M846 343 l0.7 1.7M876 186 l-0.7 1.4M776 177 l-0.0 1.8M669 272 l0.9 1.9M775 180 l1.2 2.7M596 243 l0.5 2.4M112 61 l-0.7 1.9M329 102 l-0.6 1.5M271 342 l-0.9 1.4M685 397 l1.2 2.0M336 346 l0.4 2.4M228 370 l1.1 2.6M744 430 l-0.9 1.8M132 283 l-0.9 2.4M841 555 l1.1 1.7M448 360 l0.3 1.5M652 316 l-1.0 1.6M623 439 l-0.6 2.7M129 141 l-0.1 1.7M408 336 l0.7 1.4M892 441 l0.4 2.3M700 217 l0.7 2.0M740 198 l0.3 3.0M165 152 l0.1 1.7M437 97 l-1.0 2.9M428 128 l0.9 1.8M461 399 l-1.0 3.0M884 244 l-1.4 2.9M144 288 l0.4 2.5M427 47 l0.6 2.9M682 477 l0.2 2.8M169 314 l-0.7 2.7M667 411 l1.0 2.0M624 500 l-0.0 1.9M878 271 l-0.2 1.8M588 366 l-0.3 2.6M668 232 l0.3 2.5M510 386 l1.1 2.5M597 561 l-0.3 1.5M885 90 l0.1 2.2M756 209 l0.2 2.2M541 370 l0.5 1.7M121 82 l-0.3 2.0M528 314 l-0.4 1.8M671 432 l-0.1 3.1M371 319 l-1.6 2.7M144 126 l0.9 2.5M871 152 l0.8 2.1M699 404 l-0.6 2.8M739 409 l0.6 2.0M717 505 l0.2 1.5M606 377 l-1.0 1.7M260 281 l-1.4 2.7M334 240 l0.6 1.4M142 275 l-0.4 1.9M659 327 l-0.4 2.5M82 279 l-0.8 2.4M782 526 l-0.7 1.8M357 534 l-1.1 2.9M264 106 l-0.4 1.7M899 173 l-0.0 2.2M486 274 l0.0 2.0M293 278 l-0.9 1.4M558 279 l0.0 2.6M387 124 l0.8 1.6M266 329 l0.1 2.6M448 254 l0.8 1.9M301 597 l-0.4 1.5M400 325 l0.7 2.5M330 477 l-0.8 1.8M785 191 l-1.0 1.5M411 246 l0.1 1.5M64 93 l-0.7 2.3M739 536 l-0.2 3.1M56 223 l0.6 1.4M356 59 l0.1 2.0M829 540 l-0.8 2.2M808 534 l0.1 3.0M894 348 l0.5 1.8M508 236 l-1.4 2.3M635 187 l-1.3 1.9M648 338 l-0.8 2.6M270 278 l0.8 1.6M819 281 l0.2 2.1M588 536 l1.3 2.8M835 373 l-0.2 1.6M267 150 l-0.7 3.0M587 445 l0.6 1.9M310 341 l-0.1 2.1M159 189 l-0.4 2.0M81 154 l-1.2 1.8M6 132 l1.3 1.9M696 437 l0.6 1.7M737 348 l-0.4 2.2M696 237 l-0.3 2.6M611 366 l-0.5 1.6M440 340 l-0.3 2.0M740 353 l0.8 1.7M701 289 l1.4 2.1M313 119 l0.1 1.9M137 60 l0.2 2.9M144 282 l0.2 2.9M166 175 l0.6 1.5M641 438 l1.0 2.6M402 324 l0.9 1.5M845 405 l0.3 3.0M318 123 l0.5 2.4M574 262 l0.2 1.6M687 293 l1.4 2.4M829 477 l0.9 1.7M864 548 l0.8 3.0M28 87 l0.1 3.0M476 323 l-1.0 2.1M126 114 l0.8 2.4M561 474 l1.2 2.9M730 345 l0.2 2.8M718 538 l1.1 2.0M25 180 l0.2 3.1M825 288 l1.2 2.8M71 349 l0.7 2.1M235 275 l-0.6 1.9M878 428 l-1.0 1.7M377 106 l-1.0 1.5M307 459 l-0.4 2.6M237 62 l0.2 1.7M220 59 l0.3 2.7M35 55 l-0.3 2.2M19 59 l1.3 2.4M410 73 l0.7 2.2M633 511 l1.4 2.8M835 184 l-0.7 2.5M604 546 l-0.6 1.9M847 337 l-1.2 2.0M565 264 l1.5 2.5M815 448 l0.6 1.5M143 181 l0.8 2.6M736 357 l0.2 2.4M517 326 l-0.9 2.1M160 333 l-0.3 1.5M430 160 l0.5 1.8M437 88 l-0.3 2.0M666 365 l0.0 1.9M71 338 l-0.8 1.6M489 87 l1.6 2.5M602 399 l-1.1 1.9M420 283 l0.6 2.0M602 415 l1.0 1.9M385 213 l1.2 2.5M733 439 l-0.1 2.5M260 284 l0.5 1.5M225 279 l-0.4 2.2M686 409 l-1.1 3.0M64 50 l0.5 1.8M802 263 l0.4 2.8M677 339 l-0.2 2.2M103 166 l1.2 1.8M483 376 l1.4 2.2M601 517 l0.4 2.9M881 240 l-0.7 1.5M193 141 l0.4 1.6M320 314 l-0.1 2.6M264 130 l0.6 1.4M10 218 l-0.0 1.9M67 110 l-0.8 2.1M822 346 l0.5 2.0M344 235 l1.0 2.4M740 371 l-0.9 1.5M465 246 l0.7 1.5M357 58 l-1.0 1.8M236 98 l-0.1 2.8M72 319 l-1.5 2.7M447 273 l-0.7 2.4M371 116 l1.6 2.7M692 343 l-0.9 1.6M601 496 l-0.9 1.6M500 378 l0.2 2.2M171 354 l-1.1 2.4M311 131 l-0.4 1.6M23 132 l1.7 2.5M260 241 l-0.0 2.2M893 559 l-0.7 2.9M355 321 l0.4 1.9M747 219 l1.2 1.8M864 338 l-0.2 3.2M457 272 l1.3 2.0"/>
+  <path class="ink" stroke-width="1.3" d="M138 111 l-0.7 2.6M161 102 l-0.3 2.5M325 208 l-0.4 2.8M611 341 l-0.6 1.7M632 262 l-0.7 1.4M624 403 l0.8 1.7M262 71 l0.5 2.3M823 285 l-0.3 2.9M731 505 l-0.8 1.4M79 353 l-0.2 1.8M733 495 l-1.4 2.2M187 365 l1.2 2.7M861 587 l-0.5 2.9M586 448 l-1.1 2.9M853 483 l-0.0 1.7M657 368 l-0.9 1.6M631 245 l1.0 1.6M528 325 l-0.9 2.9M614 593 l-1.0 2.3M459 286 l-0.7 1.4M65 71 l0.8 1.8M798 489 l-0.7 2.4M865 87 l-0.6 2.7M794 578 l-0.7 1.5M605 358 l0.3 2.6M425 55 l-0.9 2.9M419 89 l-0.6 2.5M480 283 l1.5 2.3M589 456 l1.5 2.7M636 310 l-0.9 1.6M440 121 l0.6 3.0M370 266 l-0.6 2.0M671 324 l1.0 1.6M315 111 l0.6 1.5M337 176 l1.3 2.8M270 173 l0.1 2.9M329 151 l-0.9 1.5M233 143 l-0.9 2.8M394 158 l1.1 2.8M144 275 l0.5 1.9M836 158 l-1.2 1.8M563 298 l-0.4 2.3M51 147 l-0.4 1.9M796 234 l-1.3 2.6M863 185 l-0.5 3.1M178 86 l0.5 1.5M774 296 l0.8 3.0M665 525 l0.2 3.0M124 279 l-1.3 2.2M484 237 l0.4 3.0M447 119 l-0.9 2.9M239 323 l0.3 3.0M737 199 l-0.9 2.3M464 343 l-0.5 1.8M332 355 l-1.0 2.0M335 347 l-1.4 2.8M10 106 l0.2 2.7M175 299 l0.3 3.1M580 271 l-1.0 2.5M407 109 l0.5 2.1M81 168 l-0.9 1.7M885 227 l-0.7 1.6M582 261 l1.4 2.9M819 320 l-0.9 2.6M695 532 l-0.7 2.4M390 64 l-0.5 2.5M97 140 l0.5 2.0M779 347 l-1.6 2.5M725 481 l-0.1 2.1M578 338 l-0.2 2.3M74 93 l0.1 3.1M80 338 l0.4 1.5M302 132 l0.9 1.4M266 253 l-0.0 2.2M438 128 l-0.5 2.4M433 342 l-0.1 1.7M443 241 l1.6 2.7M550 389 l-0.9 3.0M597 553 l-1.1 1.6M223 168 l0.3 2.1M421 262 l0.0 1.7M669 573 l1.3 2.6M464 275 l0.8 2.0M669 216 l-0.3 1.5M227 170 l0.6 2.0M75 46 l1.1 1.8M731 580 l0.7 2.7M549 403 l1.2 1.9M152 288 l0.3 2.6M103 106 l0.2 2.3M135 143 l-0.3 1.7M504 287 l0.9 1.7M892 252 l0.7 1.4M285 314 l-0.2 1.9M99 324 l-0.1 2.2M836 189 l-0.0 2.6M735 471 l0.8 1.8M92 85 l-0.3 1.5M787 386 l0.5 2.5M525 238 l1.3 2.8M301 127 l-0.1 2.1M590 569 l-0.9 2.2M176 109 l1.6 2.7M225 124 l-1.0 2.3M718 492 l-0.3 1.9M139 141 l0.4 1.5M643 577 l-0.5 1.4M796 278 l0.4 2.0M439 161 l0.0 2.9M56 119 l-0.3 2.5M642 239 l0.0 2.4M564 445 l0.7 3.1M374 65 l1.7 2.6M794 431 l-0.3 1.6M335 552 l-0.3 1.8M740 457 l0.9 2.2M745 274 l-0.3 3.0M850 464 l-0.7 2.2M295 357 l-1.3 2.6M259 310 l1.7 2.6M309 131 l0.8 1.7M242 275 l0.7 1.6M271 305 l-0.9 2.6M309 199 l-1.3 2.3M622 375 l0.9 2.7M646 566 l0.6 3.0M712 550 l-0.9 1.7M680 349 l-0.5 1.4M716 421 l-0.1 1.5M318 211 l-0.1 1.6M757 269 l1.2 2.3M795 507 l-1.2 2.5M755 505 l-0.1 1.9M91 176 l-0.6 2.7M280 202 l0.5 1.9M186 50 l-0.0 2.8M734 455 l1.3 2.0M108 347 l0.5 2.6M740 280 l-0.4 1.5M674 373 l-0.1 2.1M639 560 l-0.8 2.7M580 532 l-0.1 2.0M223 208 l1.1 2.6M720 259 l1.1 1.9M681 445 l-0.5 2.6M306 506 l-0.4 2.8M469 377 l-0.8 2.1M855 571 l0.4 1.5M119 348 l0.3 2.2M347 303 l0.1 1.7M335 280 l-0.3 1.9M838 450 l-0.3 1.6M240 185 l0.7 2.5M231 213 l0.4 2.7M472 214 l-1.1 3.0M363 297 l-0.1 2.8M888 394 l1.0 2.9M186 190 l0.2 2.3M569 495 l-0.8 1.4M269 356 l0.6 2.3M233 48 l0.2 2.0M863 369 l0.1 2.5M219 83 l1.1 1.8M855 542 l1.1 2.3M777 222 l0.5 1.4M375 178 l0.4 1.8M345 132 l0.1 2.0M816 323 l0.0 1.8M319 591 l0.2 3.2M626 303 l-1.0 2.4M380 595 l-0.3 1.5M811 304 l1.1 2.1M860 308 l-0.1 2.0M848 123 l-0.0 1.6M70 50 l0.8 2.2M891 166 l0.3 1.8M279 388 l-1.5 2.7M720 237 l-0.4 2.4M379 266 l1.0 2.4M562 527 l-1.5 2.4M609 408 l0.5 1.5M200 115 l-1.1 2.2M219 378 l0.6 3.0M403 77 l-0.8 1.3M661 381 l-1.0 2.3M685 593 l1.4 2.5M489 192 l1.2 1.7M53 162 l0.8 1.4M86 179 l-1.3 2.9M808 541 l0.4 1.5M47 138 l-0.3 2.2M839 489 l-0.1 3.0M323 341 l-0.8 1.3M60 357 l-1.3 2.2M214 360 l0.0 3.0M733 310 l0.2 2.8M624 230 l-0.1 1.9M161 370 l0.2 1.9M887 435 l-0.1 1.8M462 192 l1.1 2.4M252 218 l0.5 2.3M713 101 l0.5 1.4M264 248 l-0.8 2.6M53 75 l-1.1 2.0M621 276 l0.6 2.6M740 217 l0.3 2.6M708 564 l0.4 2.8M73 158 l0.3 1.8M221 135 l-0.6 1.6M443 261 l0.2 1.8M465 159 l0.8 1.8M794 289 l0.9 1.9M861 547 l0.1 2.0M457 267 l-0.8 1.6M827 358 l-0.5 2.8M228 280 l0.9 1.5M860 226 l-0.9 2.7M260 301 l-0.9 1.4M119 145 l0.4 2.1M314 531 l0.8 2.5M695 368 l-0.6 2.9M470 369 l-1.3 2.8M596 572 l-1.5 2.4M798 315 l1.3 2.0M110 352 l-0.5 2.4M184 93 l-0.6 2.7M115 341 l-1.1 2.7M813 147 l-1.4 2.6M213 284 l-1.3 2.1M290 186 l-0.2 1.6M380 355 l-0.5 2.1M457 222 l-0.6 2.5M660 236 l-0.0 1.7M215 311 l0.1 1.6M303 423 l0.5 1.8M166 166 l0.1 2.2M137 326 l-0.1 2.1M364 559 l1.3 2.1M367 52 l-1.6 2.6M799 475 l-0.5 1.6M25 203 l-0.7 2.7M385 322 l0.1 2.5M188 357 l1.0 3.0M443 84 l0.1 1.6M844 535 l0.0 2.6M759 198 l0.5 2.9M58 126 l-0.4 3.2M683 328 l-0.3 3.2M82 106 l-0.3 2.1M722 297 l-0.2 2.6M766 180 l-0.9 1.8M544 246 l1.0 1.6M617 584 l0.8 1.5M734 506 l0.5 3.0M854 274 l1.3 2.4M601 368 l-0.9 1.8M320 505 l-1.6 2.5M894 312 l1.3 2.9M324 313 l1.2 1.9M702 533 l-1.0 1.5M550 266 l1.1 1.8M14 179 l-0.4 3.1M837 446 l0.9 1.7M211 340 l0.7 1.7M879 435 l-1.5 2.7M307 341 l-0.7 1.6M563 321 l1.5 2.7M74 359 l0.5 2.4M241 231 l-0.7 2.2M654 370 l0.6 1.6M169 140 l0.0 1.7M411 158 l0.9 2.9M666 244 l0.7 1.4M315 192 l-0.8 2.1M575 354 l1.0 2.8M122 365 l-0.6 2.0M422 223 l-0.7 1.6M405 306 l-0.5 2.9M874 433 l-0.7 1.8M679 490 l0.3 2.6M340 560 l-0.7 2.5M755 521 l-1.4 2.6M201 119 l0.8 2.0M406 279 l0.5 1.6M719 224 l0.6 3.0M332 589 l1.0 1.6M736 547 l0.5 2.6M202 149 l0.5 2.0M578 371 l-1.0 2.6M827 570 l0.9 1.9M209 296 l0.1 1.9M603 373 l0.2 1.7M397 213 l-0.0 2.4M323 477 l0.4 1.6M697 548 l-0.7 1.4M695 362 l0.2 2.3M677 519 l0.5 2.3M373 274 l0.8 1.4M837 371 l1.3 1.9M846 409 l-0.5 1.9M488 321 l-0.1 2.0M302 204 l-0.5 1.9M510 351 l-0.9 1.7M511 247 l-0.4 2.7M8 194 l0.5 2.4M305 521 l0.3 1.5M409 349 l1.2 1.8M578 232 l0.8 1.5M725 241 l1.0 2.4M650 262 l0.3 2.5M376 157 l-0.1 2.6M398 163 l0.1 3.0M255 242 l1.2 1.8M711 471 l0.2 1.9M225 111 l-0.5 1.7M859 520 l0.4 2.9M719 225 l-0.4 2.3M313 188 l-0.5 2.6M794 234 l0.7 2.6M500 240 l1.1 2.2M267 68 l-0.8 1.8M326 599 l0.5 3.0M622 291 l-0.5 3.1M99 178 l-1.3 2.4M449 354 l-0.9 2.3M688 527 l1.1 2.1M584 408 l1.2 1.9M619 505 l1.1 2.3M618 407 l0.3 2.1M775 549 l0.1 2.8M103 81 l0.2 1.5M742 420 l-0.1 2.3M464 346 l0.8 2.2M348 308 l0.3 1.9M452 346 l1.4 2.3M195 173 l0.9 2.1M834 243 l-0.4 2.3M647 463 l0.2 3.0M424 393 l-0.4 2.8M800 496 l-0.4 2.0M802 476 l0.7 2.3M15 83 l-1.0 2.8M106 333 l-0.9 1.4M876 562 l1.1 1.8M163 132 l0.7 1.4M79 271 l-1.6 2.4M229 194 l-0.3 2.5M616 535 l-0.2 2.4M775 277 l1.1 1.8M748 397 l-1.3 2.4M281 331 l-0.1 2.8M759 537 l1.6 2.5M879 527 l0.6 2.5M665 396 l0.9 1.5M312 231 l-1.3 2.4M757 383 l1.2 2.4M673 582 l-1.0 1.8M275 349 l-1.0 2.3M819 211 l-0.3 2.7M391 376 l1.7 2.4M277 181 l0.0 1.5M832 569 l1.1 2.2M602 341 l-1.2 2.4M610 318 l0.7 2.3M316 471 l-0.5 1.7M412 345 l0.8 1.5M873 403 l-0.1 3.0M299 117 l1.3 2.8M159 288 l-1.0 1.6M548 369 l0.2 2.8M652 380 l0.0 1.6M802 460 l-0.8 2.1M728 585 l0.1 1.5M470 316 l0.0 2.0M597 480 l1.4 2.8M680 295 l0.8 1.6M462 243 l0.5 1.8M335 78 l0.7 1.7M417 218 l-0.8 2.6M93 386 l-1.4 2.2M865 354 l-0.2 1.8M130 294 l-1.0 1.8M456 339 l1.2 2.3M296 325 l0.2 2.2M847 329 l1.1 1.7M864 137 l-1.4 2.2M431 77 l-1.3 2.7M662 465 l-0.8 1.7M573 577 l-1.3 2.1M48 171 l-0.1 2.0M781 353 l0.1 2.8M389 174 l-0.7 1.5M579 513 l0.5 2.1M277 213 l-0.7 1.9M853 540 l-1.1 2.5M302 392 l0.4 1.5M321 93 l-1.6 2.4M516 377 l-0.3 1.5M792 322 l-0.9 1.9M151 181 l0.2 2.1M701 270 l-0.1 2.2M859 198 l0.4 2.5M175 164 l0.1 2.0M781 526 l-0.6 1.5M733 381 l0.5 2.9M761 335 l0.6 1.4M345 77 l0.4 2.0M221 71 l0.9 2.5M125 175 l-1.1 1.7M180 181 l0.9 2.9M484 222 l0.6 2.1M805 525 l0.9 1.7M236 234 l0.2 2.0M686 365 l0.8 1.9M704 421 l-0.2 2.6M335 585 l0.5 2.4M347 536 l0.1 2.6M91 292 l0.7 2.6M772 285 l1.1 2.5M276 324 l-0.3 1.6M601 481 l0.1 2.1M327 100 l-0.2 2.1M614 295 l0.3 1.9M255 342 l0.8 1.4M469 311 l1.2 1.9M375 255 l-1.2 1.9M629 374 l1.2 2.6M403 90 l1.3 2.5M791 281 l-1.3 1.9M377 341 l-1.2 2.3M480 188 l0.9 3.0M618 400 l-0.4 2.1M507 336 l-1.4 2.3M316 513 l-1.4 2.5M252 97 l1.0 2.2M675 229 l0.1 2.0M900 173 l0.1 2.0M264 141 l0.5 2.7M798 491 l-1.2 2.2M755 420 l-0.1 2.8M458 171 l0.2 3.0M349 123 l0.2 2.6M578 330 l1.7 2.4M498 317 l0.3 3.1M350 576 l0.4 1.9M634 409 l-1.0 1.8M199 95 l0.3 3.1M897 407 l0.7 2.7M606 343 l1.5 2.8M586 537 l1.1 2.3M763 318 l0.4 2.0M777 500 l0.3 1.6M332 358 l-1.0 2.7M67 310 l0.2 1.8M865 587 l1.3 2.5M397 241 l-0.0 2.9M239 198 l1.1 2.0M731 384 l0.6 2.4M256 89 l1.2 2.5M53 48 l0.6 1.6M131 370 l-0.6 2.4M440 119 l0.6 2.9M668 346 l-0.2 2.2M420 360 l0.4 1.7M616 378 l-0.4 1.6M327 193 l-1.5 2.8M763 384 l0.3 1.6M645 444 l-0.7 3.0M327 81 l-0.5 2.3M836 582 l0.8 1.4M114 315 l-0.8 2.0M620 595 l-0.4 2.0M511 288 l0.6 1.8M885 204 l0.7 2.1M596 391 l-0.6 3.1M146 349 l1.2 2.1M196 48 l-0.3 1.6M271 271 l0.2 1.6M651 553 l-1.4 2.1M373 201 l0.8 1.6M374 384 l1.1 2.8M202 277 l-0.7 1.9M717 448 l1.3 2.0M633 497 l-0.6 1.6M561 422 l0.3 3.0M498 128 l0.4 2.3M738 541 l-0.9 1.7M446 301 l0.8 3.0M132 56 l0.5 1.8M716 274 l0.2 2.9M309 229 l0.5 2.2M476 88 l0.3 1.8M161 53 l-0.9 1.7M376 292 l0.7 1.5M540 114 l1.4 2.8M838 362 l1.2 2.5M45 66 l0.2 2.9M590 533 l-1.4 2.3M829 246 l-0.2 1.5M310 456 l-1.3 2.4M890 376 l-0.4 1.7M715 328 l1.5 2.4M536 244 l-0.5 3.0M722 562 l-1.5 2.4M158 85 l-0.0 2.8M125 307 l0.7 1.4M598 361 l-0.9 1.3M161 312 l0.3 2.0M729 182 l0.3 1.8M206 189 l0.1 2.3M611 534 l-0.7 2.3M570 515 l-0.4 2.0M149 324 l-0.6 2.7M854 589 l-0.9 1.9M75 352 l0.8 1.6M611 268 l1.5 2.7M251 269 l-0.5 2.1M440 298 l-0.1 2.2M285 115 l0.7 2.0M365 79 l1.3 2.5M443 326 l-0.5 2.9M805 558 l-0.8 2.8M665 351 l-0.1 1.9M720 390 l-0.1 2.1M795 309 l-0.2 2.5M439 380 l0.1 1.7M304 180 l-1.1 2.8M19 167 l-1.7 2.6M810 499 l-0.2 1.5M403 57 l1.0 2.1M380 98 l-1.3 2.4M339 106 l-0.2 2.0M40 119 l-0.8 2.9M179 380 l-0.3 1.5M341 157 l-0.3 2.3M659 542 l-0.1 2.3M599 396 l0.9 1.5M815 430 l-0.8 1.5M726 368 l1.4 2.3M713 253 l-1.2 1.8M704 338 l0.3 1.6M405 83 l1.1 2.1M145 276 l-1.1 1.7M146 140 l-0.2 2.4M380 335 l0.6 1.8M572 384 l-0.5 2.7M573 436 l-0.6 2.5M42 163 l0.6 2.3M814 360 l-0.9 1.4M428 298 l-0.4 2.0M760 286 l-0.7 2.7M876 440 l-0.8 1.9M716 287 l-0.9 2.9M59 192 l-0.5 2.4M768 378 l-0.5 1.6M683 310 l1.0 1.9M318 270 l-0.8 2.9M84 358 l0.1 2.6M450 196 l-0.8 1.9M94 161 l0.1 2.0M881 545 l-0.2 2.7M417 310 l-0.2 3.2M292 130 l-0.2 2.1M327 467 l-0.7 3.1M773 444 l1.7 2.5M262 76 l-0.6 1.8M272 254 l-0.6 2.5M6 161 l0.5 1.6M481 296 l0.1 1.6M588 407 l-0.1 2.7M717 207 l-0.6 2.6M19 143 l0.9 2.7M191 316 l-0.8 1.8M243 147 l0.8 2.1M304 543 l-0.1 1.8M443 316 l-0.9 1.8M753 468 l-0.0 2.9M343 548 l-0.1 1.6M101 93 l1.2 2.9M758 520 l-0.8 1.5M789 328 l-0.7 2.8M877 356 l0.8 1.5M396 348 l1.3 1.9M829 337 l-1.2 1.9M359 65 l-0.4 1.8M145 189 l-0.4 2.9M709 436 l-0.2 2.2M753 201 l1.2 2.1M770 217 l-0.9 1.9M341 579 l-0.2 1.8M694 590 l1.2 2.1M246 276 l1.1 1.7M761 596 l-0.3 2.8M629 239 l0.5 1.7M90 294 l-0.8 2.2M651 443 l0.5 1.6M331 498 l1.1 1.7M254 124 l0.5 1.5M571 548 l-1.1 1.7M632 519 l0.8 2.8M90 327 l-0.3 2.7M308 175 l-0.7 3.1M846 234 l-0.1 2.7M721 492 l-0.1 2.6M68 59 l0.7 2.2M618 505 l1.2 2.0M183 156 l0.8 1.3M884 300 l0.1 2.7M583 313 l0.4 1.5M542 407 l0.3 2.5M179 155 l0.2 2.9M723 251 l0.4 3.0M877 154 l0.8 1.6M336 134 l0.8 1.7M587 442 l-0.7 2.9M461 324 l0.8 2.9M596 596 l0.9 2.9M580 593 l-1.2 2.1M15 198 l1.0 1.5M761 273 l0.8 1.6M548 359 l0.1 2.8M620 562 l0.9 1.8M302 302 l-1.0 2.2M130 56 l-0.3 2.9M503 334 l0.5 1.7M329 537 l-0.2 2.0M864 486 l-0.8 1.7M73 307 l0.7 1.4M648 276 l-0.1 1.7M669 538 l0.2 1.5M822 380 l-0.1 1.7M835 173 l-1.3 2.6M836 514 l0.3 1.7M487 291 l-0.7 3.0M808 239 l0.8 1.7M235 90 l0.6 2.7M486 260 l0.2 2.5M264 232 l0.8 2.1M414 242 l-0.9 1.5M655 500 l-0.5 2.4M430 369 l-1.2 2.2M368 279 l0.3 2.5M594 254 l-1.6 2.4M340 136 l1.0 2.8M707 376 l-0.9 1.4M716 407 l0.4 1.5M570 329 l0.2 2.9M503 163 l-0.1 2.2M695 417 l1.2 2.3M128 328 l-1.0 2.0"/>
+  <path class="ink mid" stroke-width="0.8" d="M463 323 v-9 h7 v5 h-7 M561 225 v-9 h7 v5 h-7 M379 370 v-9 h7 v5 h-7 M391 222 v-9 h7 v5 h-7 M617 523 v-9 h7 v5 h-7 M668 533 v-9 h7 v5 h-7 M641 230 v-9 h7 v5 h-7 M715 279 v-9 h7 v5 h-7 M366 214 v-9 h7 v5 h-7 M575 368 v-9 h7 v5 h-7 M789 205 v-9 h7 v5 h-7 M506 300 v-9 h7 v5 h-7 M691 367 v-9 h7 v5 h-7 M556 318 v-9 h7 v5 h-7 M503 357 v-9 h7 v5 h-7 M332 365 v-9 h7 v5 h-7 M805 320 v-9 h7 v5 h-7 M788 239 v-9 h7 v5 h-7 M809 476 v-9 h7 v5 h-7 M544 383 v-9 h7 v5 h-7 M851 548 v-9 h7 v5 h-7 M529 258 v-9 h7 v5 h-7 M716 464 v-9 h7 v5 h-7 M776 333 v-9 h7 v5 h-7 M561 351 v-9 h7 v5 h-7 M347 388 v-9 h7 v5 h-7 M373 266 v-9 h7 v5 h-7 M363 551 v-9 h7 v5 h-7 M879 354 v-9 h7 v5 h-7 M533 287 v-9 h7 v5 h-7 M627 493 v-9 h7 v5 h-7 M816 237 v-9 h7 v5 h-7 M363 351 v-9 h7 v5 h-7 M855 547 v-9 h7 v5 h-7 M592 244 v-9 h7 v5 h-7 M844 484 v-9 h7 v5 h-7 M677 484 v-9 h7 v5 h-7 M854 344 v-9 h7 v5 h-7 M391 217 v-9 h7 v5 h-7 M345 245 v-9 h7 v5 h-7 M603 252 v-9 h7 v5 h-7 M354 343 v-9 h7 v5 h-7 M598 234 v-9 h7 v5 h-7 M595 344 v-9 h7 v5 h-7 M719 440 v-9 h7 v5 h-7 M723 515 v-9 h7 v5 h-7 M569 274 v-9 h7 v5 h-7 M755 348 v-9 h7 v5 h-7 M827 558 v-9 h7 v5 h-7 M354 204 v-9 h7 v5 h-7 M330 311 v-9 h7 v5 h-7 M834 308 v-9 h7 v5 h-7 M677 392 v-9 h7 v5 h-7 M682 333 v-9 h7 v5 h-7 M360 370 v-9 h7 v5 h-7 M653 308 v-9 h7 v5 h-7 M745 228 v-9 h7 v5 h-7 M492 262 v-9 h7 v5 h-7 M827 426 v-9 h7 v5 h-7 M633 480 v-9 h7 v5 h-7 M772 316 v-9 h7 v5 h-7 M576 546 v-9 h7 v5 h-7 M836 497 v-9 h7 v5 h-7 M577 500 v-9 h7 v5 h-7 M678 502 v-9 h7 v5 h-7 M667 435 v-9 h7 v5 h-7 "/>
+</svg>
+  <figcaption><span class="art-caption">Netanyahu supporters fill a Tel Aviv road junction beside the highway Saturday night, seen from above.</span> <span class="art-credit">Sketched from a Reuters photograph published by PBS NewsHour</span></figcaption>
+</figure>
+    <div class="columns"><p><span class="drop">T</span>housands of supporters of former Prime Minister Benjamin Netanyahu blocked Tel Aviv&#x27;s main highway Saturday night in the largest protest yet against Prime Minister Gadi Eisenkot&#x27;s government, and police answered stones, fireworks and bonfires with water cannon and stun grenades.</p><p>Police said 43 officers were injured and 45 people arrested, Al Jazeera reported; earlier police counts carried by other outlets were lower. Netanyahu, unseated after the Oct. 27 election, told the crowd by video: &quot;We will fight in the Knesset, in the streets and everywhere for our identity and our very existence.&quot;</p><p>Some protesters chanted &quot;Death to Arabs,&quot; and National Security Minister Yair Golan said attacks on Arab citizens were not protest. Arab parties backed Eisenkot in a Dec. 10 confidence vote from outside the coalition. Netanyahu called another rally for next Saturday, PBS NewsHour reported.</p></div>
+  </div>
+
+  <div class="stat-strip"><div><b>7,301.33</b><span class="stat-label">S&amp;P 500</span><span class="stat-change"><span class="tri up" aria-hidden="true"></span>+1.46%</span></div><div><b>49,574.63</b><span class="stat-label">Dow</span><span class="stat-change"><span class="tri up" aria-hidden="true"></span>+1.23%</span></div><div><b>24,888.18</b><span class="stat-label">Nasdaq</span><span class="stat-change"><span class="tri up" aria-hidden="true"></span>+1.92%</span></div><div><b>$46,352</b><span class="stat-label">Bitcoin</span><span class="stat-change"><span class="tri down" aria-hidden="true"></span>-1.34%</span></div></div>
+  <p class="stats-note">Market data compiled before the opening bell</p>
+
+  <div class="sections" style="--wire-cols: 3">
+  <div class="wire-flow">
+  <section class="sec sec-wire">
+  <div class="section-label">U.S.</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Congress sends college sports overhaul to Trump</div>
+      <p>The Senate gave final approval 71-27 early Sunday to the Protect College Sports Act, which sets national athlete pay rules, limits transfers and caps international players at 20% of a roster.</p><span class="src"><a href="https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/" target="_blank" rel="noopener nofollow">CBS News</a></span>
+    </div><div class="brief">
+      <div class="brief-head">ICE prepares arrests of Somali refugees after Rubio order</div>
+      <p>Two officials told CBS News that ICE asked USCIS for a list of targets after Rubio&#x27;s Friday directive, which could reach about 4,400 refugees without green cards.</p><span class="src"><a href="https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/" target="_blank" rel="noopener nofollow">CBS News</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Ohio Supreme Court upholds ban on care for trans minors</div>
+      <p>The court ruled 6-1 Saturday that the state may bar hormone therapy and puberty blockers for patients under 18, reversing an appeals court. The ACLU called it devastating.</p><span class="src"><a href="https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth" target="_blank" rel="noopener nofollow">PBS NewsHour</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Democrats accuse White House of rushing Israel arms sales</div>
+      <p>Sen. Jeanne Shaheen and Rep. Gregory Meeks objected to about $7B in sales, including 40,000 2,000-pound bombs, notified Friday as Congress left. State said they were fully consulted.</p><span class="src"><a href="https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">World</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Saudi-led coalition says Houthi drone hit Jeddah gas plant</div>
+      <p>A coalition spokesman said a drone struck a liquefied petroleum gas facility Sunday, hours after the Houthis threatened Saudi Red Sea ports. No damage figures were given.</p><span class="src"><a href="https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div><div class="brief">
+      <div class="brief-head">U.S. intelligence ties Russia to Serbia factory blast, report says</div>
+      <p>The New York Times reported, citing officials, that Russian military intelligence was behind the Dec. 12 blast that killed 16. Moscow called the claims unacceptable.</p><span class="src"><a href="https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report" target="_blank" rel="noopener nofollow">Euronews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Seven killed as Hasina supporters clash with Bangladeshi police</div>
+      <p>Security forces opened fire Saturday on Awami League supporters blocking highways in Gopalganj and Madaripur ahead of Hasina&#x27;s planned return from India by Dec. 31.</p><span class="src"><a href="https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Flash flood kills 9 in Ecuador&#x27;s Manabi province</div>
+      <p>Nine died Friday in San Vicente and three in Manta as rescuers searched for the missing; Ecuador counts at least 74 deaths from heavy rains since August.</p><span class="src"><a href="https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding" target="_blank" rel="noopener nofollow">PBS NewsHour</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">Science &amp; Technology</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Weather pushes Ariane 6 launch of MetOp-SG-B1 to Dec. 22</div>
+      <p>ESA said bad weather scrubbed the Dec. 20 attempt from Kourou; the European weather satellite now targets 01:36 CET Tuesday, after a Dec. 17 technical event in the countdown.</p><span class="src"><a href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation" target="_blank" rel="noopener nofollow">ESA</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Japan&#x27;s SLIM lander images rocks that appear to come from moon&#x27;s mantle</div>
+      <p>Papers in Science and Science Advances describe a 3-4 cm olivine fragment near Shioli crater consistent with mantle overturn. No samples were returned to confirm it.</p><span class="src"><a href="https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html" target="_blank" rel="noopener nofollow">Phys.org</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Study says 2020 shipping sulfur cuts warmed more than models showed</div>
+      <p>University of Exeter researchers put the warming effect at 0.19 to 0.41 W/m2, up to four times earlier estimates, in Atmospheric Chemistry and Physics.</p><span class="src"><a href="https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html" target="_blank" rel="noopener nofollow">Phys.org</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Microsoft moves its quantum-safe encryption deadline up to 2027</div>
+      <p>Microsoft now aims to make Windows, Office and other products quantum-safe by the end of 2027, from 2029, after the NSA urged vendors to speed up.</p><span class="src"><a href="https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html" target="_blank" rel="noopener nofollow">CNBC</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">Artificial Intelligence</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Nvidia asks AI cloud firms to vet their customers&#x27; clients</div>
+      <p>Compliance documents seen by CNBC ask neoclouds to screen downstream users under export rules in force since Nov. 19 and report suspected violations. Nvidia declined comment.</p><span class="src"><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html" target="_blank" rel="noopener nofollow">CNBC</a></span>
+    </div><div class="brief">
+      <div class="brief-head">A third of EU firms now use AI, up from 20% a year ago, Eurostat says</div>
+      <p>Denmark and the Netherlands lead at 59%; Romania is lowest at 12%. Only 21% of firms using generative AI say its benefits are already visible.</p><span class="src"><a href="https://www.euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i" target="_blank" rel="noopener nofollow">Euronews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">California law makes big platforms read AI labels from January</div>
+      <p>Under the California AI Transparency Act, large platforms such as Meta must detect and display embedded AI-generation labels from January 2027; camera makers follow in 2028.</p><span class="src"><a href="https://spectrum.ieee.org/california-deepfake-law" target="_blank" rel="noopener nofollow">IEEE Spectrum</a></span>
+    </div></div>
+</section>
+  </div>
+
+  <hr class="rule-anchor">
+
+  <section class="sec sec-wv">
+  <div class="section-label">West Virginia</div>
+  <div class="wv-box">
+    <div class="wv-title">Mountaineer State Notebook</div>
+    
+    <div class="brief">
+      <div class="brief-head">Third of Hope Scholarship school money went to unaccredited schools</div>
+      <p>Of $50M sent to private and microschools in 2025-26, $20M went to unaccredited ones, the WV Center on Budget and Policy said. Treasurer Larry Pack said the data does not tell the whole story.</p><span class="src"><a href="https://www.herald-dispatch.com/news/report-1-3-of-hope-money-going-to-unaccredited-schools-low-national-testing-among-recipients/article_c46476a1-5ed0-4038-8af1-e73968d70b16.html" target="_blank" rel="noopener nofollow">Herald-Dispatch</a></span>
+    </div><div class="brief">
+      <div class="brief-head">WVU wins $5M Energy Department prize for mining engineering</div>
+      <p>The PROSPECT Implementation Prize adds to a $1M planning prize from October and funds an extended reality lab with virtual mines. Phase 2 is expected to open in summer 2027.</p><span class="src"><a href="https://wvmetronews.com/2026/12/19/wvu-awarded-5m-to-build-on-national-leadership-in-mining-engineering-critical-minerals-education/" target="_blank" rel="noopener nofollow">WV MetroNews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Greenbrier County investigates measles in a Ronceverte household</div>
+      <p>The health department said the risk to the wider community is very low. The cases follow two confirmed in Hardy County within the past month.</p><span class="src"><a href="https://wvmetronews.com/2026/12/18/greenbrier-county-health-officials-investigating-measles-in-single-household/" target="_blank" rel="noopener nofollow">WV MetroNews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Wood County delegate-elect drafts ban on government plate readers</div>
+      <p>The incoming 10th District delegate&#x27;s bill would bar state agencies and local police from using automated license plate reader cameras such as Flock. He said they violate the Fourth Amendment.</p><span class="src"><a href="https://www.wtap.com/2026/12/18/wood-county-delegate-elect-plans-bill-ban-government-use-license-plate-readers/" target="_blank" rel="noopener nofollow">WTAP</a></span>
+    </div><div class="wv-block wv-regional">
+      <p class="wv-block-label">Around the State</p>
+      <ul class="roundup"><li><span class="place">Huntington &amp; the Cabell-Mason corridor</span> <span class="folk">(Trav, Justin, Nate and Ian)</span> &mdash; Huntington and Cabell County appealed November&#x27;s opioid ruling for Cencora, the last distributor in their 2017 suit, to the 4th Circuit.<span class="src"><a href="https://www.herald-dispatch.com/news/huntington-cabell-county-file-appeal-in-opioid-lawsuit-against-remaining-distributor/article_f09b7d16-a365-4c05-9609-64754110f29e.html" target="_blank" rel="noopener nofollow">Herald-Dispatch</a></span></li><li><span class="place">Putnam / Kanawha - Charleston</span> <span class="folk">(Nate)</span> &mdash; The Beverage Market in Sissonville rejected the Teamsters&#x27; pre-ratified offer, extending a strike by 49 workers that began May 12.<span class="src"><a href="https://wvmetronews.com/2026/12/18/teamsters-local-175-pre-ratified-contract-proposal-rejected-by-the-beverage-market-strike-to-continue-in-kanawha-county/" target="_blank" rel="noopener nofollow">WV MetroNews</a></span></li><li><span class="place">Summers / Hinton &amp; the New River</span> <span class="folk">(Greg)</span> &mdash; Congress passed a bill naming the New River Gorge park&#x27;s Grandview playground for West Virginia children with cancer; it goes to the president.<span class="src"><a href="https://wvva.com/2026/12/17/congress-passes-bill-rename-new-river-gorge-playground-honor-children-affected-by-cancer/" target="_blank" rel="noopener nofollow">WVVA</a></span></li></ul>
+    </div><div class="wv-block wv-away">
+      <p class="wv-block-label">The Away Desk</p>
+      <ul class="roundup"><li><span class="place">North Bennington, VT</span> <span class="folk">(Wes)</span> &mdash; Shaftsbury&#x27;s Select Board resumes budget hearings Monday on a draft 10.5% above last year after $661,000 in fiscal 2026 overspending.<span class="src"><a href="https://www.benningtonbanner.com/local-news/shaftsbury-budget-discussion-will-continue-at-mondays-select-board-hearing/5702607" target="_blank" rel="noopener nofollow">Bennington Banner</a></span></li></ul>
+    </div><div class="wv-block wv-hotspots">
+      <p class="wv-block-label">Vacation Hotspots</p>
+      <ul class="roundup"><li><span class="place">Webster County &amp; Cowen</span> &mdash; Webster Springs council hired a local lawyer as city attorney on retainer Dec. 8 and gave first reading to three-year terms for elected officials.<span class="src"><a href="https://webconews.com/2026/12/15/webster-council-hires-attorney-gives-shoppers-free-parking/" target="_blank" rel="noopener nofollow">The Webster Echo</a></span></li><li><span class="place">Topsail Island &amp; the coast</span> &mdash; Surf City put an ultraviolet disinfection upgrade at its wastewater plant out to bid Dec. 15, with bids opening Jan. 28.<span class="src"><a href="https://surfcitync.gov/m/newsflash/Home/Detail/1029" target="_blank" rel="noopener nofollow">Town of Surf City</a></span></li></ul>
+    </div>
+  </div>
+</section>
+
+  <section class="sec sec-wire sec-anchor sec-canada">
+  <div class="section-label">Canada</div>
+  <div class="two-col-briefs"><div class="tiers" style="--tier-cols: 3"><div class="tier">
+      <p class="tier-label">Prince George</p>
+      <div class="brief">
+      <div class="brief-head">Williams Lake council disowns mayor&#x27;s letter for drug dealer</div>
+      <p>Council said Mayor Surinderpal Rathor&#x27;s reference letter at the sentencing of a man jailed six years for fentanyl trafficking was neither authorized nor endorsed.</p><span class="src"><a href="https://www.myprincegeorgenow.com/257422/news/rcmp/crime/city-of-williams-lake-distancing-itself-from-mayors-letter-of-support-for-convicted-drug-dealer/" target="_blank" rel="noopener nofollow">My PG Now</a></span>
+    </div>
+    </div><div class="tier">
+      <p class="tier-label">British Columbia</p>
+      <div class="brief">
+      <div class="brief-head">Prince Rupert terminal workers ratify deal ending 12-week strike</div>
+      <p>About 100 ILWU members at Trigon Pacific Terminals approved a six-year contract with 80% support and were due back Sunday. AltaGas put lost trade near $300M.</p><span class="src"><a href="https://ckpgtoday.ca/2026/12/19/trigon-reaches-deal-with-striking-workers-at-prince-rupert-b-c-export-terminal-2/" target="_blank" rel="noopener nofollow">CKPG Today</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Smithers shelter caring for 68 orphaned bear cubs after berry failure</div>
+      <p>Northern Lights Wildlife Shelter said a failed high-elevation berry crop pushed bears into valleys; about 30 of the cubs came from the Kootenays.</p><span class="src"><a href="https://www.myprincegeorgenow.com/257383/news/environment/fish-wildlife/b-c-wildlife-shelter-caring-for-68-orphaned-bear-cubs-after-berry-crop-failure/" target="_blank" rel="noopener nofollow">My PG Now</a></span>
+    </div>
+    </div><div class="tier">
+      <p class="tier-label">Across Canada</p>
+      <div class="brief">
+      <div class="brief-head">Alberta says cyberattack may have exposed 350,000 people&#x27;s data</div>
+      <p>The Dec. 12 breach of a government testing system exposed social insurance and health-care numbers and addresses. Premier Danielle Smith promised credit protection.</p><span class="src"><a href="https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/" target="_blank" rel="noopener nofollow">Global News</a></span>
+    </div>
+    </div></div></div>
+</section>
+  </div>
+
+  <div class="kicker">The Hatsu basho opens Jan. 10 at the Ryogoku Kokugikan in Tokyo; Antonio Guterres&#x27; term at the U.N. ends Dec. 31.</div>
+
+  <div class="footer-note">Compiled from wire reports<span class="sep">&middot;</span><a href="../archive.html">Back issues</a></div>
+
+  <nav class="paper-nav paper-nav-foot" aria-label="Sections, repeated"><a href="../home.html">Home</a><a href="../sportsman/">Sports &amp; Sportsman</a><a href="../weather/">The Weather Claude</a></nav>
+
+</div>
+</body>
+</html>
