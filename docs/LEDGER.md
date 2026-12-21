@@ -8649,3 +8649,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Fisherman's Post report in S&S is the Dec. 14 one (six days old), carried from yesterday rather than re-fetched.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (125). Validator still refuses three-digit `result.score` (Lakers 114-106 not printed).
 - Westvirginiawatch 403, Register-Herald 429; EUMETSAT blocked; IEEE Spectrum page date unconfirmed (shows "7h").
+
+## 2026-12-21 — No. 136 (Times) and No. 126 (Sports & Sportsman)
+
+**Record, 2026-12-21.** `morning_gate.py` printed `GO 2026-12-21: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (80,954 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` four entries; `fetch_fishing.py` four waters, 0 errors; `fetch_standings.py` no MLB rows (offseason). Both papers pushed **5:45** (bafdc39). `WAKE 6:50 AM ET ... INTERIM`; `send_later` set 5:45. Jim's desk `DRAFT OK 2026-12-21: 3452 characters` about 6:05 (no SPC risk; 1 alert, NWS Albany Winter Weather Advisory for Bennington County; Open-Meteo 429/resets left 9 locations without forecasts, briefing says so). `DRAFTED 2026-12-21: pushed` 6:05:18; weather page **6:05** (7838eb0). Interim wake 6:50:24; final wake 6:55:18. `CLAIMED 2026-12-21: by supervisor` 6:55:20; digest `OK ... digest posted to live channel (1036 embed chars, hero, link yes)` at **7:00:01**, message 1584540945276346378. `REFRESH UNCHANGED` 7:08:01. Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-21: posted at 7:15 AM ET by supervisor`. Weather page re-render matched the 6:05 page.
+
+- art: rung 2, `art/2026-12-21-world.svg`, cargo ships and tankers at anchor off Bandar Abbas (landing craft with deck crane, container barge, hazy ridge), sketched from an AFP photograph published by Al Jazeera. Rung 1 refused: the lead's only photos were the OpenAI logo and a face.
+- weather ear: "Monday's forecast, from Jim Claudtore, arrives at 7:15."
+
+### Covered slugs, 2026-12-21
+- lead: openai-eim1-paused (CBS/AP and Euronews; OpenAI's own Sunday post not opened; facts attributed to the company).
+- us: senate-ndaa-fails (56-42, early Sunday), holiday-storm-travel, chip-export-bills-senate (House takes up Monday), frankie-valli-dies.
+- world: hormuz-ships-hit, malaysia-bn-quits-anwar, sudan-nyala-drone-strikes, ecuador-san-vicente-floods (toll 19, moved from Dec. 20).
+- wv: wv-cio-retires-dec-28, foster-care-class-action-kept, college-enrollment-down-2pct, robert-l-bland-jacksons-mill-2027-28. Regional: huntington_cabell barboursville-mall-stabbing-arrest; putnam_kanawha hurricane-hotel-threats-evacuation. No line: mid_ohio_valley, nicholas_webster, summers_new_river. Away: lake-shaftsbury-tree-settlement-40k. Hotspots: cabin webster-deputies-elk-river-plunge; topsail topsail-beach-nature-preserve-meeting-jan-11.
+- bc: artemis-gold-60k-food-programs, golden-avalanche-teen, bc-private-school-student-loans-restored, non-us-exports-up-30pct.
+- scitech: starship-countdown-fuel-leak, china-first-mers-since-2015, crew-13-dragon-port-move, japan-oldest-mammal-relative. ai: nadella-permanent-tax-cyber, artex-46pct-ai-hacking-kits (EIM1 left to the lead).
+- S&S No. 126: Panthers 45-20 Bengals (Carolina clinch NFC South; Bengals still first after Steelers-Ravens 13-13 tie); Giants 21-13 Browns; Spurs beat Pelicans by 13 (score unprintable, validator); WVU women 79-68 UCF; Hatsu banzuke released by JSA Dec. 21 (Onosato, Hoshoryu yokozuna; Kazekeno, Asahifuji debut); Arsenal 3-2 Man United. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 21: Aston Villa at Chelsea 3 p.m. ET; South Carolina State at WVU 7 p.m.; Bucks at Spurs 8 p.m.; House on chip export bills; Shaftsbury budget hearing. Dec. 22: Ariane 6 MetOp-SG-B1 01:36 CET; DEP Monarch hearing; Crew-13 Dragon port move (6:20 a.m. EST); Marshall women at NKU noon; Davidson at Ohio women 1 p.m. Dec. 23: Ohio at Robert Morris, WVU Tech at Marshall, Spurs at Nets. Dec. 25: Spurs at Knicks. Dec. 26: Bournemouth at Tottenham, Liverpool at Hull, Bengals at Colts 4:30 p.m.; WV youth/Q/XS deer Dec. 26-27. Dec. 27: Browns at Ravens. Dec. 28: WV CIO retires. Dec. 31: WV archery closes; black sea bass north of Hatteras closes; Guterres term ends. Jan. 10-24: Hatsu basho. Jan. 11: Topsail Beach special meeting. Jan. 13: Legislature convenes. Jan. 19: Starliner-1 NET.
+
+### Follow-ups and access
+- OpenAI EIM1: watch for the company's full findings and any congressional response.
+- NPR 503; Politico refused; CBC and PG Citizen 403; Ars Technica and Nature unreadable; wowktv/wvnstv article pages 403 (feeds work). Parkersburg News and Sentinel answers 200 again.
+- Open-Meteo still refusing most of Jim's requests (9 of 14 locations missing today); third morning running.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (126). Validator still refuses three-digit `result.score` and the tie case is untested.
