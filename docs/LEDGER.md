@@ -8674,3 +8674,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - NPR 503; Politico refused; CBC and PG Citizen 403; Ars Technica and Nature unreadable; wowktv/wvnstv article pages 403 (feeds work). Parkersburg News and Sentinel answers 200 again.
 - Open-Meteo still refusing most of Jim's requests (9 of 14 locations missing today); third morning running.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (126). Validator still refuses three-digit `result.score` and the tie case is untested.
+
+## 2026-12-22 — No. 137 (Times) and No. 127 (Sports & Sportsman)
+
+**Record, 2026-12-22.** `morning_gate.py` printed `GO 2026-12-22: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (82,625 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` first pass three entries (Nasdaq Yahoo 429), a retry 20 s later got all four; `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows (offseason). Jim's desk `DRAFT OK 2026-12-22: 3593 characters` about 5:38. Both papers pushed **5:41** (18bf1c6). `WAKE 6:46 AM ET ... INTERIM`; `send_later` set 5:41. `DRAFTED 2026-12-22: pushed` and weather page **5:41** (8bf79e1). Interim wake 6:46:30; final wake 6:55:26. `CLAIMED 2026-12-22: by supervisor` 6:55:33; digest `OK ... digest posted to live channel (1027 embed chars, hero, link yes)` at **7:00:01**, message 1584903332806271148. `REFRESH UNCHANGED` 7:08:01. Jim `OK: posted 2 message(s)` at **7:15:03**; `MARKED 2026-12-22: posted at 7:15 AM ET by supervisor`. Weather page re-render matched the 5:41 page.
+
+- art: rung 1, `art/2026-12-22-lead.svg`, the Capitol dome under an overcast sky (columned drum, oval windows, lantern, flag on the lower drum), sketched from a Getty Images photograph published by CBS News. No people.
+- weather ear: "Tuesday's forecast from Jim Claudtore lands at 7:15."
+
+### Covered slugs, 2026-12-22
+- lead: house-passes-chip-export-package-331-0 (Export Controls Modernization Act: Chip Security Act, AI Overwatch Act, MATCH Act; to Trump; China warns of countermeasures; Kennedy says Banking will recall Lutnick).
+- us: buffalo-gunman-federal-hate-crime-verdict (sentencing phase January), doj-sues-houston-ice-cooperation, penn-wharton-social-security-june-2032, seattle-snowstorm-350000-outages.
+- world: irgc-claims-kuwait-patriot-strike, pollard-interim-un-chief, poland-charges-four-russian-arson, south-sudan-jonglei-famine-warning.
+- wv: house-notice-to-auditor-hunt (session Jan. 13), mccuskey-subpoena-suit-dismissed-moot, board-eases-five-county-oversight, wood-county-paz-shell-building-loan. Regional: huntington_cabell route-2-union-ridge-crash-child-killed; putnam_kanawha kanawha-boulevard-23-7m-bid; mid_ohio_valley das-rookhaus-closes-christmas-eve. No line: nicholas_webster, summers_new_river. Away: bennington-trafficker-18-years. Hotspots: cabin webster-eda-senior-housing-engineers; topsail north-topsail-marina-way-dune-fema.
+- bc: tano-tenneh-sunrise-expansion-benefits, duncan-parents-manslaughter, us-clears-16-black-hawks-canada, tsb-a220-software-engine-shutdown.
+- scitech: starship-flight-16-orbit-booster-catch (ship catch planned Tuesday), iss-loop-b-cooling-failure, ariane6-metop-sg-b1-slips-dec-23, cambridge-third-thumb-nature-comms. ai: cdic-ai-hack-deposit-cover (chip export package left to the lead; section ran one brief).
+- S&S No. 127: Aston Villa 2-0 Chelsea (Alysson twice; Joao Gomes sent off); Spurs beat Bucks by 15 (118-103 unprintable, validator); No. 22 WVU 89-64 South Carolina State (eighth straight; appeals court stayed Lorient/Buchanan injunction); Hatsu countdown 19 days. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 22: Marshall women at NKU noon; Davidson at Ohio women 1 p.m.; Starship ship catch attempt; DEP Monarch and Mason data center hearings; Eisenkot-Trump meeting. Dec. 23: Ariane 6 MetOp-SG-B1 01:36 CET (7:36 p.m. EST Dec. 22); Ohio at Robert Morris, WVU Tech at Marshall, Spurs at Nets. Dec. 23-25: NWS Charleston Wind Advisory 1 a.m. Wed to 1 a.m. Thu (Nicholas/Webster); NWS Wilmington Small Craft Advisory 6 a.m. Wed to 6 a.m. Fri. Dec. 25: Spurs at Knicks. Dec. 26: Bournemouth at Tottenham, Liverpool at Hull, Bengals at Colts 4:30 p.m.; WV youth/Q/XS deer Dec. 26-27. Dec. 27: Chelsea at Coventry 9 a.m. ET. Dec. 28: Mason County court reopens at the Board of Education office. Dec. 29: Brighton at Tottenham 2:30 p.m. ET. Dec. 31: Guterres term ends; WV archery/crossbow deer close. Jan. 1: Pollard takes office. Jan. 10: Hatsu basho opens. Jan. 13: Legislature convenes.
+
+### Follow-ups and access
+- Chip export package: watch for Trump's signature and China's countermeasures. ISS cooling loop: spacewalk decision. Buffalo: federal penalty phase in January.
+- Politico refused; NPR 503; CBC B.C. 403; Ars Technica unfetchable; WVVA feed 404; r/Sumo 403; Japan Times sumo 402; JSA English subpages URL errors. Webster Echo nothing newer than Dec. 15.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (127). Validator still refuses three-digit `result.score`.
