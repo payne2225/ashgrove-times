@@ -1437,3 +1437,6 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-17: stat strip ran three entries; S&P 500 dropped on a Yahoo 429.
 - 2026-12-22: AI section ran one brief (the chip export package led the paper instead); kicker says so.
 - 2026-12-22 — S&S: Spurs 118-103 score not printable (validator rejects three-digit scores); brief ran with the margin and no result.
+- 2026-12-23: stat strip ran three entries; Nasdaq dropped on a Yahoo 429 (three fetch passes, a different index refused each time).
+- 2026-12-23: Canada carried two outlets for four briefs (Global News three, CKPG Today one); CBC B.C. 403 and two CTV pages had no body text.
+- 2026-12-23 — S&S: Fisherman's Post feed blocked by Cloudflare; the Dec. 14 report (nine days old) was cited with its age.

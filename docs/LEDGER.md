@@ -8698,3 +8698,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Chip export package: watch for Trump's signature and China's countermeasures. ISS cooling loop: spacewalk decision. Buffalo: federal penalty phase in January.
 - Politico refused; NPR 503; CBC B.C. 403; Ars Technica unfetchable; WVVA feed 404; r/Sumo 403; Japan Times sumo 402; JSA English subpages URL errors. Webster Echo nothing newer than Dec. 15.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (127). Validator still refuses three-digit `result.score`.
+
+## 2026-12-23 — No. 138 (Times) and No. 128 (Sports & Sportsman)
+
+**Record, 2026-12-23.** `morning_gate.py` printed `GO 2026-12-23: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (79,532 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` three passes, each lost a different Yahoo index to 429; the strip ran the third pass (S&P 500, Dow, Bitcoin). `fetch_fishing.py` four waters, 0 errors; `fetch_standings.py` no MLB rows. Both papers pushed **5:42** (fcb6a17). `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42. Jim's desk `DRAFT OK 2026-12-23: 3689 characters` about 5:48 (Marginal 1/5 for Apple Grove/Huntington/Lesage/Point Pleasant/Topsail/Athens; 4 alerts; Open-Meteo throttled the first run, two reruns recovered all). `DRAFTED 2026-12-23: pushed` and weather page **5:49** (ea94a7e). Interim wake 6:47:17; final wake 6:55:24. `CLAIMED 2026-12-23: by supervisor` 6:55:35; digest `OK ... digest posted to live channel (1021 embed chars, hero, link yes)` at **7:00:01**, message 1585265720365940758. `REFRESH UNCHANGED` 7:08:01. Jim `OK: posted 2 message(s)` at **7:15:02**; `MARKED 2026-12-23: posted at 7:15 AM ET by supervisor`. Weather page re-render matched, nothing to commit.
+
+- art: rung 1, `art/2026-12-23-lead.svg`, an empty armchair, a hung zigzag poncho and flat-brimmed hat against an adobe wall, sketched from a Getty Images western still published by PBS NewsHour. Figure, hands and revolver left out. PBS's caption calls it the "Dirty Harry" set; the image looks like a Leone western, so the caption names no film.
+- weather ear: "The weather desk files Wednesday's forecast at 7:15."
+- kicker: corrects No. 137 — Ariane 6 did not fly MetOp-SG-B1 Dec. 23; ESA moved it to January.
+
+### Covered slugs, 2026-12-23
+- lead: clint-eastwood-dies-96 (CBS News, Al Jazeera; PBS/AP third check; film count, children and second mayoral term dropped as disputed).
+- us: trump-signs-farm-bill-mar-a-lago (4 p.m. Wed), dhs-somali-refugees-feb-15-deadline (moved from Dec. 20), red-cross-hq-sale-trump-foundation, cdc-measles-elimination-plan.
+- world: trump-eisenkot-no-immediate-iran-plan (meeting held), russia-strikes-14-dead-before-christmas-truce, kim-nuclear-expansion-2027, peru-puno-mudslide-31.
+- wv: umwa-energy-plan-coal, state-parks-winter-discount-nature, uhc-credit-union-embezzlement-947k. Regional: huntington_cabell mason-courts-reopen-dec-28; putnam_kanawha charleston-traffic-safety-plan; mid_ohio_valley wood-schools-hope-scholarship-fees; summers_new_river hinton-pet-care-fund. No line: nicholas_webster. Away: svsu-fy28-budget-6-1. Hotspots: cabin webster-high-sewer-1-5m; topsail north-topsail-stormwater-199600.
+- bc: ndit-forestry-training-fund, bc-ferries-gale-cancellations, bank-cash-shortages-cyberattack-advice, canadian-blood-services-breach.
+- scitech: starship-double-catch, iss-pump-spacewalks (Dec. 24 and 26), ariane6-metop-sg-b1-january, ryugu-bennu-mercury-origin. ai: mcgill-chatgpt-quebec-election, tesla-autopilot-imam-lawsuit, everwind-diesel-backup-approval.
+- S&S No. 128: Liverpool lose Araujo to a ban for Hull (lead); Richarlison-Trabzonspor verbal (ESPN, sourced report); Chase Brown day-to-day; Marshall women 62-57 at NKU; Ohio women 76-73 Davidson; WVU hires Butch Jones as associate head coach; sumo Saitama Sakae recruits, Hatsu 18 days out. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 23: Trump signs farm bill 4 p.m.; Ohio at Robert Morris, WVU Tech at Marshall, Spurs at Nets; NWS Charleston Wind Advisory to 1 a.m. Thu; storms 7 p.m.-2 a.m. (Jim). Dec. 24: ISS spacewalk 7:30 a.m. EST (Menon, Kutryk); Ukraine three-day truce begins 12:01 a.m. Thursday Moscow time. Dec. 25: Spurs at Knicks. Dec. 26: second ISS spacewalk; Bournemouth at Tottenham, Liverpool at Hull, Bengals at Colts; WV youth/Q/XS deer Dec. 26-27. Dec. 27: Browns at Ravens, Chelsea at Coventry. Dec. 28: Mason County courts reopen at the school board office. Dec. 30: Marshall women at Troy, Kansas at WVU women. Dec. 31: WV archery/crossbow deer close. Jan. 1: crow and night fox open; state parks NATURE discount starts. Early Jan.: Ariane 6 MetOp-SG-B1. Jan. 10: Hatsu basho. Jan. 13: Legislature convenes. Feb. 15: DHS Somali refugee deadline.
+
+### Follow-ups and access
+- Eastwood: funeral/memorial details. Red Cross HQ sale: Democratic challenge. Truce: whether it holds.
+- NPR 503; CBC B.C. 403; Ars Technica refused; Nature login wall; wvpublic, wowktv, wvnstv 403; westvirginiawatch article pages 403; Fisherman's Post Cloudflare; r/Sumo 403; Japan Times paywall after three paragraphs. WebSearch mostly returned 2025 pages; desks worked from outlet homepages.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (128). Validator still refuses three-digit `result.score`.
