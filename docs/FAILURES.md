@@ -1440,3 +1440,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-23: stat strip ran three entries; Nasdaq dropped on a Yahoo 429 (three fetch passes, a different index refused each time).
 - 2026-12-23: Canada carried two outlets for four briefs (Global News three, CKPG Today one); CBC B.C. 403 and two CTV pages had no body text.
 - 2026-12-23 — S&S: Fisherman's Post feed blocked by Cloudflare; the Dec. 14 report (nine days old) was cited with its age.
+- 2026-12-24: stat strip ran two entries (Nasdaq, Bitcoin); S&P 500 and Dow lost to Yahoo 429 across four fetch passes.
+- 2026-12-24: AI section carried two outlets for three briefs (Tech Xplore two, Global News one).
+- 2026-12-24 — S&S: Marshall men 105-60 not printable as a result (three-digit score); brief ran with the margin. Fisherman's Post 403; Topsail species lines ran the reference file's December pattern, labeled.
+- 2026-12-24 — Jim: Open-Meteo throttled the desk (429s, tunnel resets); Topsail Beach and Mason County Fairgrounds forecasts unrecovered after seven runs. Briefing said so for Topsail; fairgrounds not printed.

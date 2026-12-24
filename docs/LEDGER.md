@@ -8723,3 +8723,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Eastwood: funeral/memorial details. Red Cross HQ sale: Democratic challenge. Truce: whether it holds.
 - NPR 503; CBC B.C. 403; Ars Technica refused; Nature login wall; wvpublic, wowktv, wvnstv 403; westvirginiawatch article pages 403; Fisherman's Post Cloudflare; r/Sumo 403; Japan Times paywall after three paragraphs. WebSearch mostly returned 2025 pages; desks worked from outlet homepages.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (128). Validator still refuses three-digit `result.score`.
+
+## 2026-12-24 — No. 139 (Times) and No. 129 (Sports & Sportsman)
+
+**Record, 2026-12-24.** `morning_gate.py` printed `GO 2026-12-24: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (80,666 bytes). Jim's desk spawned 5:34; Sports desk and three research desks (lead/U.S./World; WV notebook; Canada/Sci-Tech/AI) right after. `fetch_stats.py` four passes, Yahoo 429 on S&P 500 and Dow throughout; strip ran Nasdaq and Bitcoin. `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:42** (c1e565d). `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:43; interim wake arrived 6:47, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-24: 3512 characters` about 6:06 (Open-Meteo throttling cost ~30 min); `DRAFTED` and weather page **6:07**. Wake 6:55: `CLAIMED`; digest **7:00:01** (message 1585628108562628689, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-24: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-24-lead.svg`, a container ship and crane boom under a U.S. flag (Port of Oakland 2025 file photo), sketched from a Reuters photograph published by France 24. No people.
+- weather ear: "Christmas Eve weather from Jim Claudtore follows at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-24
+- lead: us-china-trade-truce-extended-to-july-10 (Busan Agreement renewed; Beijing warns of countermeasures over chip export bill; White House silent on signing). CBS News, Al Jazeera, France 24.
+- us: judge-pauses-somali-refugee-removal-jan-8, holiday-storm-flight-delays, ice-fires-biddeford-shooting-officer, uae-investors-exit-world-liberty.
+- world: iran-four-tankers-mines-hormuz (Iran's unverified count 11), europe-backs-ukraine-truce-to-jan-8, malaysia-king-orders-ministers-stay, kenya-ebola-over.
+- wv: grady-removed-senate-education-chair, fema-spanishburg-elementary-move-30m, monarch-data-center-trestle-collapse, turnpike-1-4-million-tolls. Regional: huntington_cabell district-3-seat-filled; putnam_kanawha coliseum-rhino-staging-iatse; mid_ohio_valley wvup-cybersecurity-incident. No line: nicholas_webster, summers_new_river. Away: shaftsbury-cole-hall-committee. Hotspots: cabin webster-cvb-director-search; topsail surf-city-uv-wastewater-bid (due Jan. 28).
+- bc: canfor-carrier-pg-tenure-20m, avalanche-canada-special-warning-dec-28, bc-birth-alerts-66m-settlement, alberta-breach-350000.
+- scitech: curiosity-longest-mars-surface-mission, er2001-huntingtons-nejm-evidence, pacific-coast-king-tides-grl, usda-screwworm-douglas-az. ai: metr-anthropic-agents-cheating, bank-of-canada-ai-hiring, cornell-agents-unsafe-after-errors.
+- S&S No. 129: Palmer home burgled during Villa loss (lead); Liverpool injuries before Hull; De Zerbi on penalties; Marshall men by 45 over WVU Tech; Ohio men 92-74 at Robert Morris; Spurs 94-90 Nets; USMNT hires Roberto Martinez (three days late, labeled). Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates. Sumo: Kazekeno and Asahifuji makuuchi debut interviews; Hatsu Jan. 10-24, 17 days out.
+
+### Forward-dated
+- Dec. 25: Spurs at Knicks. Dec. 26: second ISS spacewalk; Bournemouth at Tottenham, Liverpool at Hull, Bengals at Colts; WV youth/Q/XS deer Dec. 26-27. Dec. 27: Browns at Ravens, Chelsea at Coventry. Dec. 28: Mason County courts reopen at the school board office. Dec. 29: Ohio Wesleyan at Ohio women noon ET (corrects 1 p.m.). Dec. 30: Liverpool at Aston Villa and Chelsea at Ipswich 3:15 p.m. ET; Marshall women at Troy. Dec. 31: WV archery/crossbow deer, bear, boar close; NC black sea bass north of Hatteras closes. Jan. 8: Ukraine truce extension proposal; Somali removal pause through at least Jan. 8. Jan. 10: Hatsu basho opens. Jan. 13: WV legislative session. July 10: U.S.-China tariff truce runs out.
+
+### Follow-ups and access
+- Chip export bill: signature or veto, and China's response. Hormuz mines: independent count. Malaysia cabinet. WVUP cyber incident.
+- Politico refused; NPR 503; Vancouver Sun unfetchable; Fisherman's Post 403; r/Sumo 403; Open-Meteo throttled Jim's desk. Yahoo 429 on S&P/Dow.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (129). Validator still refuses three-digit `result.score`.
