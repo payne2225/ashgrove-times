@@ -1444,3 +1444,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-24: AI section carried two outlets for three briefs (Tech Xplore two, Global News one).
 - 2026-12-24 — S&S: Marshall men 105-60 not printable as a result (three-digit score); brief ran with the margin. Fisherman's Post 403; Topsail species lines ran the reference file's December pattern, labeled.
 - 2026-12-24 — Jim: Open-Meteo throttled the desk (429s, tunnel resets); Topsail Beach and Mason County Fairgrounds forecasts unrecovered after seven runs. Briefing said so for Topsail; fairgrounds not printed.
+- 2026-12-25: stat strip ran three entries (Dow, Nasdaq, Bitcoin); S&P 500 lost to Yahoo 429.
+- 2026-12-25: Phys.org and Medical Xpress 429; wvpublic.org and wowktv.com 403; MetroNews homepage bot check (RSS worked).
+- 2026-12-25 — S&S: Fisherman's Post 403 and r/Sumo 403; Topsail species lines ran the reference file's December pattern, labeled. MLB standings fetch still no rows.
+- 2026-12-25 — Jim: Open-Meteo throttled the desk again; apple_grove and cowen recovered on retries.

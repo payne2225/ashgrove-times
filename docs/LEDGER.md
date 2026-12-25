@@ -8747,3 +8747,26 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Chip export bill: signature or veto, and China's response. Hormuz mines: independent count. Malaysia cabinet. WVUP cyber incident.
 - Politico refused; NPR 503; Vancouver Sun unfetchable; Fisherman's Post 403; r/Sumo 403; Open-Meteo throttled Jim's desk. Yahoo 429 on S&P/Dow.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (129). Validator still refuses three-digit `result.score`.
+
+## 2026-12-25 — No. 140 (Times) and No. 130 (Sports & Sportsman)
+
+**Record, 2026-12-25.** `morning_gate.py` printed `GO 2026-12-25: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (80,858 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. `fetch_stats.py` Yahoo 429 on S&P 500; strip ran Dow, Nasdaq, Bitcoin. `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:43** (a42ff3c); dated page 200 by 5:45. `WAKE 6:48 AM ET ... INTERIM`; `send_later` set 5:43; interim wake arrived 6:48, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-25: 3494 characters` at 5:48; `DRAFTED` and weather page **5:48** (aad9918). Wake 6:55: `CLAIMED`; digest **7:00:01** (message 1585990496726028348, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-25: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 4, `art/2026-12-25-wv.svg`, the I-64 Fort Hill Bridge arch over the Kanawha, sketched from a Herald-Dispatch photograph; placement wv beside the Fort Hill regional line. Lead photo (container ship) skipped as a near-repeat of Dec. 24's drawing.
+- weather ear: "Jim Claudtore's Christmas Day forecast follows at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-25
+- lead: trump-will-sign-chip-export-bill-china-countermeasures (said Christmas Eve he will sign; China embassy vows countermeasures). CBS News, Al Jazeera.
+- us: pentagon-planes-deportation-flights-800-hours, holiday-storm-749-cancellations-195000-outages, diesel-below-5-first-since-july, trump-cuba-decision-couple-weeks.
+- world: kinshasa-floods-115-dead, hasina-return-by-saturday, pope-leo-christmas-night-mass, peru-carabaya-landslide-64.
+- wv: rucker-returns-senate-education-chair, leer-mine-14-latent-tb, justice-son-fight-eight-figure-payments, ag-hemp-permits-continue. Regional: huntington_cabell mason-courthouse-closed-12-24-months; putnam_kanawha fort-hill-bridge-rehab-dec-30; mid_ohio_valley wood-library-clevenger-succeeds-raitz. No line: nicholas_webster, summers_new_river. Away: bennington-community-market-closes (Pownal Route 7 death not run). Hotspots: cabin camden-on-gauley-audit-incomplete; topsail surf-city-christmas-eve-flooding.
+- bc: pg-rcmp-52-arrests-retail-blitz, eastgate-water-main-jan-4-repair, yvr-air-canada-air-nz-wingtip, old-montreal-fire-landlord-sues-airbnb.
+- scitech: iss-spacewalk-stuck-clamp-next-dec-27, hubble-ds-tuc-ab-magnetic-siphoning, osiris-apex-earth-ocean-glint, cmaj-long-covid-guidelines. ai: uk-employment-tribunal-ai-guidance, altman-federal-ai-agency-post (GPT-4o persuasion study dropped: ScienceDaily-only).
+- S&S No. 130: Chelsea extend Penders to 2033 (lead); Richarlison sold to Trabzonspor effective Jan. 1; Bengals injury report; Browns-Ravens preview; Spurs at Knicks noon ET without Fox and Johnson. No followed-team results Dec. 24. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. Sumo: JSA 2027 spring tour; Hatsu Jan. 10-24, 16 days out.
+
+### Forward-dated
+- Dec. 26: Bournemouth at Tottenham, Liverpool at Hull, Bengals at Colts; WV youth/Q/XS deer Dec. 26-27; Hasina return planned by Saturday night. Dec. 27: ISS spacewalk 103 NET 7:30 a.m. EST (supersedes Dec. 26); Browns at Ravens, Chelsea at Coventry. Dec. 30: Fort Hill Bridge rehab starts (three ramps close). Dec. 31: Ravens at Bengals 8:15 p.m. ET; WV archery/crossbow closes; NC black sea bass north of Hatteras closes. Jan. 2: WV quail/pheasant close. Jan. 4-5: Eastgate water main repair. Jan. 10: Hatsu basho opens. Jan. 13: WV legislative session.
+
+### Follow-ups and access
+- Chip export bill: actual signature. Cuba decision. Kinshasa and Peru tolls. Spurs-Knicks result runs tomorrow.
+- Yahoo 429 on S&P; Phys.org/Medical Xpress 429; wvpublic/wowktv 403; Fisherman's Post and r/Sumo 403; Open-Meteo throttled Jim's desk.
