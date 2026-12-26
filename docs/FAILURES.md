@@ -1448,3 +1448,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-25: Phys.org and Medical Xpress 429; wvpublic.org and wowktv.com 403; MetroNews homepage bot check (RSS worked).
 - 2026-12-25 — S&S: Fisherman's Post 403 and r/Sumo 403; Topsail species lines ran the reference file's December pattern, labeled. MLB standings fetch still no rows.
 - 2026-12-25 — Jim: Open-Meteo throttled the desk again; apple_grove and cowen recovered on retries.
+- 2026-12-26: stat strip ran two entries (S&P 500, Dow); Nasdaq lost to Yahoo 429 and Bitcoin to CoinGecko 429 on the retry.
+- 2026-12-26: thin day; Topsail hotspot ran a Dec. 23 judicial appointment (every newer town-site item already run). Cut for proportion: Tyler County crash brief, NRG site-steward line, Kamloops brief, Rhinorinse recall. No stripped URLs.
+- 2026-12-26: NPR 503; Politico refused; coastalreview.org 403; Prince George Citizen, Globe and Mail, Nature, APS unfetchable.
+- 2026-12-26 — Jim: Open-Meteo throttled five locations on first fetch; all recovered after a 120 s wait.

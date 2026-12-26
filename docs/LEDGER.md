@@ -8770,3 +8770,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 ### Follow-ups and access
 - Chip export bill: actual signature. Cuba decision. Kinshasa and Peru tolls. Spurs-Knicks result runs tomorrow.
 - Yahoo 429 on S&P; Phys.org/Medical Xpress 429; wvpublic/wowktv 403; Fisherman's Post and r/Sumo 403; Open-Meteo throttled Jim's desk.
+
+## 2026-12-26 — No. 141 (Times) and No. 131 (Sports & Sportsman)
+
+**Record, 2026-12-26.** `morning_gate.py` printed `GO 2026-12-26: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (76,248 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. `fetch_stats.py` first pass Yahoo 429 on S&P 500; a retry at 5:40 got S&P 500 and Dow but 429s on Nasdaq and CoinGecko, so the strip ran S&P 500 and Dow. `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:44** (85eec08). `WAKE 6:49 AM ET ... INTERIM`; `send_later` set 5:44; interim wake arrived 6:49, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-26: 3357 characters` about 5:44 (Open-Meteo throttled five locations on the first fetch, recovered after a 120 s wait); `DRAFTED` and weather page **5:44**. Wake 6:55: `CLAIMED`; digest **7:00:02** (message 1586352887326445781, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-26: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-26-lead.svg`, a Kyiv apartment block with boarded and blown-out windows and stacked boards out front, sketched from an AFP photograph published by France 24. Figures shown as outlines only, no faces.
+- weather ear: "Saturday's forecast from the weather desk follows at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-26
+- lead: russia-strikes-kyiv-christmas-truce-ends (1 killed, 13 wounded, water cut to the left bank; Kremlin says no concrete extension proposals; New Year's Eve and Orthodox Christmas pauses planned). France 24, CBS News.
+- us: us-warship-off-cuba-faa-reroutes-flights, holiday-storm-georgia-emergency-flooding, judge-ice-seattle-airport-arrest-ruling, endangered-species-rule-wildlife-officials-emails.
+- world: boko-haram-kills-56-chad-soldiers, brazil-retirement-home-fire-porto-belo, new-zealand-west-melton-wildfire, northern-cyprus-pro-reunification-government.
+- wv: wv-psychiatric-hospital-rfps (award early Jan.), wv-ski-season-latest-since-1974, philippi-backup-reservoir. Regional: huntington_cabell wayne-teen-crash-millers-fork; putnam_kanawha charleston-christmas-shooting; mid_ohio_valley parkersburg-catholic-campus-ahead. No line: nicholas_webster, summers_new_river (NRG site-steward line written and cut). Cut: tyler-county-route-2-crash. Away: bennington-fy28-budget-select-board. Hotspots: cabin diana-school-demolition-funding; topsail pender-chief-district-judge-mckee (thin).
+- bc: pg-rcmp-rappel-retires-riddle-interim, bc-coastal-flooding-warnings, carney-condemns-kh101-finland, inuvik-base-5b-tender. Cut: kamloops-suspicious-death.
+- scitech: iss-spacewalk-sunday-kutryk-record, chimps-spare-friends-food, alpha-beta-decay-prl. Cut: rhinorinse-recall. ai: dutch-court-bans-meta-glasses, science-chatbots-drop-advice-pushback, claude-dwarf-planet-2010-wd81.
+- S&S No. 131: Wembanyama 41, Spurs 93-91 Knicks (lead); Solanke confidence before Bournemouth; Bengals clinch path; Judkins back for Browns; Bills 24-20 at Broncos; 76ers beat Lakers by 22 (three-digit score, no `result`). Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. Sumo: Hatsu sold out, Jan. 10-24, 15 days out.
+
+### Forward-dated
+- Dec. 26: Bournemouth at Tottenham 10 a.m., Liverpool at Hull 12:30 p.m., Bengals at Colts 4:30 p.m. ET; FAA Florida reroute to 9 p.m.; Hasina return. Dec. 27: ISS spacewalk 7:30 a.m. ET; Chelsea at Coventry 9 a.m.; Browns at Ravens 1 p.m.; Hawks at Spurs. Dec. 28: Bennington FY28 budget to Select Board. Dec. 29: Brighton at Tottenham. Dec. 30: Fort Hill Bridge rehab starts; Liverpool at Villa, Chelsea at Ipswich 3:15 p.m. Dec. 31: Ravens at Bengals 8:15 p.m.; WV archery/crossbow close; NC black sea bass north of Hatteras closes; New Year's Eve Ukraine pause. Jan. 1: WV crow/night fox open. Jan. 4: Tamarack data center DEP hearing (comments to Jan. 14). Jan. 7: Orthodox Christmas pause. Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan. 18: Meta Dutch fines begin. Early Jan.: WV psychiatric hospital award.
+
+### Follow-ups and access
+- Kyiv: damage, water restoration, whether the New Year's pause holds. Cuba warship/FAA. Chip export bill still unsigned per Dec. 25 coverage. Hasina arrival.
+- NPR 503; Politico refused; coastalreview.org 403; Prince George Citizen, Globe and Mail, EurekAlert, Science.org, Nature, APS unfetchable; Yahoo/CoinGecko 429; Open-Meteo throttled Jim's desk. Search index had nothing dated Dec. 26; desks worked from homepages.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (131). Validator still refuses three-digit `result.score`.
