@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-27T05:34:21-05:00",
+  "date": "2026-12-27",
+  "williams": {
+    "water": "Williams River (Cowen)",
+    "gauge": "Williams River at Dyer",
+    "site": "03186500",
+    "discharge_cfs": 473.0,
+    "discharge_cfs_at": "2026-12-27T03:15:00.000-05:00",
+    "discharge_cfs_24h_ago": 1120.0,
+    "discharge_cfs_trend": "falling",
+    "stage_ft": 2.85,
+    "stage_ft_at": "2026-12-27T03:15:00.000-05:00",
+    "stage_ft_24h_ago": 3.95,
+    "stage_ft_trend": "falling",
+    "read": "473 cfs - pushy. Wadeable at the edges, not across."
+  },
+  "ohio": [
+    {
+      "water": "Ohio River at Point Pleasant",
+      "site": "03201500",
+      "note": "14 miles above R.C. Byrd Locks and Dam — the pool side",
+      "stage_ft": 25.72,
+      "stage_ft_at": "2026-12-27T04:00:00.000-05:00",
+      "stage_ft_24h_ago": 25.07,
+      "stage_ft_trend": "rising",
+      "read": "25.7 ft and rising — normal pool. Ordinary bank access."
+    },
+    {
+      "water": "Ohio River at Huntington",
+      "site": "03206000",
+      "note": "below R.C. Byrd Locks and Dam",
+      "stage_ft": 28.59,
+      "stage_ft_at": "2026-12-27T03:00:00.000-05:00",
+      "stage_ft_24h_ago": 27.61,
+      "stage_ft_trend": "rising",
+      "read": "28.6 ft and rising — up and pushing. Expect colour and current; fish the slack behind anything solid."
+    }
+  ],
+  "topsail": {
+    "water": "Topsail Beach (surf and sound)",
+    "tides": [
+      {
+        "station": "Hampstead",
+        "station_id": "8657813",
+        "side": "sound",
+        "note": "inside the ICWW/Topsail Sound, about on par with where the crew fishes two nautical miles north of New Topsail Inlet",
+        "events": [
+          {
+            "type": "low",
+            "time_local": "4:36 AM",
+            "height_ft": -0.7
+          },
+          {
+            "type": "high",
+            "time_local": "10:49 AM",
+            "height_ft": 4.0
+          },
+          {
+            "type": "low",
+            "time_local": "5:27 PM",
+            "height_ft": -0.4
+          },
+          {
+            "type": "high",
+            "time_local": "11:10 PM",
+            "height_ft": 3.2
+          }
+        ]
+      },
+      {
+        "station": "Ocean City Beach pier",
+        "station_id": "8657419",
+        "side": "ocean",
+        "note": "oceanfront, 11 mi along the open coast - the surf read, and it runs well ahead of the sound",
+        "events": [
+          {
+            "type": "low",
+            "time_local": "3:09 AM",
+            "height_ft": -0.7
+          },
+          {
+            "type": "high",
+            "time_local": "9:43 AM",
+            "height_ft": 5.4
+          },
+          {
+            "type": "low",
+            "time_local": "4:06 PM",
+            "height_ft": -0.5
+          },
+          {
+            "type": "high",
+            "time_local": "10:11 PM",
+            "height_ft": 4.1
+          }
+        ]
+      }
+    ],
+    "moon": {
+      "phase": "waning gibbous",
+      "illumination_pct": 89,
+      "age_days": 18.0
+    },
+    "water_temp": {
+      "water_temp_f": 53.6,
+      "observed_at": "2026-12-27 05:24",
+      "station": "Beaufort",
+      "miles_away": 60,
+      "bearing": "up the coast"
+    },
+    "read": "Fish the moving water either side of high at 10:49 AM and 11:10 PM in the sound."
+  },
+  "errors": []
+}
