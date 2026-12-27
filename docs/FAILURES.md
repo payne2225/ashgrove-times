@@ -1452,3 +1452,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-26: thin day; Topsail hotspot ran a Dec. 23 judicial appointment (every newer town-site item already run). Cut for proportion: Tyler County crash brief, NRG site-steward line, Kamloops brief, Rhinorinse recall. No stripped URLs.
 - 2026-12-26: NPR 503; Politico refused; coastalreview.org 403; Prince George Citizen, Globe and Mail, Nature, APS unfetchable.
 - 2026-12-26 — Jim: Open-Meteo throttled five locations on first fetch; all recovered after a 120 s wait.
+- 2026-12-27: stat strip ran two entries (S&P 500, Bitcoin); Dow and Nasdaq lost to Yahoo 429 on the 5:39 retry after the first pass lost the S&P 500.
+- 2026-12-27: thin hotspot: Topsail ran a Dec. 23 WWAY whale sighting (newer town-site items already run). Cut: Town Center vacancy-tax brief (WV Watch canonical URL could not be opened). No stripped URLs.
+- 2026-12-27: France24, NPR, Politico 403; CBC 403 (cbc.ca and CBC B.C.); Prince George Citizen 403; Nature 503; CNN 451 to the Canada desk; Japan Times 402; Fisherman's Post 403; westvirginiawatch.com article pages 403.
+- 2026-12-27 — Jim: Open-Meteo throttled the desk (429s, resets); Parkersburg recovered on the fifth run.

@@ -8794,3 +8794,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Kyiv: damage, water restoration, whether the New Year's pause holds. Cuba warship/FAA. Chip export bill still unsigned per Dec. 25 coverage. Hasina arrival.
 - NPR 503; Politico refused; coastalreview.org 403; Prince George Citizen, Globe and Mail, EurekAlert, Science.org, Nature, APS unfetchable; Yahoo/CoinGecko 429; Open-Meteo throttled Jim's desk. Search index had nothing dated Dec. 26; desks worked from homepages.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (131). Validator still refuses three-digit `result.score`.
+
+## 2026-12-27 — No. 142 (Times) and No. 132 (Sports & Sportsman)
+
+**Record, 2026-12-27.** `morning_gate.py` printed `GO 2026-12-27: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (75,746 bytes). Jim's desk spawned 5:33; Sports desk and three research desks right after. `fetch_stats.py` first pass Yahoo 429 on S&P 500; a 5:39 retry got S&P 500 and Bitcoin but 429s on Dow and Nasdaq, so the strip ran S&P 500 and Bitcoin. `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:43** (71603fd). `WAKE 6:48 AM ET ... INTERIM`; `send_later` set 5:43; interim wake arrived 6:48, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-27: 3591 characters` at 5:59 (Open-Meteo throttled; Parkersburg back on run 5); `DRAFTED` and weather page **5:59** (c3e7616). Wake 6:55: `CLAIMED`; digest **7:00:04** (message 1586715272365088850, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-27: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-27-lead.svg`, the blown-open middle floor of the Dohet al-Hoss apartment building with two rescue workers as outlines (no faces) and stacked air-conditioner units, sketched from a Reuters photograph published by Al Jazeera.
+- weather ear: "The Sunday forecast from Jim Claudtore lands at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-27
+- lead: israel-kills-hezbollah-chief-of-staff-abu-issa-beirut (Hezbollah confirms; 3 killed, 2 wounded per Lebanese health ministry via Euronews; airport sit-in suspended for funeral; MEA canceled 36 flights). Al Jazeera, Euronews, CBS, PBS. Al Jazeera names him Mohammad Ali Sharaf (Hajj Abu Issa); paper used the IDF's name.
+- us: bipartisan-lawmakers-warn-trump-cuba-strike, noreaster-14-states-60-million-monday, st-petersburg-stabbing-four-dead-haight-charged, hemp-ban-layoffs-225000-jobs.
+- world: zelenskyy-warns-massive-attack-before-new-year, hasina-return-monday-faridpur-15000, nigeria-bauchi-stampede-20-women, ecuador-el-nino-floods-17-dead.
+- wv: rose-energy-outlook-coal-gas-grow-together, nscale-monarch-paused-25m-state-loan, special-ed-funding-gap-190m. Regional: putnam_kanawha amandaville-rollover-wheel-grab-arrest; nicholas_webster mount-nebo-fatal-house-fire. No line: huntington_cabell, mid_ohio_valley, summers_new_river. Cut: town-center-vacancy-tax-bill. Away: act-250-sv-college-resort-member-resigns. Hotspots: cabin webster-pit-homeless-count-jan-27-28; topsail surf-city-whale-sighting (thin).
+- bc: northern-health-nursing-vacancy-under-17 (prince_george), bc-coast-storm-15000-outages, nelson-skalbania-dies-88 (bc), rogers-breach-on-nb-nl (canada).
+- scitech: ketamine-long-covid-sci-reports, endurance-energy-subsea-geothermal-16kw (company claim), prep-underused-south-jama. ai: ottawa-cohere-1-6b-investment, korea-customs-ai-hack-860000, hellofresh-ai-breach. ISS spacewalk 103 skipped (no new development at 5:40).
+- S&S No. 132: Bengals 41-23 at Colts, AFC North lead (lead); Tottenham 1-0 Bournemouth (Maddison); Liverpool 1-1 at Hull; Man City 2-1 at Newcastle; Brighton 4-0 at Fulham; Hatsu countdown 14 days, sold out. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. Topsail ran the December seasonal pattern (Fisherman's Post 403).
+
+### Forward-dated
+- Dec. 27: Chelsea at Coventry 9 a.m., Browns at Ravens 1 p.m., Hawks at Spurs 7 p.m.; ISS spacewalk 7:30 a.m.; Serbia presidential vote; last day WV youth/Q/XS deer. Dec. 27-28: NC small craft advisory and gale warning. Dec. 28: Hasina return by land from India; nor'easter Monday; Bennington FY28 budget to Select Board. Dec. 29: Brighton at Tottenham 2:30 p.m., Spurs at Memphis 8 p.m. Dec. 30: Fort Hill Bridge rehab starts; Liverpool at Villa, Chelsea at Ipswich 3:15 p.m. Dec. 31: Ravens at Bengals 8:15 p.m.; WV archery/crossbow close; NC black sea bass north of Hatteras closes. Dec. 31-Jan. 2: Ukraine New Year truce. Jan. 1: WV crow/night fox open. Jan. 2: WV quail/pheasant close; Coventry at Liverpool 10 a.m.; WVU men at Kansas 1:30 p.m. Jan. 3: Newcastle at Chelsea 9 a.m., Tottenham at Man City 11:30 a.m., Colts at Browns 1 p.m., Spurs at Minnesota 7 p.m. Jan. 4: Tamarack DEP hearing; Putnam pipeline stormwater comments due 5 p.m. Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan. 18: Meta Dutch fines begin. Jan. 27-28: Webster point-in-time count.
+
+### Follow-ups and access
+- Hezbollah/Iran retaliation; Cuba strike decision; Kyiv before the New Year pause; Hasina arrival Monday; chip export bill still unsigned; ISS spacewalk outcome.
+- France24, NPR, Politico 403; CBC 403; PG Citizen 403; Nature 503; Japan Times 402; Fisherman's Post 403; WV Watch article pages 403; Yahoo 429; Open-Meteo throttled Jim's desk.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (132).
