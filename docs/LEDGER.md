@@ -8818,3 +8818,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Hezbollah/Iran retaliation; Cuba strike decision; Kyiv before the New Year pause; Hasina arrival Monday; chip export bill still unsigned; ISS spacewalk outcome.
 - France24, NPR, Politico 403; CBC 403; PG Citizen 403; Nature 503; Japan Times 402; Fisherman's Post 403; WV Watch article pages 403; Yahoo 429; Open-Meteo throttled Jim's desk.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (132).
+
+## 2026-12-28 — No. 143 (Times) and No. 133 (Sports & Sportsman)
+
+**Record, 2026-12-28.** `morning_gate.py` printed `GO 2026-12-28: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (79,082 bytes). Jim's desk spawned 5:33; Sports desk and two research desks right after. `fetch_stats.py` lost Dow and Nasdaq to Yahoo 429, so the strip ran S&P 500 and Bitcoin. `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:42**. `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42; interim wake arrived 6:47, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-28: 3695 characters` about 5:52 (Open-Meteo 429 and a reset, recovered on retry); `DRAFTED` and weather page **5:53**. Wake 6:55: `CLAIMED`; digest **7:00:01** (message 1587077659907719282, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-28: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-28-lead.svg`, the Havana naval shipyard waterfront with its dockside crane, moored vessels and quay, sketched from a Getty Images photograph published by CBS News.
+- weather ear: "The weather desk files Monday's forecast at 7:15." Kicker: West Virginia was quiet over the holiday weekend.
+
+### Covered slugs, 2026-12-28
+- lead: us-strikes-havana-naval-shipyard-drones (F-35s, 2 a.m. ET, four warehouse units, 32 guided bombs per Trump to Fox; no casualties reported; Cuba says violation of international law; officials say limited, no more planned). CBS News, Al Jazeera, PBS, Euronews, France24.
+- us: noreaster-i95-nj-emergency-21-counties, chip-export-bill-law-without-signature, trump-somalia-remittance-ban-eo, san-joaquin-sikh-temple-shooting-6-hurt.
+- world: serbia-saicic-wins-presidency-84-75, hasina-refused-entry-try-next-month, congo-ebola-14001-cases-7066-deaths, beirut-madi-three-blasts-factory-claim.
+- wv: wv-voter-data-4th-circuit-march-16-19, welch-man-charged-drug-delivery-death. Regional: huntington_cabell council-last-2026-meeting-vape-zoning; putnam_kanawha red-house-kanawha-mfg-plant-500k-roof. No line: mid_ohio_valley, nicholas_webster, summers_new_river. Away: shaftsbury-reserve-funds-march-ballot. Hotspots: topsail ntb-north-end-beach-rebuild-40m-2027. No cabin line (Webster Echo items through Dec. 22 already run).
+- bc: cariboo-chilcotin-sd27-attendance (prince_george), haida-gwaii-balance-rock-topples (bc), ev-rebates-460m-sales-11pct (canada). Cut: bob-rae-cuba (predated the strike).
+- scitech: iss-spacewalk-pump-swap-dec-27 (third walk Dec. 29), triceratops-willard-13-tonne. Ebola moved to World. ai: singapore-charges-megaspeed-576-servers (adjourned to Feb. 22), sickkids-ai-er-stays (claim by HeroAI founder).
+- S&S No. 133: Chelsea 3-1 at Coventry, Joao Pedro hat trick (lead); Browns lose 23-20 OT at Baltimore; Bengals lead AFC North by 1.5 after Steelers lose to Carolina; Marshall 41-24 over Central Michigan in 68 Ventures Bowl (Dec. 26); Spurs 132-96 Hawks without Wembanyama; Arsenal 1-1 at Palace; Hatsu countdown 13 days. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 28: Huntington council meeting. Dec. 29: Brighton at Tottenham 2:30 p.m., Spurs at Memphis 8 p.m.; ISS third spacewalk. Dec. 30: Liverpool at Villa, Chelsea at Ipswich 3:15 p.m.; Fort Hill Bridge rehab. Dec. 31: Ravens at Bengals 8:15 p.m.; WV archery/crossbow close; NC black sea bass north of Hatteras closes. Dec. 31-Jan. 2: Ukraine New Year truce. Jan. 1: WV crow/night fox open; chip export act takes effect. Jan. 2: WV quail/pheasant close; Ohio vs. North Dakota State, Arizona Bowl 4:30 p.m. Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan.: Hasina says she will try again. Feb. 22: Megaspeed case resumes in Singapore. March 16-19: 4th Circuit voter-data arguments.
+
+### Follow-ups and access
+- Cuba: Trump briefing, Cuban response, any further strikes, congressional war-powers move. Hezbollah/Iran; Hormuz tanker fires (Iran's claim, unconfirmed elsewhere). Nor'easter aftermath.
+- NPR 503; France24 article pages 403 (homepage answers); WOWK, WBOY 403; wvnews.com 429; WV Public behind Cloudflare; PG Citizen 403; r/Sumo 403; Yahoo 429. Search index had nothing dated Dec. 28; desks worked from homepages.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (133). Validator still refuses three-digit `result.score`.

@@ -1456,3 +1456,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-27: thin hotspot: Topsail ran a Dec. 23 WWAY whale sighting (newer town-site items already run). Cut: Town Center vacancy-tax brief (WV Watch canonical URL could not be opened). No stripped URLs.
 - 2026-12-27: France24, NPR, Politico 403; CBC 403 (cbc.ca and CBC B.C.); Prince George Citizen 403; Nature 503; CNN 451 to the Canada desk; Japan Times 402; Fisherman's Post 403; westvirginiawatch.com article pages 403.
 - 2026-12-27 — Jim: Open-Meteo throttled the desk (429s, resets); Parkersburg recovered on the fifth run.
+- 2026-12-28: stat strip ran two entries (S&P 500, Bitcoin); Dow and Nasdaq lost to Yahoo 429.
+- 2026-12-28: thin WV: two statewide briefs; Vacation Hotspots ran Topsail only, no cabin line (Webster Echo had nothing newer than items already run). No stripped URLs.
+- 2026-12-28: NPR 503; France24 article pages 403; WOWK, WBOY 403; wvnews.com 429; WV Public Cloudflare; Prince George Citizen 403; r/Sumo 403.
+- 2026-12-28 — Jim: Open-Meteo 429 and a connection reset on first fetch; both recovered on retry.
