@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="U.S. jets strike Cuban naval shipyard in Havana, Trump says The Pentagon says F-35s hit drone warehouses at the port; Cuba calls the attack a violation of international law">
+<title>THE ASHGROVE TIMES — Monday, December 28, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+  :root {
+    --parchment: #f4f0e6;
+    --parchment-alt: #e9e4d8;
+    --wv-tint: #ede7d6;
+    --ink: #1c1a16;
+    --ink-soft: #3a362a;
+    --ink-mute: #4a4536;
+    --ink-faint: #6b6555;
+    --rule: #c9c2ac;
+    --display: "Playfair Display", "Iowan Old Style", "Palatino Linotype",
+               Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    --alt: "Old Standard TT", "Playfair Display", Georgia, "Times New Roman", serif;
+    /* Small headlines. Playfair is a Didone: its hairlines are drawn for
+       the masthead and the lead, and at 16px they fall below a pixel and
+       the tops of letters vanish (Nate, 2026-09-03, reading a brief head).
+       Source Serif at 600 has the same warmth with strokes that survive a
+       screen; Playfair stays for everything set large or in black weight. */
+    --headline: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+      Georgia, "Times New Roman", serif;
+    --body: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style",
+            Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--parchment-alt);
+    margin: 0;
+    padding: 24px 12px 60px;
+    font-family: var(--body);
+    color: var(--ink);
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+    padding: 28px 34px 40px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.18);
+  }
+
+  /* ---------- top bar and the weather ear ---------- */
+
+  .top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  /* The pointer to Claude the Weatherman's 7:15 forecast. Sits in the top
+     band rather than beside the masthead: at 58px the wordmark leaves about
+     120px of margin, which no ear fits into without shrinking the plate. */
+  .ear {
+    max-width: 320px;
+    margin: 0 0 6px auto;
+    text-wrap: balance;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    padding: 5px 9px 6px;
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: right;
+  }
+
+  .ear-label {
+    display: block;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* The family banner: the WHOLE thing is The Ashgrove Times (Nate,
+     2026-08-21), so every section page carries it above its own name. */
+  .family-line {
+    text-align: center;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 2px 0 0;
+  }
+
+  /* Section-to-section buttons, house-styled like the section labels. */
+  /* The rule that closes the wire columns off from the anchor sections
+     below them (Nate, 2026-08-26). A column bottom is a ragged edge, and
+     without this the notebook read as one more thing the last column ran
+     into. In the BASE stylesheet, not a breakpoint: the sections stack on a
+     phone and the break between the wire and the anchors still needs
+     saying — a browser-default <hr> in a letterpress page does not. */
+  .rule-anchor {
+    border: 0;
+    border-top: 1px solid var(--ink);
+    margin: 6px 0 16px;
+  }
+
+  /* A tier heading inside the Canada section. Smaller than a section label
+     and not reversed out — it is a sub-head, and three black chips stacked
+     under one black chip would read as four sections. Matches the
+     notebook's .wv-block-label, which is the same idea one box over. */
+  .tier-label {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin: 0 0 10px;
+  }
+  .sec-canada .tier { margin-bottom: 6px; }
+
+  .paper-nav { text-align: center; margin: 0 0 18px; }
+  .paper-nav a {
+    display: inline-block;
+    border: 1px solid var(--ink);
+    background: var(--wv-tint);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    margin: 0 4px 6px;
+  }
+  .paper-nav a:hover { background: var(--ink); color: var(--parchment); }
+  /* The same row repeated at the foot of the page, where a reader who has
+     finished actually is. Ruled off above so it reads as the end of the
+     paper rather than as one more thing to read. */
+  .paper-nav-foot {
+    margin: 22px 0 2px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* The tide table: a real table, because Nate asked for one. */
+  .tide-table, .wx-stats { border-collapse: collapse; margin: 10px auto 4px; font-size: 13.5px; }
+  .tide-table caption {
+    font-family: var(--display); font-weight: 700; font-size: 13px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mute);
+    padding-bottom: 6px;
+  }
+  .tide-table th, .tide-table td, .wx-stats th, .wx-stats td {
+    border: 1px solid var(--rule); padding: 4px 12px; text-align: center;
+  }
+  .tide-table th, .wx-stats th {
+    font-family: var(--display); font-size: 11.5px; letter-spacing: 0.08em;
+    text-transform: uppercase; background: var(--wv-tint);
+  }
+  .tide-table td:first-child { font-weight: 600; }
+  /* The weather page's numbers table: the first thing under every location
+     chip since 2026-09-03 (Nate: "show the data first and foremost"), so
+     the read underneath can be a read and not a ledger. Full measure, a
+     little tighter than the tide table, and it must never overflow a
+     column on a phone. */
+  .wx-stats { width: 100%; margin: 2px 0 10px; font-size: 13px; }
+  .wx-stats th, .wx-stats td { padding: 3px 6px; white-space: nowrap; }
+  .wx-stats td:first-child { font-weight: 600; }
+  .sec .wx-stats { break-inside: avoid; }
+
+  /* ---------- masthead ---------- */
+
+  .masthead {
+    text-align: center;
+    font-family: var(--alt);
+    font-weight: 700;
+    font-size: 58px;
+    letter-spacing: 1px;
+    margin: 6px 0 2px;
+    line-height: 1;
+  }
+
+  .tagline {
+    text-align: center;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+
+  .rule-thick { border: none; border-top: 4px double var(--ink); margin: 6px 0 0; }
+  .rule-thin { border: none; border-top: 1px solid var(--ink); margin: 4px 0 16px; }
+
+  /* ---------- lead story ---------- */
+
+  .headline {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 27px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+
+  .subhead {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+
+  .byline {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 0 0 12px;
+  }
+
+  .columns {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .columns p { margin: 0 0 12px; }
+  .columns p:last-child { margin-bottom: 0; }
+
+  .drop {
+    float: left;
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 0.8;
+    padding: 4px 6px 0 0;
+  }
+
+  /* ---------- stat strip ---------- */
+
+  .stat-strip {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 8px 0;
+    margin: 18px 0;
+    font-size: 13px;
+  }
+
+  .stat-strip div { text-align: center; flex: 1; }
+
+  .stat-strip b {
+    display: block;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-label {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .stat-change {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    margin-top: 1px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-soft);
+  }
+
+  /* Direction is a drawn triangle, not a glyph or a hue - it survives any
+     font fallback and reads without color vision. */
+  .tri {
+    width: 0;
+    height: 0;
+    border-left: 0.3em solid transparent;
+    border-right: 0.3em solid transparent;
+  }
+
+  .tri.up { border-bottom: 0.42em solid var(--ink); }
+  .tri.down { border-top: 0.42em solid var(--ink); }
+
+  .tri.flat {
+    width: 0.6em;
+    height: 2px;
+    border: 0;
+    background: var(--ink);
+  }
+
+  .stats-note {
+    margin: -8px 0 20px;
+    text-align: center;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  /* ---------- sections ---------- */
+
+  .section-label {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--parchment);
+    display: inline-block;
+    padding: 3px 10px;
+    margin: 26px 0 12px;
+  }
+
+  .brief {
+    margin-bottom: 14px;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .brief-head {
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.25;
+    margin: 0 0 3px;
+  }
+
+  .brief p { margin: 0; }
+
+  .two-col-briefs {
+    column-count: 2;
+    column-gap: 26px;
+    column-rule: 1px solid var(--rule);
+  }
+
+  .two-col-briefs .brief { break-inside: avoid; page-break-inside: avoid; }
+  .two-col-briefs .brief:last-child { margin-bottom: 0; }
+
+  .src {
+    display: block;
+    margin-top: 3px;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .src a { color: inherit; text-decoration-thickness: 1px; }
+  .src a:hover { color: var(--ink); }
+
+  /* ---------- West Virginia: the local anchor, not another wire section ---- */
+
+  .wv-box {
+    border: 2px solid var(--ink);
+    padding: 14px 18px;
+    margin-top: 10px;
+    background: var(--wv-tint);
+  }
+
+  .wv-title {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 20px;
+    margin: 0 0 4px;
+  }
+
+  .wv-box > .brief:last-child { margin-bottom: 0; }
+
+  .wv-block {
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .wv-block-label {
+    margin: 0 0 7px;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .roundup { list-style: none; margin: 0; padding: 0; }
+
+  .roundup li {
+    margin: 0 0 8px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .roundup li:last-child { margin-bottom: 0; }
+
+  .roundup .src { display: inline; margin: 0 0 0 5px; }
+
+  .place,
+  .water {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .folk { font-style: italic; color: var(--ink-mute); }
+
+  /* The out-of-town column: same shape as the regional roundup, one step
+     quieter, so it never competes with the in-state lines above it. */
+  .wv-away { border-left: 2px solid var(--rule); padding-left: 12px; }
+  .wv-away .roundup li { margin-bottom: 6px; font-size: 13px; color: var(--ink-soft); }
+  .wv-away .place { font-size: 11.5px; }
+
+  .wv-fishing { border-top: 1px solid var(--ink); }
+  .wv-fishing .roundup li { font-size: 13.5px; }
+
+  /* ---------- kicker and colophon ---------- */
+
+  .kicker {
+    margin-top: 26px;
+    padding: 12px 0;
+    border-top: 1px solid var(--ink);
+    border-bottom: 4px double var(--ink);
+    text-align: center;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--ink-faint);
+    margin-top: 30px;
+    font-style: italic;
+  }
+
+  .footer-note a { color: inherit; }
+  .footer-note .sep { padding: 0 0.5em; }
+
+  /* ---------- archive ---------- */
+
+  .issues { list-style: none; margin: 18px 0 0; padding: 0; }
+
+  .issue {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    align-items: baseline;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .issue .no {
+    flex: 0 0 15rem;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .issue .hed {
+    flex: 1 1 16rem;
+    font-family: var(--headline);
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height: 1.28;
+  }
+
+  .issue .hed a { color: inherit; text-decoration: none; }
+  .issue .hed a:hover { text-decoration: underline; }
+
+  .empty { margin-top: 20px; text-align: center; font-style: italic; }
+
+  /* ---------- the drawing ---------- */
+
+  .art { margin: 0 0 16px; }
+  .art svg { max-height: 46vh; object-fit: contain; }
+
+  /* currentColor is what makes the drawing ink rather than a picture: the
+     SVG inherits the page's colour, so it prints and inverts with the type
+     instead of sitting on top of it as a foreign object. */
+  .art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: var(--ink);
+    background: var(--parchment);
+    border: 1px solid var(--ink);
+  }
+
+  .art figcaption {
+    margin-top: 5px;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+  }
+
+  /* The credit is small caps and says "sketched" out loud - a reader must
+     never mistake the drawing for a photograph. */
+  .art-credit {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    white-space: nowrap;
+  }
+
+  /* ---------- phone: most of the group opens this in Discord on mobile ---- */
+
+  @media (max-width: 840px) {
+    body { padding: 12px 8px 40px; }
+    .page { padding: 18px 16px 28px; }
+    /* THE ASHGROVE TIMES sets about 12.4x its font-size in Old Standard TT,
+       so 58px needs an 811px viewport. Below that the wordmark is measured
+       to the page rather than wrapped; /13 leaves slack for the fallback
+       serifs, which set wider. */
+    .masthead {
+      font-size: min(58px, calc((100vw - 48px) / 13));
+      letter-spacing: 0.5px;
+    }
+    .top-bar { justify-content: center; text-align: center; }
+    .ear { max-width: none; margin: 0 0 8px; text-align: center; }
+    .headline { font-size: 23px; }
+    .wv-box { padding: 12px 13px; }
+  }
+
+  @media (max-width: 640px) {
+    .columns,
+    .two-col-briefs { column-count: 1; column-rule: none; }
+    .stat-strip { flex-wrap: wrap; gap: 8px 0; }
+    .stat-strip div { flex: 0 0 50%; }
+    .issue .no { flex: 1 1 100%; }
+  }
+
+  /* ---------- desktop: this is where it becomes a real broadsheet --------
+
+     Everything above is the phone and tablet paper, which stays compact on
+     purpose. From here up the page stops being a narrow strip on a big
+     monitor and starts behaving like a front page: a wordmark that fills
+     the width, a lead that runs across several columns, and the wire
+     sections FLOWING through newspaper columns instead of stacking.
+
+     `.sections` uses CSS multi-column rather than grid because that is
+     genuinely how a page is set — copy fills column one, continues into
+     column two — and it keeps DOM order, so the phone layout and the
+     screen-reader order need no separate handling. */
+
+  @media (min-width: 1024px) {
+    body { padding: 34px 24px 70px; }
+    /* Art is furniture, not a banner. Left-aligned at roughly a third of
+       the measure so the lead still reads as the lead. */
+    .art { max-width: 480px; }
+    .art svg { max-height: none; }
+    .page { max-width: 1180px; padding: 34px 44px 46px; }
+    .masthead { font-size: 76px; letter-spacing: 2px; }
+    .tagline { font-size: 15px; margin-bottom: 10px; }
+    .headline { font-size: 40px; line-height: 1.08; }
+    .subhead { font-size: 17px; }
+    .columns { column-count: 2; font-size: 15.5px; }
+    .drop { font-size: 58px; }
+
+    /* WITH a drawing: art at roughly a third of the measure, story beside
+       it. Scoped to .with-art deliberately — when this rule was on the bare
+       .lead-block and the day's drawing went to another section, the story
+       became the first grid child, inherited the 27% art column, and left
+       three quarters of the page white beside eight lines of type. */
+    .lead-block.with-art {
+      display: grid;
+      grid-template-columns: minmax(240px, 27%) 1fr;
+      gap: 0 30px;
+      align-items: start;
+    }
+    .lead-block.with-art .art { max-width: none; margin: 0; }
+    /* Cap the drawing so its bottom lands near the text's, instead of
+       running past it and opening a hole under the columns. */
+    .lead-block.with-art .art svg { max-height: 210px; width: 100%; }
+
+    /* WITHOUT one: nothing shares this line of the page, so the lead runs
+       the full measure. Column COUNT rather than width, because a lead is
+       short and a fixed column-width would leave a half-empty third column
+       on a thin news day. */
+    .lead-block.no-art .columns { column-count: 2; }
+  }
+
+  @media (min-width: 1320px) {
+    .page { max-width: 1420px; padding: 40px 54px 56px; }
+    .masthead { font-size: 96px; letter-spacing: 3px; }
+    .headline { font-size: 50px; }
+
+    /* Three columns across ~1,310px of measure is about 420px a column —
+       roughly 58 characters, which is a newspaper line. Two would set 85+
+       and read like a blog. Measured against a real lead: 766 characters on
+       2026-08-24, which fills three columns about five lines deep. */
+    .lead-block.no-art .columns { column-count: 3; }
+
+    /* The wire sections FLOW through these columns; they are not placed in
+       them. (2026-08-26 — this was a grid until Pat said "lots and lots of
+       unused space.")
+
+       A grid gave each section its own cell and made every row as tall as
+       its tallest member. On an ordinary morning — U.S. 524px, World 637px,
+       Sci/Tech 901px — that stood 28% of the section area empty, and a last
+       row that did not divide evenly was worse. Copy that runs down one
+       column and continues into the next cannot leave a hole, whatever
+       shape the news turns out to be that day. Measured on the 2026-08-26
+       edition: the section block went 1917px to 999px and the page 3093px
+       to 2653px, with nothing added and nothing cut.
+
+       The original objection to multi-column here was real and is now
+       answered rather than ignored: a `column-span: all` child splits a
+       flow and strands columns, which is exactly what happened the first
+       time. So the notebook is not a child of the flow at all — it is a
+       sibling block below it, and nothing inside the flow spans.
+
+       Sports & Sportsman has set this way since it launched. */
+    .sections { display: block; }
+    .wire-flow {
+      column-count: var(--wire-cols, 3);
+      column-gap: 30px;
+      column-rule: 1px solid #c9c2ac;
+    }
+    .wire-flow > .sec {
+      break-inside: auto;      /* a section MAY continue into the next column */
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 18px;
+    }
+    /* ...but a brief, the drawing, and a label stranded from the brief
+       under it may not be split. Those are the atoms. */
+    .wire-flow .brief { break-inside: avoid; }
+    .wire-flow .art { break-inside: avoid; }
+    .wire-flow .section-label { break-after: avoid; margin-top: 0; }
+    .wire-flow .sec + .sec .section-label { margin-top: 12px; }
+    .sec { margin-bottom: 20px; }
+    .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .sec .section-label { margin-top: 0; }
+
+
+    /* Anchored sections — the notebook and British Columbia — take the full
+       measure below the flow. Their briefs run in their own columns, since
+       one column across 1,310px would set 85-character lines. */
+    .sec-anchor { margin: 0 0 18px; }
+    .sec-anchor .two-col-briefs {
+      column-count: 3;
+      column-gap: 30px;
+      column-rule: 1px solid var(--rule);
+    }
+    .sec-anchor .brief { break-inside: avoid; }
+
+    /* Canada does its own columns, so the anchor rule above must not also
+       fragment it — a grid inside a CSS multi-column container gets sliced
+       across the columns, which put a tier label above an empty column and
+       stranded its brief two columns away. */
+    .sec-canada .two-col-briefs { column-count: 1; column-rule: none; }
+
+    /* The Canada section's three tiers sit side by side across the measure,
+       local first. A tier with nothing in it does not render, so a thin
+       morning closes to two columns rather than standing one empty — the
+       whole page was rebuilt to stop doing exactly that. */
+    .sec-canada .tiers {
+      display: grid;
+      grid-template-columns: repeat(var(--tier-cols, 3), 1fr);
+      column-gap: 30px;
+      align-items: start;
+    }
+    .sec-canada .tier + .tier { border-left: 1px solid var(--rule); padding-left: 30px; }
+
+    /* The notebook is the anchor and it is wide content — four sub-blocks
+       that would strangle in a 300px column. It takes the whole measure as
+       a boxed feature, which is both where the space is and the treatment
+       Ian asked for. It sits BELOW the flow because the renderer emits it
+       as a sibling after .wire-flow, not because of a CSS `order` — that
+       was a grid trick and the grid is gone. Screen readers and the phone
+       layout get the same sequence the markup has. */
+    .sec-wv { margin: 10px 0 8px; }
+    .sec-wv .wv-box { padding: 22px 28px; column-count: 2; column-gap: 36px; }
+    .sec-wv .wv-title { column-span: all; font-size: 24px; }
+    .sec-wv .wv-box > .brief,
+    .sec-wv .wv-block { break-inside: avoid; }
+  }
+
+  @media (min-width: 1700px) {
+    .page { max-width: 1600px; }
+    .masthead { font-size: 108px; }
+    /* Three, not four, even here. The lead runs about 700 characters — a
+       fourth column would set it three lines deep and read as a caption
+       rather than as the day's story. */
+  }
+
+  /* ---------- Sports & Sportsman page layout ----------
+     A true newsprint fill. Fixed left/right blocks stranded whitespace the
+     moment one side outgrew the other, so instead the whole paper flows
+     through balanced CSS columns: Our Teams runs down column one and spills
+     into column two, Around the Leagues starts right where it ends, and the
+     browser balances the column bottoms. Briefs and roundup lines are
+     atomic; sections and state blocks are allowed to break between them. */
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections {
+      display: block;   /* undo the Times grid — columns need flow layout */
+      column-count: 2;
+      column-gap: 34px;
+      column-rule: 1px solid var(--rule);
+    }
+  }
+
+  @media (min-width: 1320px) {
+    .page.sportsman .sections { column-count: 3; }
+  }
+
+  @media (min-width: 1024px) {
+    .page.sportsman .sections > .sec {
+      break-inside: auto;
+      border-left: 0;
+      padding-left: 0;
+      margin: 0 0 20px;
+    }
+    .page.sportsman .sec .two-col-briefs { column-count: 1; column-rule: none; }
+    .page.sportsman .brief,
+    .page.sportsman .roundup li { break-inside: avoid; }
+    .page.sportsman .section-label { break-after: avoid; margin-top: 0; }
+    .page.sportsman .sec + .sec .section-label { margin-top: 10px; }
+    .page.sportsman .wv-block { break-inside: auto; }
+    .page.sportsman .wv-block-label { break-after: avoid; }
+  }
+
+  /* ---------- the weather page (Jim Claudtore's briefing, typeset) ---- */
+
+  .wx-briefing { max-width: 760px; margin: 0 auto; font-size: 15px; line-height: 1.55; }
+  .wx-briefing p { margin: 0 0 12px; }
+  .wx-day {
+    font-family: var(--display); font-weight: 900; font-size: 26px;
+    line-height: 1.15; margin: 4px 0 6px;
+  }
+  .wx-dek { font-style: italic; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; }
+  .wx-loc {
+    font-family: var(--display); font-weight: 700; font-size: 17px;
+    border-top: 1px solid var(--rule); padding-top: 12px; margin: 18px 0 6px;
+  }
+  .wx-list { margin: 0 0 12px; padding-left: 20px; }
+  .wx-list li { margin-bottom: 6px; }
+  /* The weather page stopped borrowing the sportsman column fill on
+     2026-08-25 — it sets as a newspaper page now, with the same section
+     grid the front page uses, so there is no multi-column flow left to
+     undo. What it does need is its own handling of Jim's confidence note,
+     which is a single paragraph inside a full-width box: the notebook's
+     two columns would split one short paragraph down the middle. */
+  .wx-confidence .wv-box { column-count: 1; }
+  .wx-confidence .wv-box p { margin: 0 0 10px; max-width: 92ch; }
+  .wx-confidence .wv-box p:last-child { margin-bottom: 0; }
+  .wx-roundup { margin: 0; }
+  /* Jim writes in half a dozen short reports rather than long copy, so the
+     label chip has to survive a stacked heading — three towns sharing one
+     forecast — without pushing the section out of its column. */
+  .page.weather .section-label { white-space: normal; line-height: 1.35; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { border: 0; box-shadow: none; max-width: none; }
+    .wire-flow { column-count: var(--wire-cols, 3); column-gap: 24px; }
+    .sec-wv { grid-column: 1 / -1; order: 9; }
+    /* Buttons and the anchor rule are screen furniture: a printed page
+       has no other sections to go to, and the rule was drawn to separate
+       columns that print does not stack the same way. */
+    .paper-nav, .rule-anchor { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page ">
+
+  <div class="top-bar">
+    <span>Vol. I — No. 143</span>
+    <span>Monday, December 28, 2026</span>
+    <span>Price: Free</span>
+  </div>
+  <div class="ear">
+    <span class="ear-label">Weather</span>The weather desk files Monday&#x27;s forecast at 7:15.
+  </div>
+  <div class="family-line">The Ashgrove Times</div>
+  <div class="masthead">THE NEWS DESK</div>
+  <div class="tagline">&ldquo;For the Fellers&rdquo;</div>
+  <hr class="rule-thick">
+  <hr class="rule-thin">
+
+  <nav class="paper-nav" aria-label="Sections"><a href="../home.html">Home</a><a href="../sportsman/">Sports &amp; Sportsman</a><a href="../weather/">The Weather Claude</a></nav>
+
+  <div class="headline">U.S. jets strike Cuban naval shipyard in Havana, Trump says</div>
+  <div class="subhead">The Pentagon says F-35s hit drone warehouses at the port; Cuba calls the attack a violation of international law</div>
+  <div class="byline">By Wire Reports</div>
+
+  <div class="lead-block with-art">
+    <figure class="art">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img"
+     aria-label="Sketch: the naval shipyard waterfront in the Port of Havana, a dockside crane over moored grey vessels behind a long concrete quay, low sheds on the left shore and dark water in the foreground, drawn as line work.">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+      .faint { opacity: 0.3; }
+      .mid { opacity: 0.6; }
+    </style>
+  </defs>
+  <path class="ink" stroke-width="2.2" d="M0 505 H1200"/>
+  <path class="ink mid" stroke-width="1.8" d="M0 300 C60 290 120 300 180 330 C240 360 300 370 380 395"/>
+  <path class="ink faint" stroke-width="1.2" d="M200 340 C210 320 230 320 240 345 M250 352 C262 330 280 334 286 360"/>
+  <path class="ink" stroke-width="2" d="M0 500 V420 L40 385 L80 420 V500"/>
+  <path class="ink" stroke-width="2" d="M95 500 V455 L145 430 L215 455 V500"/>
+  <path class="ink mid" stroke-width="1.4" d="M120 480 H140 V500 M170 470 H190 V485 H170 Z"/>
+  <path class="ink mid" stroke-width="1.2" d="M140 452 L150 448 M140 458 H160"/>
+  <path class="ink" stroke-width="2.4" d="M390 500 V463 H1200"/>
+  <path class="ink faint" stroke-width="0.8" d="M390 478 H1200"/>
+  <path class="ink faint" stroke-width="0.6" d="M420 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M480 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M540 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M600 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M660 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M720 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M780 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M840 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M900 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M960 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M1020 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M1080 463 V500"/>
+  <path class="ink faint" stroke-width="0.6" d="M1140 463 V500"/>
+  <path class="ink" stroke-width="1.8" d="M365 440 V395 H480 V440 M365 405 H480"/>
+  <path class="ink mid" stroke-width="1.4" d="M360 440 H485 V460 H360 Z"/>
+  <path class="ink" stroke-width="2.2" d="M545 440 V360 H600 V440"/>
+  <path class="ink" stroke-width="2.4" d="M548 362 L470 185 L490 180 L590 330"/>
+  <path class="ink mid" stroke-width="1.2" d="M470 185 L460 260 M462 260 V300"/>
+  <path class="ink faint" stroke-width="0.9" d="M495 182 L560 320 M480 210 L520 214 M500 250 L540 252 M520 290 L560 292"/>
+  <path class="ink" stroke-width="1.8" d="M560 330 H610 V360 H555"/>
+  <path class="ink" stroke-width="2" d="M620 462 V405 H880 V462"/>
+  <path class="ink" stroke-width="1.8" d="M660 405 V370 H760 V405"/>
+  <path class="ink" stroke-width="1.6" d="M675 370 V345 H730 V370"/>
+  <path class="ink" stroke-width="1.3" d="M780 345 V300 M765 325 H795 M772 345 H788"/>
+  <path class="ink mid" stroke-width="1" d="M670 385 h10"/>
+  <path class="ink mid" stroke-width="1" d="M688 385 h10"/>
+  <path class="ink mid" stroke-width="1" d="M706 385 h10"/>
+  <path class="ink mid" stroke-width="1" d="M724 385 h10"/>
+  <path class="ink mid" stroke-width="1" d="M742 385 h10"/>
+  <path class="ink" stroke-width="2" d="M880 462 V410 H1070 V462"/>
+  <path class="ink" stroke-width="1.8" d="M920 410 V375 H1020 V410"/>
+  <path class="ink" stroke-width="1.6" d="M935 375 V350 H990 V375"/>
+  <path class="ink" stroke-width="1.3" d="M915 350 V330 M900 355 H930 M907 375 H923"/>
+  <path class="ink mid" stroke-width="1" d="M930 390 h10"/>
+  <path class="ink mid" stroke-width="1" d="M948 390 h10"/>
+  <path class="ink mid" stroke-width="1" d="M966 390 h10"/>
+  <path class="ink mid" stroke-width="1" d="M984 390 h10"/>
+  <path class="ink mid" stroke-width="1" d="M1002 390 h10"/>
+  <path class="ink mid" stroke-width="1.8" d="M720 440 V380 H770 V440 M735 380 V340 H758 V380"/>
+  <path class="ink faint" stroke-width="1.0" d="M640 340 V370 M650 335 V370 M660 340 V370"/>
+  <path class="ink mid" stroke-width="1.6" d="M1000 462 V380 H1060 V462 M1085 462 V375 H1110 V462"/>
+  <path class="ink mid" stroke-width="1.6" d="M1130 462 V420 H1200"/>
+  <path class="ink faint" stroke-width="1.0" d="M870 300 V380 M875 300 V380"/>
+  <path class="ink faint" stroke-width="0.7" d="M251 561 h31"/>
+  <path class="ink faint" stroke-width="0.7" d="M746 573 h65"/>
+  <path class="ink faint" stroke-width="0.7" d="M719 612 h48"/>
+  <path class="ink faint" stroke-width="0.7" d="M119 601 h23"/>
+  <path class="ink faint" stroke-width="0.7" d="M162 571 h58"/>
+  <path class="ink faint" stroke-width="0.7" d="M139 523 h41"/>
+  <path class="ink faint" stroke-width="0.7" d="M346 547 h22"/>
+  <path class="ink faint" stroke-width="0.7" d="M617 555 h27"/>
+  <path class="ink faint" stroke-width="0.7" d="M568 545 h62"/>
+  <path class="ink faint" stroke-width="0.7" d="M436 550 h22"/>
+  <path class="ink faint" stroke-width="0.7" d="M757 612 h26"/>
+  <path class="ink faint" stroke-width="0.7" d="M800 540 h32"/>
+  <path class="ink faint" stroke-width="0.7" d="M89 602 h20"/>
+  <path class="ink faint" stroke-width="0.7" d="M134 618 h23"/>
+  <path class="ink faint" stroke-width="0.7" d="M228 612 h50"/>
+  <path class="ink faint" stroke-width="0.7" d="M279 564 h24"/>
+  <path class="ink faint" stroke-width="0.7" d="M454 593 h53"/>
+  <path class="ink faint" stroke-width="0.7" d="M499 615 h52"/>
+  <path class="ink faint" stroke-width="0.7" d="M877 608 h33"/>
+  <path class="ink faint" stroke-width="0.7" d="M720 582 h70"/>
+  <path class="ink faint" stroke-width="0.7" d="M648 590 h48"/>
+  <path class="ink faint" stroke-width="0.7" d="M122 534 h42"/>
+  <path class="ink faint" stroke-width="0.7" d="M1116 572 h62"/>
+  <path class="ink faint" stroke-width="0.7" d="M908 542 h54"/>
+  <path class="ink faint" stroke-width="0.7" d="M174 593 h46"/>
+  <path class="ink faint" stroke-width="0.7" d="M683 571 h66"/>
+  <path class="ink faint" stroke-width="0.7" d="M717 539 h53"/>
+  <path class="ink faint" stroke-width="0.7" d="M757 584 h33"/>
+  <path class="ink faint" stroke-width="0.7" d="M780 551 h24"/>
+  <path class="ink faint" stroke-width="0.7" d="M755 528 h27"/>
+  <path class="ink faint" stroke-width="0.7" d="M762 538 h68"/>
+  <path class="ink faint" stroke-width="0.7" d="M270 546 h32"/>
+  <path class="ink faint" stroke-width="0.7" d="M296 548 h66"/>
+  <path class="ink faint" stroke-width="0.7" d="M30 531 h46"/>
+  <path class="ink faint" stroke-width="0.7" d="M332 566 h65"/>
+  <path class="ink faint" stroke-width="0.7" d="M431 582 h63"/>
+  <path class="ink faint" stroke-width="0.7" d="M408 522 h60"/>
+  <path class="ink faint" stroke-width="0.7" d="M1104 573 h58"/>
+  <path class="ink faint" stroke-width="0.7" d="M694 583 h24"/>
+  <path class="ink faint" stroke-width="0.7" d="M572 541 h62"/>
+  <path class="ink faint" stroke-width="0.7" d="M249 585 h49"/>
+  <path class="ink faint" stroke-width="0.7" d="M649 540 h45"/>
+  <path class="ink faint" stroke-width="0.7" d="M1027 583 h31"/>
+  <path class="ink faint" stroke-width="0.7" d="M190 575 h51"/>
+  <path class="ink faint" stroke-width="0.7" d="M945 560 h42"/>
+  <path class="ink faint" stroke-width="0.7" d="M906 599 h44"/>
+  <path class="ink faint" stroke-width="1.0" d="M560 330 C620 300 680 310 720 280 C770 250 840 270 900 240 C960 215 1050 230 1120 200"/>
+  <path class="ink faint" stroke-width="0.8" d="M600 300 C660 270 720 285 770 250 C830 215 900 235 960 200"/>
+</svg>
+  <figcaption><span class="art-caption">The naval shipyard waterfront in the Port of Havana, its dockside crane over moored vessels, on the morning of the U.S. strikes.</span> <span class="art-credit">Sketched from a Getty Images photograph published by CBS News</span></figcaption>
+</figure>
+    <div class="columns"><p><span class="drop">U</span>.S. fighter jets struck a military facility and naval shipyard in the Port of Havana early Monday, President Donald Trump said, in the most direct American attack on Cuba since the 1961 Bay of Pigs invasion.</p><p>U.S. officials told CBS News the operation began at 2 a.m. Eastern and hit four warehouse units said to house Cuban underwater and aerial drones. Defense Secretary Pete Hegseth said F-35s carried it out from outside Cuban airspace, and Trump told Fox News the jets dropped 32 guided bombs. No casualties were reported. Cuba&#x27;s communications ministry said the attack violates international law.</p><p>Two officials told CBS the strikes were limited and no more were planned; Trump said a far more severe attack would follow any offensive move by Cuba. Sen. Mike Lee asked why no authorization was sought from Congress, and Rep. Hakeem Jeffries, who becomes Speaker next month, had warned against military action.</p></div>
+  </div>
+
+  <div class="stat-strip"><div><b>7,430.93</b><span class="stat-label">S&amp;P 500</span><span class="stat-change"><span class="tri up" aria-hidden="true"></span>+0.71%</span></div><div><b>$48,236</b><span class="stat-label">Bitcoin</span><span class="stat-change"><span class="tri down" aria-hidden="true"></span>-3.12%</span></div></div>
+  <p class="stats-note">Market data compiled before the opening bell</p>
+
+  <div class="sections" style="--wire-cols: 3">
+  <div class="wire-flow">
+  <section class="sec sec-wire">
+  <div class="section-label">U.S.</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Nor&#x27;easter hits the I-95 corridor after record Christmas rain</div>
+      <p>More than 60 million people were under flood watches Sunday. New Jersey declared a state of emergency in all 21 counties, and up to 16 inches of snow may fall in the Catskills.</p><span class="src"><a href="https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/" target="_blank" rel="noopener nofollow">CBS News</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Chip export bill to become law without Trump&#x27;s signature</div>
+      <p>Trump said Sunday he will let the Export Controls Modernization Act move forward unsigned. It passed the House 331-0 and raises some export fines to $1.2M.</p><span class="src"><a href="https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Trump plans executive order to ban remittances to Somalia</div>
+      <p>Trump said Sunday that money Somali immigrants send home reaches criminals and terrorists. A judge had blocked a bid to deport more than 4,000 Somali refugees a week earlier.</p><span class="src"><a href="https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism" target="_blank" rel="noopener nofollow">Euronews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Six hospitalized after shooting at California Sikh temple</div>
+      <p>The San Joaquin County sheriff&#x27;s office said Sunday&#x27;s shooting appeared isolated; a person was detained and investigators were working out whether that person was involved.</p><span class="src"><a href="https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/" target="_blank" rel="noopener nofollow">CBS Sacramento</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">World</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Student-backed professor wins Serbia&#x27;s presidency</div>
+      <p>Radomir Saicic, a chemistry professor with no prior office, took 84.75% with 98.5% of stations counted, the electoral commission said. A watchdog put turnout at 33.2%.</p><span class="src"><a href="https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al" target="_blank" rel="noopener nofollow">Euronews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Hasina says she was refused entry to Bangladesh</div>
+      <p>The ousted prime minister, 79 and under a death sentence over the 2024 crackdown, said she was refused entry on her return from India and will try again next month. Officials had promised her arrest.</p><span class="src"><a href="https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Congo&#x27;s Ebola outbreak passes 14,000 cases and 7,000 deaths</div>
+      <p>The health ministry counted 14,001 cases and 7,066 deaths since May from the Bundibugyo strain, which has no approved vaccine. It is the second-deadliest Ebola outbreak on record.</p><span class="src"><a href="https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says" target="_blank" rel="noopener nofollow">PBS NewsHour</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Three blasts damage buildings in Beirut&#x27;s southern suburbs</div>
+      <p>A Hezbollah lawmaker blamed a chemical reaction at a shoe factory for the Monday explosions in Madi, not an Israeli strike; Israeli army sources denied carrying out any attack.</p><span class="src"><a href="https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs" target="_blank" rel="noopener nofollow">Al Jazeera</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">Science &amp; Technology</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Spacewalkers install spare cooling pump on space station</div>
+      <p>NASA&#x27;s Anil Menon and the CSA&#x27;s Joshua Kutryk swapped the failed pump in a 6-hour, 9-minute spacewalk Dec. 27; a third is set for Dec. 29.</p><span class="src"><a href="https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/" target="_blank" rel="noopener nofollow">NASA</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Paleontologists describe 13-tonne Triceratops skeleton</div>
+      <p>The specimen, nicknamed Willard, measured over 8 meters long with a 132-cm femur, researchers reported in the Swiss Journal of Palaeontology.</p><span class="src"><a href="https://www.sciencealert.com/a-colossal-13-tonne-triceratops-may-have-been-more-than-a-match-for-even-the-mightiest-t-rex" target="_blank" rel="noopener nofollow">ScienceAlert</a></span>
+    </div></div>
+</section>
+
+  <section class="sec sec-wire">
+  <div class="section-label">Artificial Intelligence</div>
+  <div class="two-col-briefs"><div class="brief">
+      <div class="brief-head">Singapore charges Megaspeed over Nvidia chip servers</div>
+      <p>Police said Monday the cloud firm conspired to move 576 servers with Nvidia H800 chips, worth $161.8M, to another company. It is the seventh firm charged in the case.</p><span class="src"><a href="https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid" target="_blank" rel="noopener nofollow">Euronews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">SickKids says its AI cut ER stays by up to 120 minutes</div>
+      <p>Dr. Devin Singh, the Toronto hospital&#x27;s clinical AI lead and founder of vendor HeroAI, said its models forecast ER capacity and flag psychiatry needs.</p><span class="src"><a href="https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581" target="_blank" rel="noopener nofollow">CBC News</a></span>
+    </div></div>
+</section>
+  </div>
+
+  <hr class="rule-anchor">
+
+  <section class="sec sec-wv">
+  <div class="section-label">West Virginia</div>
+  <div class="wv-box">
+    <div class="wv-title">Mountaineer State Notebook</div>
+    
+    <div class="brief">
+      <div class="brief-head">Appeals court sets March window for voter data fight</div>
+      <p>The 4th Circuit tentatively set March 16-19 arguments in Richmond on the Justice Department&#x27;s bid for unredacted state voter data, which a judge rejected in July.</p><span class="src"><a href="https://wvmetronews.com/2026/12/27/west-virginia-voter-list-battle-keeps-rumbling-toward-an-appeals-hearing-next-spring/" target="_blank" rel="noopener nofollow">WV MetroNews</a></span>
+    </div><div class="brief">
+      <div class="brief-head">Welch man charged after woman&#x27;s body moved on bicycle</div>
+      <p>A Welch man faces five charges, including drug delivery resulting in death, after a woman was found unresponsive Saturday, a criminal complaint says.</p><span class="src"><a href="https://www.wvva.com/2026/12/26/welch-man-charged-womans-death-after-moving-body-bicycle-police-say/" target="_blank" rel="noopener nofollow">WVVA</a></span>
+    </div><div class="wv-block wv-regional">
+      <p class="wv-block-label">Around the State</p>
+      <ul class="roundup"><li><span class="place">Huntington &amp; the Cabell-Mason corridor</span> <span class="folk">(Trav, Justin, Nate and Ian)</span> &mdash; Huntington City Council holds its last 2026 meeting today, with a second reading of a smoke and vape shop zoning change on the agenda.<span class="src"><a href="https://www.herald-dispatch.com/news/huntington-city-council-to-hold-last-meeting-of-2026-on-monday/article_5e1da6dc-d945-4710-a424-99f6cae824de.html" target="_blank" rel="noopener nofollow">The Herald-Dispatch</a></span></li><li><span class="place">Putnam / Kanawha - Charleston</span> <span class="folk">(Nate)</span> &mdash; The former Kanawha Manufacturing plant in Red House, leased to Nucor for storage, is getting $500,000 in federal money for roof work.<span class="src"><a href="https://wvmetronews.com/2026/12/27/economic-development-continues-in-putnam-county-with-former-kanawha-manufacturing-plant-renovations/" target="_blank" rel="noopener nofollow">WV MetroNews</a></span></li></ul>
+    </div><div class="wv-block wv-away">
+      <p class="wv-block-label">The Away Desk</p>
+      <ul class="roundup"><li><span class="place">North Bennington, VT</span> <span class="folk">(Wes)</span> &mdash; Shaftsbury&#x27;s Select Board voted Dec. 21 to put reserve funds for landfill PFOA costs and town office upkeep on the March ballot.<span class="src"><a href="https://www.benningtonbanner.com/local-news/questions-to-create-two-reserve-funds-will-be-on-shaftsbury-ballot-in-march/5707995" target="_blank" rel="noopener nofollow">Bennington Banner</a></span></li></ul>
+    </div><div class="wv-block wv-hotspots">
+      <p class="wv-block-label">Vacation Hotspots</p>
+      <ul class="roundup"><li><span class="place">Topsail Island &amp; the coast</span> &mdash; North Topsail Beach is weighing three ways to rebuild 2 miles of storm-hit north-end beach in a $40M-plus 2027 project, Port City Daily reported Dec. 24.<span class="src"><a href="https://portcitydaily.com/latest-news/2026/12/24/n-topsail-beach-prepares-for-multi-million-beach-erosion-project-following-falls-noreaster/" target="_blank" rel="noopener nofollow">Port City Daily</a></span></li></ul>
+    </div>
+  </div>
+</section>
+
+  <section class="sec sec-wire sec-anchor sec-canada">
+  <div class="section-label">Canada</div>
+  <div class="two-col-briefs"><div class="tiers" style="--tier-cols: 3"><div class="tier">
+      <p class="tier-label">Prince George</p>
+      <div class="brief">
+      <div class="brief-head">Cariboo-Chilcotin schools reward attendance as 53% lag</div>
+      <p>School District 27 said 53% of students are still below its attendance threshold, a 10% gain on last year; a $3,000 program rewards 90% attendance.</p><span class="src"><a href="https://ckpgtoday.ca/2026/12/27/school-district-27-introduces-a-recognition-program-to-tackle-chronic-absenteeism/" target="_blank" rel="noopener nofollow">CKPG Today</a></span>
+    </div>
+    </div><div class="tier">
+      <p class="tier-label">British Columbia</p>
+      <div class="brief">
+      <div class="brief-head">Boxing Day storm topples Haida Gwaii&#x27;s Balance Rock</div>
+      <p>The glacial boulder fell off its narrow perch on the shore north of Skidegate; about 30 km of Highway 16 nearby was closed for high tides.</p><span class="src"><a href="https://www.cbc.ca/news/canada/british-columbia/haida-gwaii-s-beloved-balance-rock-toppled-amid-b-c-storm-9.7475439" target="_blank" rel="noopener nofollow">CBC British Columbia</a></span>
+    </div>
+    </div><div class="tier">
+      <p class="tier-label">Across Canada</p>
+      <div class="brief">
+      <div class="brief-head">Ottawa pays $460M in EV rebates as sales stay near 11%</div>
+      <p>Transport Canada data show 105,451 approved claims through November; EVs are 11% of new sales in 2026, down from an 18% peak before rebates paused.</p><span class="src"><a href="https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/" target="_blank" rel="noopener nofollow">Global News</a></span>
+    </div>
+    </div></div></div>
+</section>
+  </div>
+
+  <div class="kicker">West Virginia was quiet over the holiday weekend; the notebook runs two statewide briefs.</div>
+
+  <div class="footer-note">Compiled from wire reports<span class="sep">&middot;</span><a href="../archive.html">Back issues</a></div>
+
+  <nav class="paper-nav paper-nav-foot" aria-label="Sections, repeated"><a href="../home.html">Home</a><a href="../sportsman/">Sports &amp; Sportsman</a><a href="../weather/">The Weather Claude</a></nav>
+
+</div>
+</body>
+</html>
