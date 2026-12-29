@@ -1460,3 +1460,7 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-28: thin WV: two statewide briefs; Vacation Hotspots ran Topsail only, no cabin line (Webster Echo had nothing newer than items already run). No stripped URLs.
 - 2026-12-28: NPR 503; France24 article pages 403; WOWK, WBOY 403; wvnews.com 429; WV Public Cloudflare; Prince George Citizen 403; r/Sumo 403.
 - 2026-12-28 — Jim: Open-Meteo 429 and a connection reset on first fetch; both recovered on retry.
+- 2026-12-29: stat strip ran Bitcoin only; S&P 500, Dow and Nasdaq lost to Yahoo 429 on both passes (5:34, 5:36).
+- 2026-12-29: Vacation Hotspots ran cabin only, no Topsail line (every Topsail item within 14 days had already run Dec. 15-28; WECT Pender and WWAY index 404). Art fell to rung 3 (Williams River) because the lead's photo was the same Havana shipyard drawn Dec. 28. No stripped URLs.
+- 2026-12-29: Prince George Citizen, CBC, Castanet 403; r/Sumo blocked; Fisherman's Post 403 (S&S ran the December seasonal pattern); wvmetronews.com front page bot-checked (category and article pages open).
+- 2026-12-29 — Jim: Open-Meteo throttled every run (429s, resets); three fetches, data.json merges run 3 NWS with run 1 Open-Meteo blocks for Lesage and Summersville.

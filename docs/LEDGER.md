@@ -8842,3 +8842,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Cuba: Trump briefing, Cuban response, any further strikes, congressional war-powers move. Hezbollah/Iran; Hormuz tanker fires (Iran's claim, unconfirmed elsewhere). Nor'easter aftermath.
 - NPR 503; France24 article pages 403 (homepage answers); WOWK, WBOY 403; wvnews.com 429; WV Public behind Cloudflare; PG Citizen 403; r/Sumo 403; Yahoo 429. Search index had nothing dated Dec. 28; desks worked from homepages.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (133). Validator still refuses three-digit `result.score`.
+
+## 2026-12-29 — No. 144 (Times) and No. 134 (Sports & Sportsman)
+
+**Record, 2026-12-29.** `morning_gate.py` printed `GO 2026-12-29: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (77,274 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. Strip: Bitcoin only (Yahoo 429). Both papers pushed 5:44; interim wake 6:49, wake 6:55. Digest posted 7:00:02 (message 1587440049153384621); Jim CLAIMED, REFRESH UNCHANGED, posted 7:15:02 (2 messages), MARKED. Weather page up 5:49.
+
+- art: rung 3, `art/2026-12-29-wv.svg`, Williams River near Cowen at 343 cfs and falling (Dyer gauge). Rung 1 was skipped on purpose: the lead's only photo was the Havana shipyard drawn Dec. 28.
+- weather ear: "Tuesday's forecast follows this edition at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-29
+- lead: cuba-severs-diplomatic-ties-expels-us-diplomats (Rodriguez: no offensive material at site; Diaz-Canel: one injured; Trump "we're not finished"; Cuba asks emergency UNSC and UNGA sessions Tuesday; Guterres: violation of international law; Schumer: Congress not consulted). NPR, PBS, Al Jazeera.
+- us: noreaster-3-dead-733000-outages, trump-signs-combat-retiree-concurrent-pay, georgia-supreme-court-pauses-dillie-ruling, colorado-1970-burt-killing-dna-charges.
+- world: ukraine-russia-700-prisoner-swap-wednesday, sudan-ethiopia-aggressor-gadarif-3550-flee, gaza-toll-75000, taiwan-responds-trump-chips-post.
+- wv: morrisey-emergency-15-counties-snow, betty-chilton-dies-98, marl-psc-deadline-march-6. Regional: huntington_cabell brody-nash-district-23-appointed; putnam_kanawha christmas-break-in-victim-identified-webster-man; mid_ohio_valley wvup-payment-deadlines-outage. No line: nicholas_webster, summers_new_river. Away: pownal-route-7-pedestrian-death-dec-23. Hotspots: cabin webster-part-time-administrator-dec-16. No Topsail line.
+- bc: avalanche-canada-northern-rockies-to-jan-4 (prince_george), angus-reid-52pct-office-return (bc), macklem-hikes-unlikely-2027, canadian-blood-services-cyberattack-walk-ins (canada).
+- scitech: artemis-iii-sls-pad-39b-tanking-test, vega-c-iride-six-radar-sats, ice-core-co2-500-year-lag, statin-muscle-pain-ryr1-leak. ai: rein-security-amazon-health-ai, vzbv-niedersachsen-meta-muse-warning. Cut: trump-chip-bill-ww3 (older than 24h, overlaps Dec. 28 chip-bill brief and today's Taiwan brief).
+- S&S No. 134: Brighton at Tottenham preview, Marmoush back (lead); Browns' Maliek Collins torn Achilles, out for season; Lions 17-10 Giants; Hatsu countdown 12 days. No followed team played Monday. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT.
+
+### Forward-dated
+- Dec. 29: Brighton at Tottenham 2:30 p.m., Spurs at Memphis 8 p.m.; Cuba's emergency U.N. sessions; ISS third spacewalk (no NASA post after Dec. 27). Dec. 30: Ukraine-Russia 700-prisoner swap; Liverpool at Villa, Chelsea at Ipswich 3:15 p.m.; Fort Hill Bridge rehab. Dec. 31: Ravens at Bengals 8:15 p.m.; WV archery/crossbow close; NC black sea bass north of Hatteras closes. Jan. 1: WV crow/night fox open. Jan. 2: quail/pheasant close; Ohio in the Arizona Bowl. Jan. 4: Avalanche Canada Northern Rockies warning ends. Jan. 10: Hatsu basho opens. Jan. 23: Betty Chilton services, Charleston. March 6: PSC MARL ruling deadline.
+
+### Follow-ups and access
+- Cuba: U.N. sessions, any further strikes, talks with Rubio, war-powers vote. Georgia House District 161 ruling. Artemis III tanking test result.
+- Yahoo 429; PG Citizen, CBC, Castanet 403; r/Sumo blocked; Fisherman's Post 403; WECT Pender and WWAY index 404.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (134).
