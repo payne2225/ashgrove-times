@@ -8866,3 +8866,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Cuba: U.N. sessions, any further strikes, talks with Rubio, war-powers vote. Georgia House District 161 ruling. Artemis III tanking test result.
 - Yahoo 429; PG Citizen, CBC, Castanet 403; r/Sumo blocked; Fisherman's Post 403; WECT Pender and WWAY index 404.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (134).
+
+## 2026-12-30 — No. 145 (Times) and No. 135 (Sports & Sportsman)
+
+**Record, 2026-12-30.** `morning_gate.py` printed `GO 2026-12-30: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (77,628 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. Strip: Dow only (Yahoo and CoinGecko 429). `fetch_fishing.py` four waters; `fetch_standings.py` no MLB rows. Both papers pushed **5:42** (909c1d9); dated page 200 by 5:43. `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42; interim wake arrived 6:47, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-30: 3437 characters` about 5:55; `DRAFTED` and weather page **5:55**. Wake 6:55: `CLAIMED`; digest **7:00:01** (message 1587802435420688595, hero, Home link); `REFRESH UNCHANGED` (prince_george source reset); Jim **7:15:03** (2 messages); `MARKED 2026-12-30: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-30-lead.svg`, the U.N. Security Council chamber's horseshoe table with nameplates and delegates as outlines (no faces), and a speaker on video monitors, sketched from a Reuters photograph published by PBS NewsHour.
+- weather ear: "Wednesday's forecast from Jim Claudtore lands at 7:15." Kicker: AI was quiet; one brief.
+
+### Covered slugs, 2026-12-30
+- lead: us-defends-cuba-strikes-un-security-council-no-action (Waltz "damn right"; Cuba's Soberon Guzman: no talks since attacks; Trump: Rubio in touch hourly; Senate Democrats want answers by Jan. 4). PBS, CBS, Al Jazeera, NBC.
+- us: judge-truth-social-trader-feed-unconstitutional, tucson-f16s-collide-taxiway, california-storms-12-feet-snow-noreaster-5-dead, san-antonio-ice-shooting-stroke.
+- world: kryvyi-rih-223-miners-truce-1400-swap, mozambique-niassa-34-beheaded, netanyahu-stays-residence-eisenkot-hotel, north-korea-record-crypto-9-3-trillion-won.
+- wv: pendleton-doh-worker-killed-storm, psc-wv-american-water-rate-487pct, pleasants-power-wind-down-plan-eda-51-6m. Regional: putnam_kanawha fort-hill-ramps-close-dec-30; huntington_cabell barboursville-indoor-rec-center; mid_ohio_valley wvup-spring-start-jan-25. No line: nicholas_webster, summers_new_river. Away: bennington-clark-adams-not-seeking-term. Hotspots: cabin addison-three-year-terms; topsail topsail-beach-boil-notice-lifted-dec-18.
+- bc: conifex-mackenzie-restart-23m (prince_george), bc-coast-storm-172kmh-king-tides (bc), jordan-de-leur-isla-mujeres-3-held, rcmp-1976-soviet-tech-report (canada).
+- scitech: iss-spacewalk-104-loop-b-restored, skyfall-heat-shield-ames, starliner-fueling-jan-19. Cut: neuralink-ontario (company-device feature). ai: house-ec-ai-ceos-feb-9. Cut: cornell-agents-unsafe (ScienceDaily-only, outside window).
+- S&S No. 135: Tottenham 1-1 Brighton, Marmoush scores on return (lead); Fofana apology before Ipswich; Liverpool at Villa preview; Bengals clinch scenarios; Ohio women 79-59, men by 46; Spurs 123-104 at Memphis, Wembanyama back. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. Sumo: Hatsu Jan. 10-24, 11 days out, sold out (JSA).
+
+### Forward-dated
+- Dec. 30: Liverpool at Villa, Chelsea at Ipswich 3:15 p.m. ET; Ukraine 48-hour truce from 4 p.m. ET and 1,400-soldier swap. Dec. 31: Ravens at Bengals 8:15 p.m. ET (win clinches AFC North); WV archery/crossbow close; NC black sea bass north of Hatteras closes. Jan. 1: WV crow/night fox open. Jan. 2: WV quail/pheasant close; Ohio in Arizona Bowl. Jan. 4: Senate Democrats' Cuba deadline; Avalanche Canada warning ends. Jan. 5-6: Liverpool at Sunderland; Chelsea at Palace, Tottenham at Fulham. Jan. 10: Hatsu opens. Jan. 11 → Jan. 25: WVU Parkersburg spring start moved. Jan. 13: WV legislative session. Jan. 14-17: WV Mountaineer Heritage Season. Jan. 19: Starliner uncrewed flight. Jan. 25: Bennington petitions due. Feb. 9: AI CEOs before House Energy and Commerce. Feb. 24: Pleasants Power plan hearing sought.
+
+### Follow-ups and access
+- Cuba: any further strikes, talks, war-powers vote. Ukraine swap completion. Artemis III tanking test result (no NASA post yet).
+- Yahoo/CoinGecko 429; wvmetronews.com front page bot check; WV Watch 403; r/Sumo, Fisherman's Post 403; Open-Meteo throttled Jim's desk.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (135). Validator still refuses three-digit `result.score`.
