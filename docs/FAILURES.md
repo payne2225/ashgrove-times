@@ -1467,3 +1467,6 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-30: stat strip ran Dow only; S&P 500 and Nasdaq lost to Yahoo 429 on both passes (5:34, 5:39), Bitcoin lost to CoinGecko 429 on the second pass. AI ran one brief (Cornell agent-safety study cut as ScienceDaily-only and outside the window). No stripped URLs.
 - 2026-12-30: wvmetronews.com front page bot-checked; westvirginiawatch.com article pages 403; Ars Technica, NIH, Cornell news 403/refused; r/Sumo and Fisherman's Post 403 (S&S ran the December seasonal pattern).
 - 2026-12-30 — Jim: Open-Meteo refused or dropped requests; four fetches, data.json merges run 4 with run 3 Open-Meteo blocks for five locations. Refresh at 7:08 lost prince_george to a connection reset (REFRESH UNCHANGED).
+- 2026-12-31: stat strip ran S&P 500 and Bitcoin; Dow and Nasdaq lost to Yahoo 429 (a retry got Dow but lost S&P). NOAA CO-OPS 504 on both fishing passes, so S&S ran no Topsail block. No stripped URLs.
+- 2026-12-31: NPR 503; Politico blocked; CBC, PG Citizen 403; WV Watch article pages 403; Vancouver Sun, National Post, Ars Technica unfetchable; r/Sumo 403; Japan Times 402.
+- 2026-12-31 — Jim: Open-Meteo throttled or reset; three fetches, data.json merges run 3 NWS with Open-Meteo blocks from runs 1 and 2.

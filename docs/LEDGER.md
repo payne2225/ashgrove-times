@@ -8890,3 +8890,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Cuba: any further strikes, talks, war-powers vote. Ukraine swap completion. Artemis III tanking test result (no NASA post yet).
 - Yahoo/CoinGecko 429; wvmetronews.com front page bot check; WV Watch 403; r/Sumo, Fisherman's Post 403; Open-Meteo throttled Jim's desk.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (135). Validator still refuses three-digit `result.score`.
+
+## 2026-12-31 — No. 146 (Times) and No. 136 (Sports & Sportsman)
+
+**Record, 2026-12-31.** `morning_gate.py` printed `GO 2026-12-31: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (75,912 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. Strip: S&P 500 and Bitcoin (Yahoo 429 on Dow and Nasdaq; a 5:35 retry got Dow and Bitcoin but lost S&P, so the first file was kept). `fetch_fishing.py` Williams and Ohio; Topsail lost to NOAA 504 on both passes. `fetch_standings.py` no MLB rows. Both papers pushed **5:43** (81919ef). `WAKE 6:48 AM ET ... INTERIM`; `send_later` set 5:43; interim wake arrived 6:48, re-set for 6:55. Jim's desk `DRAFT OK 2026-12-31: 3579 characters` about 5:48 (Open-Meteo throttled, three fetches merged); `DRAFTED` and weather page **5:48**. Wake 6:55: `CLAIMED`; digest **7:00:03** (message 1588164824309964972, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2026-12-31: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 1, `art/2026-12-31-lead.svg`, commercial ships at anchor in haze in the Strait of Hormuz with a small boat and two outlined crew (no faces) crossing in front, sketched from an AP photograph published by Al Jazeera.
+- weather ear: "The New Year's Eve forecast from the weather desk follows at 7:15." Kicker null.
+
+### Covered slugs, 2026-12-31
+- lead: trump-weighs-new-iran-strikes-tankers-hit-mines (Mar-a-Lago meeting per NYT/Axios; Iran says 7 tankers hit mines overnight, 13 in two days; Brent above $88; Araghchi "loaded and locked"). Al Jazeera, Euronews. CENTCOM denial seen only in search, not run.
+- us: somalia-remittance-ban-signed (Dec. 28 ran the plan), dc-golf-course-vote-reyes-no-halt, copper-tariff-15pct-jan-1, rose-parade-first-weather-delay.
+- world: kashmir-gurez-avalanche-60-feared, erzurum-bus-crash-23, bolsonaro-sentence-cut-denied-moraes, hungary-roma-girl-shot-magyar.
+- wv: snap-settlement-wv-3-3m, mon-power-37000-out-saturday-target, hyundai-kia-80m-engine-fire-settlement. Regional: putnam_kanawha charleston-iatse-271-civic-center; mid_ohio_valley parkersburg-adu-owner-occupancy-dropped. Cut: huntington council FBI task force (Dec. 28 meeting, outside window, meeting already covered). No line: nicholas_webster, summers_new_river. Away: bennington-records-requests-up-60pct. Hotspots: cabin webster-body-cameras-dec-16; topsail surf-city-25-mph-comment.
+- bc: cariboo-cattle-highway-20-compensation (prince_george), mount-washington-chairlift-tree (bc), ottawa-nurse-murder-charge, anand-rubio-cuba-diplomacy (canada).
+- scitech: marozi-genome-ordinary-lion, mit-rydberg-readout-without-light, cms-three-all-charm-tetraquarks, artemis-iii-tanking-test-net-jan-6. ai: google-gemini-4-code-copied-sec, meta-ai-layoffs-no-injunction-orrick. Cut: vermont-act-75-deepfake-ruling (ruling Dec. 22).
+- S&S No. 136: Chelsea 4-0 at Ipswich, Caicedo twice (lead); Liverpool 5-2 at 10-man Villa from 2-0 down; Bengals-Ravens tonight 8:15 p.m. ET, win clinches AFC North; Browns three Pro Bowl picks; WVU women 77-68 Kansas; Marshall women lose 80-73 at Troy; Arsenal 2-1 at Fulham; Hatsu countdown 10 days. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. No Topsail block (NOAA 504).
+
+### Forward-dated
+- Dec. 31: Ravens at Bengals 8:15 p.m. ET; Spurs at Charlotte 1 p.m.; WV archery/crossbow close; NC black sea bass north of Hatteras closes (NCDMF). Jan. 1: copper tariff takes effect; WV crow/night fox open. Jan. 2: WV quail/pheasant close; Ohio in Arizona Bowl 4:30 p.m.; Rose Parade target date. Jan. 4: Senate Democrats' Cuba deadline. Jan. 6: Artemis III tanking test NET. Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan. 19: Starliner. Feb. 9: AI CEOs before House E&C.
+
+### Follow-ups and access
+- Iran: whether strikes resume, tanker/mine tally, CENTCOM response. Cuba war-powers notice (seen, not run). Mon Power restoration by Saturday.
+- NPR 503; Politico blocked; CBC, PG Citizen 403; Vancouver Sun, National Post, Ars Technica unfetchable; WV Watch article pages 403; Japan Times 402; r/Sumo 403; NOAA CO-OPS 504; Yahoo 429; Open-Meteo throttled Jim's desk.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (136).
