@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-31T05:35:11-05:00",
+  "date": "2026-12-31",
+  "williams": {
+    "water": "Williams River (Cowen)",
+    "gauge": "Williams River at Dyer",
+    "site": "03186500",
+    "discharge_cfs": 248.0,
+    "discharge_cfs_at": "2026-12-31T04:15:00.000-05:00",
+    "discharge_cfs_24h_ago": 339.0,
+    "discharge_cfs_trend": "falling",
+    "stage_ft": 2.26,
+    "stage_ft_at": "2026-12-31T03:15:00.000-05:00",
+    "stage_ft_24h_ago": 2.52,
+    "stage_ft_trend": "falling",
+    "read": "248 cfs - pushy. Wadeable at the edges, not across."
+  },
+  "ohio": [
+    {
+      "water": "Ohio River at Point Pleasant",
+      "site": "03201500",
+      "note": "14 miles above R.C. Byrd Locks and Dam — the pool side",
+      "stage_ft": 25.17,
+      "stage_ft_at": "2026-12-31T05:00:00.000-05:00",
+      "stage_ft_24h_ago": 24.98,
+      "stage_ft_trend": "steady",
+      "read": "25.2 ft — normal pool. Ordinary bank access."
+    },
+    {
+      "water": "Ohio River at Huntington",
+      "site": "03206000",
+      "note": "below R.C. Byrd Locks and Dam",
+      "stage_ft": 27.36,
+      "stage_ft_at": "2026-12-31T04:00:00.000-05:00",
+      "stage_ft_24h_ago": 27.68,
+      "stage_ft_trend": "falling",
+      "read": "27.4 ft and falling — up and pushing. Expect colour and current; fish the slack behind anything solid."
+    }
+  ],
+  "topsail": null,
+  "errors": [
+    "noaa-tides:8657813: HTTPError: 504 Server Error: Gateway Timeout for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=ashgrove-times&begin_date=20261230&end_date=20270101&datum=MLLW&station=8657813&time_zone=lst_ldt&units=english&interval=hilo&format=json",
+    "noaa-tides:8657419: HTTPError: 504 Server Error: Gateway Timeout for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=ashgrove-times&begin_date=20261230&end_date=20270101&datum=MLLW&station=8657419&time_zone=lst_ldt&units=english&interval=hilo&format=json",
+    "noaa-temp: HTTPError: 504 Server Error: Gateway Timeout for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_temperature&application=ashgrove-times&date=latest&station=8656483&units=english&time_zone=lst_ldt&format=json"
+  ]
+}
