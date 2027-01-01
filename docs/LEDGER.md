@@ -8914,3 +8914,27 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Iran: whether strikes resume, tanker/mine tally, CENTCOM response. Cuba war-powers notice (seen, not run). Mon Power restoration by Saturday.
 - NPR 503; Politico blocked; CBC, PG Citizen 403; Vancouver Sun, National Post, Ars Technica unfetchable; WV Watch article pages 403; Japan Times 402; r/Sumo 403; NOAA CO-OPS 504; Yahoo 429; Open-Meteo throttled Jim's desk.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (136).
+
+## 2027-01-01 — No. 147 (Times) and No. 137 (Sports & Sportsman)
+
+**Record, 2027-01-01.** `morning_gate.py` printed `GO 2027-01-01: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (76,197 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. Strip: Nasdaq and Bitcoin (Yahoo 429 on S&P 500 and Dow). `fetch_fishing.py` Williams and Ohio; Topsail lost to NOAA 504 again (second morning). `fetch_standings.py` no MLB rows. Times pushed **5:40** (85b1277), Sports **5:42** (25d4a63); dated page 200 by 5:44. `WAKE 6:47 AM ET ... INTERIM`; `send_later` set 5:42; interim wake arrived 6:47, re-set for 6:55. Jim's desk `DRAFT OK 2027-01-01: 3561 characters` about 5:48 (Open-Meteo throttled, runs merged; NOAA 504 on first run); `DRAFTED` and weather page **5:49**. Wake 6:55: `CLAIMED`; digest **7:00:02** (message 1588527212477292575, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2027-01-01: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 2, `art/2027-01-01-scitech.svg`, the DEAP-3600 detector sphere ringed with light sensors inside its steel tank, sketched from a photograph published by Phys.org. Rung 1 skipped: the lead's only photo was Trump and Carney (identifiable faces).
+- weather ear: "The New Year's Day forecast from Jim Claudtore follows at 7:15." Kicker null.
+
+### Covered slugs, 2027-01-01
+- lead: trump-canada-auto-tariff-35pct (proclamation Thursday, 25% to 35%, USMCA content carve-out, Section 232; Carney "entirely unjustified"; Ford urges matching; Democrats take Congress Jan. 3). CBS News, Al Jazeera.
+- us: calif-supreme-court-blocks-newsom-commutations-3-2, zeldin-acting-un-ambassador-waltz-press-secretary, communist-control-act-review-cuba, california-storm-altadena-tornado-moorpark-sinkhole.
+- world: iran-two-more-tankers-mines-tehran-talks, china-countermeasures-us-car-ban, france-kattoursi-freed-court-error, martinelli-10-years-odebrecht.
+- wv: iaeger-mayor-recorder-embezzlement, rucker-senate-education-chair-410m-formula, mccuskey-ncaa-lorient-buchanan. Regional: mid_ohio_valley jackson-county-assessor-dui (Ripley, filed under nearest region); putnam_kanawha bob-aaron-wchs-retires. No line: huntington_cabell, nicholas_webster, summers_new_river. Away: bennington-fy2028-budget-20-2m-review-jan-2. Hotspots: cabin addison-council-resignation-appointment-dec-22; topsail ntb-marina-way-dune-repair-fema-sand.
+- bc: kitimat-second-degree-murder (prince_george, Dec. 30, 48h window), kyuquot-fatal-stabbing (bc), parks-canada-800-jobs-spared (canada). Auto tariff dropped from Canada as the lead.
+- scitech: nasa-authorization-act-signed-moon-base-2030, deap-3600-solar-neutrinos-argon, mars-salt-crust-microbes-pnas-nexus. ai: amodei-anthropic-blocked-hack, musk-dismisses-nyt-claude-grok-report, alberta-glubish-ai-hackers-350000.
+- S&S No. 137: Bengals 37-30 OT over Ravens, clinch AFC North (lead); Browns need win over Colts plus help; Marshall men lose 73-70 to South Alabama; Spurs 115-93 at Charlotte, seventh straight; CFP quarterfinals preview (Cotton, Peach, Rose); Hatsu countdown 9 days. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. No Topsail block (NOAA 504).
+
+### Forward-dated
+- Jan. 1: CFP quarterfinals (Rose Bowl on despite flood watch; parade to Jan. 2). Jan. 2: WV quail/pheasant close; Ohio v North Dakota State, Arizona Bowl 4:30 p.m. ET; Liverpool v Coventry 10 a.m.; Bennington budget review; WVU at Kansas. Jan. 3: Democrats take Congress; Chelsea v Newcastle 9 a.m., Tottenham at Man City 11:30 a.m.; Browns v Colts. Jan. 4: Protect College Sports Act signing expected; Senate Democrats' Cuba deadline. Jan. 5-6: Liverpool at Sunderland; Chelsea at Palace, Tottenham at Fulham. Jan. 6: Artemis III tanking test NET. Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan. 14-17: Mountaineer Heritage Season. Jan. 19: Starliner.
+
+### Follow-ups and access
+- Canada's response to the auto tariff; Federal Register publication date. Iran tankers/Tehran talks. China car-ban countermeasure details.
+- NPR 503; search index stale for Jan. 1 queries (desks worked from front pages and feeds); Yahoo 429; NOAA CO-OPS 504 (two mornings — check the station if a third); r/Sumo 403; Open-Meteo throttled Jim's desk.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (137).
