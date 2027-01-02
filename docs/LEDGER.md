@@ -8938,3 +8938,28 @@ Seasons: WV from reference/wv-hunting-2026-27.json (WVDNR pamphlet, valid throug
 - Canada's response to the auto tariff; Federal Register publication date. Iran tankers/Tehran talks. China car-ban countermeasure details.
 - NPR 503; search index stale for Jan. 1 queries (desks worked from front pages and feeds); Yahoo 429; NOAA CO-OPS 504 (two mornings — check the station if a third); r/Sumo 403; Open-Meteo throttled Jim's desk.
 - editions/sportsman/index.json still stale; S&S numbered from dated files (137).
+
+## 2027-01-02 — No. 148 (Times) and No. 138 (Sports & Sportsman)
+
+**Record, 2027-01-02.** `morning_gate.py` printed `GO 2027-01-02: the 5:33 AM ET fire builds today's papers`; first command 5:33 EST. pip clean; hero rendered (77,776 bytes). Jim's desk spawned 5:34; Sports desk and three research desks right after. Strip: S&P 500, Dow, Nasdaq, Bitcoin (all four answered). `fetch_fishing.py` Williams and Ohio; Topsail lost to NOAA 504 (third morning). `fetch_standings.py` no MLB rows. Times pushed **5:41** (e87311d), Sports **5:43** (839b3d5). `WAKE 6:48 AM ET ... INTERIM`; `send_later` set 5:43; interim wake arrived 6:48, re-set for 6:55. Jim's desk `DRAFT OK 2027-01-02: 3497 characters` about 5:49 (Open-Meteo throttled, three runs merged); `DRAFTED` and weather page **5:49**. Wake 6:55: `CLAIMED`; digest **7:00:02** (message 1588889599923593246, hero, Home link); `REFRESH UNCHANGED`; Jim **7:15:02** (2 messages); `MARKED 2027-01-02: posted at 7:15 AM ET by supervisor`; weather page unchanged after post.
+
+- art: rung 2, `art/2027-01-02-scitech.svg`, the Coves del Fem rock shelter (overhanging ledge, dry-stone wall, boulders, two small figures for scale), sketched from a photograph published by Phys.org. Rung 1 skipped: the lead's photos were smoke over Mashhad (smoke, a strike scene) and a woman holding a poster (a face).
+- weather ear: "Saturday's forecast from Jim Claudtore is due at 7:15." Kicker null.
+
+### Covered slugs, 2027-01-02
+- lead: us-israel-resume-iran-strikes-khamenei-targeted (Friday evening; CENTCOM "major combat operations" about 8 p.m. ET; Tasnim says Jalili killed; Saudi 5 and Jordan 7 missiles destroyed; Indian national killed in Dubai; IRGC tanker ban from 1330 GMT Saturday; Trump to Fox "not finished by a long shot", to NYT "not really looking for negotiations"). CBS live, Al Jazeera x2.
+- us: democrats-binding-iran-war-legislation-khanna-impeachment, intel-letter-cuba-drone-threat-not-imminent, east-village-truck-blast-8-hurt, evers-commutes-dassey.
+- world: storm-eric-france-550000-out, colombia-la-guajira-airstrike-31, kashmir-avalanche-toll-72-second-slide (moved from Dec. 31), abiy-denies-sudan-meddling.
+- wv: medicaid-work-requirements-take-effect, gas-tax-37-2-cents, perd-audit-reports-withheld-hd-media, wvu-forwards-morrisey-hodge-sit. Regional: putnam_kanawha putnam-two-firefighters-deaths; mid_ohio_valley parkersburg-lincoln-ave-stabbing. No line: huntington_cabell, nicholas_webster, summers_new_river. Away: bennington-ems-district-two-thirds-vote. Hotspots: cabin webster-county-administrator-dec-16; topsail ntb-aldermen-jan-6 (thin). Held: Mon Power (no update after Dec. 31), Chapman utility rate-pause bill.
+- bc: ness-lake-polar-bear-dip-31000 (prince_george), bc-speculation-tax-4pct-jan-1-changes (bc, from a Dec. 30 piece), deputy-ministers-office-attendance, manitoba-wcb-cyberattack (canada). Cut: Northern Health first babies (names a private infant).
+- scitech: bacterial-signals-reset-cell-clocks, spain-heated-chert-blades-7400-years, quadrantids-peak-jan-3-4. Cut: quartz radiation defects (paper from Nov. 24). ai: scam-compound-drive-chatgpt-gemini, ny-illinois-frontier-ai-laws-in-effect.
+- S&S No. 138: Chelsea Alonso rules out Fofana exit (lead); Liverpool Van Dijk doubt for Coventry, Chiesa may leave; Spurs eighth straight at Washington; Hatsu countdown 8 days; Rose Bowl moved to Jan. 2 4 p.m. ET; Georgia 31-15 BYU (Peach); Notre Dame 34-21 Iowa (Cotton); Leeds 3-1 Everton. Sat out Hannan, Crew, FC Cincinnati, Reds, Pirates, USMNT. No Topsail block (NOAA 504).
+
+### Forward-dated
+- Jan. 2: WV quail/pheasant close; Liverpool v Coventry 10 a.m.; WVU at Kansas 1:30 p.m.; Rose Bowl 4 p.m.; Ohio v North Dakota State, Arizona Bowl 4:30 p.m. ET. Jan. 3: Democrats take Congress; Chelsea v Newcastle 9 a.m.; Tottenham at Man City 11:30 a.m.; Browns v Colts 1 p.m.; Spurs at Minnesota 7 p.m.; Quadrantids peak Jan. 3-4. Jan. 4: Protect College Sports Act signing expected; Senate Democrats' Cuba deadline. Jan. 5: Liverpool at Sunderland. Jan. 6: Chelsea at Palace, Tottenham at Fulham; Artemis III tanking test NET; North Topsail Beach aldermen 11 a.m. Jan. 8: Memphis at Spurs. Jan. 9: Liverpool at Forest (FA Cup). Jan. 10: Hatsu opens. Jan. 13: WV legislative session. Jan. 14-17: Mountaineer Heritage Season. Jan. 14-15: CFP semifinals. Jan. 19: Starliner. Jan. 25: CFP title game.
+
+### Follow-ups and access
+- Iran war: Khamenei's fate, Congress war-powers votes after Jan. 3, tanker ban and oil. Canada auto tariff: still no Federal Register date.
+- NOAA CO-OPS 504 three mornings running (tides 8657813, 8657419, temp 8656483): check the station and the API, not the weather. NPR 503; PG Citizen 403; WOWK 403; Ars Technica refused; JSA schedule page errors; r/Sumo 403; Japan Times 402; Open-Meteo throttled Jim's desk.
+- Validator gap: the sportsman `result.score` check accepts only one- or two-digit scores, so an NBA score over 99 cannot carry `result`; the Spurs brief ran without a scoreline. Not fixed here (fix the edition, never the validator); for Nate.
+- editions/sportsman/index.json still stale; S&S numbered from dated files (138).

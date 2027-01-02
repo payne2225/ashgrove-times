@@ -1470,3 +1470,4 @@ and the failure protocol at the bottom of that file appends here too.
 - 2026-12-31: stat strip ran S&P 500 and Bitcoin; Dow and Nasdaq lost to Yahoo 429 (a retry got Dow but lost S&P). NOAA CO-OPS 504 on both fishing passes, so S&S ran no Topsail block. No stripped URLs.
 - 2026-12-31: NPR 503; Politico blocked; CBC, PG Citizen 403; WV Watch article pages 403; Vancouver Sun, National Post, Ars Technica unfetchable; r/Sumo 403; Japan Times 402.
 - 2026-12-31 — Jim: Open-Meteo throttled or reset; three fetches, data.json merges run 3 NWS with Open-Meteo blocks from runs 1 and 2.
+- 2027-01-02: NOAA CO-OPS 504 on both Topsail tide stations and the Beaufort temperature, third morning running; Sports & Sportsman ran no Topsail block. Sportsman validator refused a three-digit NBA score in `result`, so the Spurs brief ran without its scoreline. Topsail hotspot line thin (meeting notice only).
